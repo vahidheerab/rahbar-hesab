@@ -5,6 +5,10 @@
 # کانفیگ دیتابیس (رمز عبور و یوزرنیم)
 wp-config.php
 
+# هسته وردپرس (قابل دانلود از wordpress.org)
+wp-admin/
+wp-includes/
+
 # فایل‌های کاستوم php.ini
 .user.ini
 
