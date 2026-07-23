@@ -1,0 +1,5059 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: rank-math-pro\n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: \n"
+"Language-Team: فارسی\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2025-09-27 13:54+0330\n"
+"PO-Revision-Date: 2025-09-27 14:49+0330\n"
+"Language: fa_IR\n"
+"X-Poedit-Basepath: ..\n"
+"X-Poedit-KeywordsList: __;_e;_ex:1,2c;_n:1,2;_n_noop:1,2;_nx:1,2,4c;_nx_noop:1,2,3c;_x:1,2c;esc_attr__;esc_attr_e;esc_attr_x:1,2c;esc_html__;esc_html_e;esc_html_x:1,2c\n"
+"X-Poedit-SourceCharset: UTF-8\n"
+"Plural-Forms: nplurals=2; plural=(n==0 || n==1);\n"
+"X-Generator: Poedit 2.0.8\n"
+"X-Loco-Version: 2.8.0; wp-6.8.2; php-8.1.10\n"
+"X-Poedit-SearchPath-0: .\n"
+"X-Poedit-SearchPathExcluded-0: *.js\n"
+
+#: includes/3rdparty/divi/class-divi.php:340
+msgid "Rank Math FAQ Schema"
+msgstr "اسکیمای FAQ رنک مث"
+
+#: includes/3rdparty/divi/class-divi.php:369
+#: includes/3rdparty/elementor/class-elementor.php:79
+msgid "Add FAQ Schema Markup"
+msgstr "افزودن نشانه گذاری اسکیما به FAQ"
+
+#: includes/3rdparty/divi/class-divi.php:370
+#: includes/3rdparty/elementor/class-elementor.php:82
+msgid "Added by the Rank Math SEO Plugin."
+msgstr "افزوده شده به افزونه Rank Math SEO."
+
+#: includes/3rdparty/divi/class-divi.php:376
+#: includes/modules/local-seo/views/titles-options.php:553
+msgid "Yes"
+msgstr "بله"
+
+#: includes/3rdparty/divi/class-divi.php:377
+#: includes/modules/local-seo/views/titles-options.php:552
+msgid "No"
+msgstr "خیر"
+
+#: includes/3rdparty/elementor/class-widget-breadcrumbs.php:43
+#: includes/3rdparty/elementor/class-widget-breadcrumbs.php:71
+#: includes/3rdparty/elementor/class-widget-breadcrumbs.php:139
+msgid "Breadcrumbs"
+msgstr "موقعیت کنونی"
+
+#: includes/3rdparty/elementor/class-widget-breadcrumbs.php:79
+msgid "Breadcrumbs are disabled in the Rank Math SEO"
+msgstr "موقعیت‌های کنونی غیرفعال شده در افزونه Rank Math SEO"
+
+#: includes/3rdparty/elementor/class-widget-breadcrumbs.php:79
+#: includes/3rdparty/elementor/class-widget-breadcrumbs.php:128
+msgid "Breadcrumbs Panel"
+msgstr "پنل موقعیت‌های کنونی"
+
+#: includes/3rdparty/elementor/class-widget-breadcrumbs.php:89
+msgid "Alignment"
+msgstr "چیدمان"
+
+#: includes/3rdparty/elementor/class-widget-breadcrumbs.php:93
+msgid "Left"
+msgstr "ترک کرد"
+
+#: includes/3rdparty/elementor/class-widget-breadcrumbs.php:97
+msgid "Center"
+msgstr "وسط"
+
+#: includes/3rdparty/elementor/class-widget-breadcrumbs.php:101
+msgid "Right"
+msgstr "صحیح"
+
+#: includes/3rdparty/elementor/class-widget-breadcrumbs.php:112
+msgid "HTML Tag"
+msgstr "تگ HTML"
+
+#: includes/3rdparty/elementor/class-widget-breadcrumbs.php:115
+#: includes/modules/acf/class-acf.php:48
+#: includes/modules/local-seo/views/titles-options.php:350
+#: includes/modules/local-seo/views/titles-options.php:673
+#: includes/modules/local-seo/views/titles-options.php:688
+#: includes/modules/local-seo/views/titles-options.php:703
+#: includes/modules/schema/class-video.php:78
+#: includes/modules/schema/class-video.php:93
+#: includes/modules/schema/class-video.php:119
+msgid "Default"
+msgstr "پیش‌‌فرض"
+
+#: includes/3rdparty/elementor/class-widget-breadcrumbs.php:128
+msgid "Additional settings are available in the Rank Math SEO"
+msgstr "تنظیمات اضافی در Rank Math SEO موجود است"
+
+#: includes/3rdparty/elementor/class-widget-breadcrumbs.php:158
+msgid "Text Color"
+msgstr "رنگ نوشته"
+
+#: includes/3rdparty/elementor/class-widget-breadcrumbs.php:172
+msgid "Normal"
+msgstr "نرمال"
+
+#: includes/3rdparty/elementor/class-widget-breadcrumbs.php:179
+msgid "Link Color"
+msgstr "رنگ لینک"
+
+#: includes/3rdparty/elementor/class-widget-breadcrumbs.php:193
+msgid "Hover"
+msgstr "هاور"
+
+#: includes/3rdparty/elementor/class-widget-breadcrumbs.php:200
+msgid "Color"
+msgstr "رنگ"
+
+#: includes/admin/class-admin-helper.php:125
+#: includes/admin/class-admin-helper.php:375
+msgid "Worldwide"
+msgstr "در سرتاسر جهان"
+
+#: includes/admin/class-admin-helper.php:126
+#: includes/admin/class-admin-helper.php:376
+#: includes/modules/local-seo/views/titles-options.php:25
+msgid "Afghanistan"
+msgstr "افغانستان"
+
+#: includes/admin/class-admin-helper.php:127
+#: includes/admin/class-admin-helper.php:378
+#: includes/modules/local-seo/views/titles-options.php:26
+msgid "Albania"
+msgstr "Albania"
+
+#: includes/admin/class-admin-helper.php:128
+#: includes/admin/class-admin-helper.php:379
+#: includes/modules/local-seo/views/titles-options.php:27
+msgid "Algeria"
+msgstr "Algeria"
+
+#: includes/admin/class-admin-helper.php:129
+#: includes/admin/class-admin-helper.php:380
+msgid "American Samoa"
+msgstr "ساموآی غربی"
+
+#: includes/admin/class-admin-helper.php:130
+#: includes/admin/class-admin-helper.php:381
+#: includes/modules/local-seo/views/titles-options.php:28
+msgid "Andorra"
+msgstr "Andorra"
+
+#: includes/admin/class-admin-helper.php:131
+#: includes/admin/class-admin-helper.php:382
+#: includes/modules/local-seo/views/titles-options.php:29
+msgid "Angola"
+msgstr "Angola"
+
+#: includes/admin/class-admin-helper.php:132
+#: includes/admin/class-admin-helper.php:383
+#: includes/modules/local-seo/views/titles-options.php:30
+msgid "Anguilla"
+msgstr "Anguilla"
+
+#: includes/admin/class-admin-helper.php:133
+#: includes/admin/class-admin-helper.php:384
+#: includes/modules/local-seo/views/titles-options.php:31
+msgid "Antarctica"
+msgstr "Antarctica"
+
+#: includes/admin/class-admin-helper.php:134
+#: includes/modules/local-seo/views/titles-options.php:32
+msgid "Antigua and Barbuda"
+msgstr "Antigua and Barbuda"
+
+#: includes/admin/class-admin-helper.php:135
+#: includes/admin/class-admin-helper.php:386
+#: includes/modules/local-seo/views/titles-options.php:33
+msgid "Argentina"
+msgstr "Argentina"
+
+#: includes/admin/class-admin-helper.php:136
+#: includes/admin/class-admin-helper.php:387
+#: includes/modules/local-seo/views/titles-options.php:34
+msgid "Armenia"
+msgstr "Armenia"
+
+#: includes/admin/class-admin-helper.php:137
+#: includes/admin/class-admin-helper.php:388
+#: includes/modules/local-seo/views/titles-options.php:35
+msgid "Aruba"
+msgstr "Aruba"
+
+#: includes/admin/class-admin-helper.php:138
+#: includes/admin/class-admin-helper.php:389
+#: includes/modules/local-seo/views/titles-options.php:36
+msgid "Australia"
+msgstr "Australia"
+
+#: includes/admin/class-admin-helper.php:139
+#: includes/admin/class-admin-helper.php:390
+#: includes/modules/local-seo/views/titles-options.php:37
+msgid "Austria"
+msgstr "Austria"
+
+#: includes/admin/class-admin-helper.php:140
+#: includes/admin/class-admin-helper.php:391
+#: includes/modules/local-seo/views/titles-options.php:38
+msgid "Azerbaijan"
+msgstr "Azerbaijan"
+
+#: includes/admin/class-admin-helper.php:141
+#: includes/admin/class-admin-helper.php:392
+#: includes/modules/local-seo/views/titles-options.php:39
+msgid "Bahamas"
+msgstr "Bahamas"
+
+#: includes/admin/class-admin-helper.php:142
+#: includes/admin/class-admin-helper.php:393
+#: includes/modules/local-seo/views/titles-options.php:40
+msgid "Bahrain"
+msgstr "Bahrain"
+
+#: includes/admin/class-admin-helper.php:143
+#: includes/admin/class-admin-helper.php:394
+#: includes/modules/local-seo/views/titles-options.php:41
+msgid "Bangladesh"
+msgstr "Bangladesh"
+
+#: includes/admin/class-admin-helper.php:144
+#: includes/admin/class-admin-helper.php:395
+#: includes/modules/local-seo/views/titles-options.php:42
+msgid "Barbados"
+msgstr "Barbados"
+
+#: includes/admin/class-admin-helper.php:145
+#: includes/admin/class-admin-helper.php:396
+#: includes/modules/local-seo/views/titles-options.php:43
+msgid "Belarus"
+msgstr "Belarus"
+
+#: includes/admin/class-admin-helper.php:146
+#: includes/admin/class-admin-helper.php:397
+#: includes/modules/local-seo/views/titles-options.php:45
+msgid "Belgium"
+msgstr "Belgium"
+
+#: includes/admin/class-admin-helper.php:147
+#: includes/admin/class-admin-helper.php:398
+#: includes/modules/local-seo/views/titles-options.php:46
+msgid "Belize"
+msgstr "Belize"
+
+#: includes/admin/class-admin-helper.php:148
+#: includes/admin/class-admin-helper.php:399
+#: includes/modules/local-seo/views/titles-options.php:47
+msgid "Benin"
+msgstr "Benin"
+
+#: includes/admin/class-admin-helper.php:149
+#: includes/admin/class-admin-helper.php:400
+#: includes/modules/local-seo/views/titles-options.php:48
+msgid "Bermuda"
+msgstr "Bermuda"
+
+#: includes/admin/class-admin-helper.php:150
+#: includes/admin/class-admin-helper.php:401
+#: includes/modules/local-seo/views/titles-options.php:49
+msgid "Bhutan"
+msgstr "Bhutan"
+
+#: includes/admin/class-admin-helper.php:151
+#: includes/admin/class-admin-helper.php:402
+#: includes/modules/local-seo/views/titles-options.php:50
+msgid "Bolivia"
+msgstr "Bolivia"
+
+#: includes/admin/class-admin-helper.php:152
+#: includes/modules/local-seo/views/titles-options.php:52
+msgid "Bosnia and Herzegovina"
+msgstr "Bosnia and Herzegovina"
+
+#: includes/admin/class-admin-helper.php:153
+#: includes/admin/class-admin-helper.php:404
+#: includes/modules/local-seo/views/titles-options.php:53
+msgid "Botswana"
+msgstr "Botswana"
+
+#: includes/admin/class-admin-helper.php:154
+#: includes/modules/local-seo/views/titles-options.php:54
+msgid "Bouvet Island"
+msgstr "Bouvet Island"
+
+#: includes/admin/class-admin-helper.php:155
+#: includes/admin/class-admin-helper.php:405
+#: includes/modules/local-seo/views/titles-options.php:55
+msgid "Brazil"
+msgstr "Brazil"
+
+#: includes/admin/class-admin-helper.php:156
+#: includes/admin/class-admin-helper.php:406
+#: includes/modules/local-seo/views/titles-options.php:56
+msgid "British Indian Ocean Territory"
+msgstr "British Indian Ocean Territory"
+
+#: includes/admin/class-admin-helper.php:157
+msgid "Brunei Darussalam"
+msgstr "برونئی"
+
+#: includes/admin/class-admin-helper.php:158
+#: includes/admin/class-admin-helper.php:409
+#: includes/modules/local-seo/views/titles-options.php:59
+msgid "Bulgaria"
+msgstr "Bulgaria"
+
+#: includes/admin/class-admin-helper.php:159
+#: includes/admin/class-admin-helper.php:410
+#: includes/modules/local-seo/views/titles-options.php:60
+msgid "Burkina Faso"
+msgstr "Burkina Faso"
+
+#: includes/admin/class-admin-helper.php:160
+#: includes/admin/class-admin-helper.php:411
+#: includes/modules/local-seo/views/titles-options.php:61
+msgid "Burundi"
+msgstr "Burundi"
+
+#: includes/admin/class-admin-helper.php:161
+#: includes/admin/class-admin-helper.php:412
+#: includes/modules/local-seo/views/titles-options.php:62
+msgid "Cambodia"
+msgstr "Cambodia"
+
+#: includes/admin/class-admin-helper.php:162
+#: includes/admin/class-admin-helper.php:413
+#: includes/modules/local-seo/views/titles-options.php:63
+msgid "Cameroon"
+msgstr "Cameroon"
+
+#: includes/admin/class-admin-helper.php:163
+#: includes/admin/class-admin-helper.php:414
+#: includes/modules/local-seo/views/titles-options.php:64
+msgid "Canada"
+msgstr "Canada"
+
+#: includes/admin/class-admin-helper.php:164
+#: includes/admin/class-admin-helper.php:415
+#: includes/modules/local-seo/views/titles-options.php:65
+msgid "Cape Verde"
+msgstr "Cape Verde"
+
+#: includes/admin/class-admin-helper.php:165
+#: includes/admin/class-admin-helper.php:417
+#: includes/modules/local-seo/views/titles-options.php:66
+msgid "Cayman Islands"
+msgstr "Cayman Islands"
+
+#: includes/admin/class-admin-helper.php:166
+#: includes/admin/class-admin-helper.php:418
+#: includes/modules/local-seo/views/titles-options.php:67
+msgid "Central African Republic"
+msgstr "Central African Republic"
+
+#: includes/admin/class-admin-helper.php:167
+#: includes/admin/class-admin-helper.php:419
+#: includes/modules/local-seo/views/titles-options.php:68
+msgid "Chad"
+msgstr "Chad"
+
+#: includes/admin/class-admin-helper.php:168
+#: includes/admin/class-admin-helper.php:420
+#: includes/modules/local-seo/views/titles-options.php:69
+msgid "Chile"
+msgstr "Chile"
+
+#: includes/admin/class-admin-helper.php:169
+#: includes/admin/class-admin-helper.php:421
+#: includes/modules/local-seo/views/titles-options.php:70
+msgid "China"
+msgstr "China"
+
+#: includes/admin/class-admin-helper.php:170
+#: includes/admin/class-admin-helper.php:422
+#: includes/modules/local-seo/views/titles-options.php:71
+msgid "Christmas Island"
+msgstr "Christmas Island"
+
+#: includes/admin/class-admin-helper.php:171
+#: includes/modules/local-seo/views/titles-options.php:72
+msgid "Cocos (Keeling) Islands"
+msgstr "Cocos (Keeling) Islands"
+
+#: includes/admin/class-admin-helper.php:172
+#: includes/admin/class-admin-helper.php:423
+#: includes/modules/local-seo/views/titles-options.php:73
+msgid "Colombia"
+msgstr "Colombia"
+
+#: includes/admin/class-admin-helper.php:173
+#: includes/admin/class-admin-helper.php:424
+#: includes/modules/local-seo/views/titles-options.php:74
+msgid "Comoros"
+msgstr "Comoros"
+
+#: includes/admin/class-admin-helper.php:174
+msgid "Congo"
+msgstr "کنگو"
+
+#: includes/admin/class-admin-helper.php:175
+msgid "Congo, the Democratic Republic of the"
+msgstr "جمهوری دمکراتیک کنگو"
+
+#: includes/admin/class-admin-helper.php:176
+#: includes/admin/class-admin-helper.php:427
+#: includes/modules/local-seo/views/titles-options.php:77
+msgid "Cook Islands"
+msgstr "Cook Islands"
+
+#: includes/admin/class-admin-helper.php:177
+#: includes/admin/class-admin-helper.php:428
+#: includes/modules/local-seo/views/titles-options.php:78
+msgid "Costa Rica"
+msgstr "Costa Rica"
+
+#: includes/admin/class-admin-helper.php:178
+msgid "Cote D'ivoire"
+msgstr "ساحل عاج"
+
+#: includes/admin/class-admin-helper.php:179
+#: includes/admin/class-admin-helper.php:429
+#: includes/modules/local-seo/views/titles-options.php:79
+msgid "Croatia"
+msgstr "Croatia"
+
+#: includes/admin/class-admin-helper.php:180
+#: includes/admin/class-admin-helper.php:430
+#: includes/modules/local-seo/views/titles-options.php:80
+msgid "Cuba"
+msgstr "Cuba"
+
+#: includes/admin/class-admin-helper.php:181
+#: includes/admin/class-admin-helper.php:432
+#: includes/modules/local-seo/views/titles-options.php:82
+msgid "Cyprus"
+msgstr "Cyprus"
+
+#: includes/admin/class-admin-helper.php:182
+#: includes/modules/local-seo/views/titles-options.php:83
+msgid "Czech Republic"
+msgstr "Czech Republic"
+
+#: includes/admin/class-admin-helper.php:183
+#: includes/admin/class-admin-helper.php:434
+#: includes/modules/local-seo/views/titles-options.php:84
+msgid "Denmark"
+msgstr "Denmark"
+
+#: includes/admin/class-admin-helper.php:184
+#: includes/admin/class-admin-helper.php:435
+#: includes/modules/local-seo/views/titles-options.php:85
+msgid "Djibouti"
+msgstr "Djibouti"
+
+#: includes/admin/class-admin-helper.php:185
+#: includes/admin/class-admin-helper.php:436
+#: includes/modules/local-seo/views/titles-options.php:86
+msgid "Dominica"
+msgstr "Dominica"
+
+#: includes/admin/class-admin-helper.php:186
+#: includes/admin/class-admin-helper.php:437
+#: includes/modules/local-seo/views/titles-options.php:87
+msgid "Dominican Republic"
+msgstr "Dominican Republic"
+
+#: includes/admin/class-admin-helper.php:187
+#: includes/admin/class-admin-helper.php:438
+#: includes/modules/local-seo/views/titles-options.php:88
+msgid "Ecuador"
+msgstr "Ecuador"
+
+#: includes/admin/class-admin-helper.php:188
+#: includes/admin/class-admin-helper.php:439
+#: includes/modules/local-seo/views/titles-options.php:89
+msgid "Egypt"
+msgstr "Egypt"
+
+#: includes/admin/class-admin-helper.php:189
+#: includes/admin/class-admin-helper.php:440
+#: includes/modules/local-seo/views/titles-options.php:90
+msgid "El Salvador"
+msgstr "El Salvador"
+
+#: includes/admin/class-admin-helper.php:190
+#: includes/admin/class-admin-helper.php:441
+#: includes/modules/local-seo/views/titles-options.php:91
+msgid "Equatorial Guinea"
+msgstr "Equatorial Guinea"
+
+#: includes/admin/class-admin-helper.php:191
+#: includes/admin/class-admin-helper.php:442
+#: includes/modules/local-seo/views/titles-options.php:92
+msgid "Eritrea"
+msgstr "Eritrea"
+
+#: includes/admin/class-admin-helper.php:192
+#: includes/admin/class-admin-helper.php:443
+#: includes/modules/local-seo/views/titles-options.php:93
+msgid "Estonia"
+msgstr "Estonia"
+
+#: includes/admin/class-admin-helper.php:193
+#: includes/admin/class-admin-helper.php:444
+#: includes/modules/local-seo/views/titles-options.php:94
+msgid "Ethiopia"
+msgstr "Ethiopia"
+
+#: includes/admin/class-admin-helper.php:194
+msgid "Falkland Islands (Malvinas)"
+msgstr "جزایر فالکلند"
+
+#: includes/admin/class-admin-helper.php:195
+#: includes/admin/class-admin-helper.php:446
+#: includes/modules/local-seo/views/titles-options.php:96
+msgid "Faroe Islands"
+msgstr "Faroe Islands"
+
+#: includes/admin/class-admin-helper.php:196
+#: includes/admin/class-admin-helper.php:447
+#: includes/modules/local-seo/views/titles-options.php:97
+msgid "Fiji"
+msgstr "Fiji"
+
+#: includes/admin/class-admin-helper.php:197
+#: includes/admin/class-admin-helper.php:448
+#: includes/modules/local-seo/views/titles-options.php:98
+msgid "Finland"
+msgstr "Finland"
+
+#: includes/admin/class-admin-helper.php:198
+#: includes/admin/class-admin-helper.php:449
+#: includes/modules/local-seo/views/titles-options.php:99
+msgid "France"
+msgstr "France"
+
+#: includes/admin/class-admin-helper.php:199
+#: includes/admin/class-admin-helper.php:450
+#: includes/modules/local-seo/views/titles-options.php:100
+msgid "French Guiana"
+msgstr "French Guiana"
+
+#: includes/admin/class-admin-helper.php:200
+#: includes/admin/class-admin-helper.php:451
+#: includes/modules/local-seo/views/titles-options.php:101
+msgid "French Polynesia"
+msgstr "French Polynesia"
+
+#: includes/admin/class-admin-helper.php:201
+#: includes/modules/local-seo/views/titles-options.php:102
+msgid "French Southern Territories"
+msgstr "French Southern Territories"
+
+#: includes/admin/class-admin-helper.php:202
+#: includes/admin/class-admin-helper.php:452
+#: includes/modules/local-seo/views/titles-options.php:103
+msgid "Gabon"
+msgstr "Gabon"
+
+#: includes/admin/class-admin-helper.php:203
+#: includes/admin/class-admin-helper.php:453
+#: includes/modules/local-seo/views/titles-options.php:104
+msgid "Gambia"
+msgstr "Gambia"
+
+#: includes/admin/class-admin-helper.php:204
+#: includes/admin/class-admin-helper.php:454
+#: includes/modules/local-seo/views/titles-options.php:105
+msgid "Georgia"
+msgstr "Georgia"
+
+#: includes/admin/class-admin-helper.php:205
+#: includes/admin/class-admin-helper.php:455
+#: includes/modules/local-seo/views/titles-options.php:106
+msgid "Germany"
+msgstr "Germany"
+
+#: includes/admin/class-admin-helper.php:206
+#: includes/admin/class-admin-helper.php:456
+#: includes/modules/local-seo/views/titles-options.php:107
+msgid "Ghana"
+msgstr "Ghana"
+
+#: includes/admin/class-admin-helper.php:207
+#: includes/admin/class-admin-helper.php:457
+#: includes/modules/local-seo/views/titles-options.php:108
+msgid "Gibraltar"
+msgstr "Gibraltar"
+
+#: includes/admin/class-admin-helper.php:208
+#: includes/admin/class-admin-helper.php:458
+#: includes/modules/local-seo/views/titles-options.php:109
+msgid "Greece"
+msgstr "Greece"
+
+#: includes/admin/class-admin-helper.php:209
+#: includes/admin/class-admin-helper.php:459
+#: includes/modules/local-seo/views/titles-options.php:110
+msgid "Greenland"
+msgstr "Greenland"
+
+#: includes/admin/class-admin-helper.php:210
+#: includes/admin/class-admin-helper.php:460
+#: includes/modules/local-seo/views/titles-options.php:111
+msgid "Grenada"
+msgstr "Grenada"
+
+#: includes/admin/class-admin-helper.php:211
+#: includes/admin/class-admin-helper.php:461
+#: includes/modules/local-seo/views/titles-options.php:112
+msgid "Guadeloupe"
+msgstr "Guadeloupe"
+
+#: includes/admin/class-admin-helper.php:212
+#: includes/admin/class-admin-helper.php:462
+msgid "Guam"
+msgstr "گوام"
+
+#: includes/admin/class-admin-helper.php:213
+#: includes/admin/class-admin-helper.php:463
+#: includes/modules/local-seo/views/titles-options.php:113
+msgid "Guatemala"
+msgstr "Guatemala"
+
+#: includes/admin/class-admin-helper.php:214
+#: includes/admin/class-admin-helper.php:465
+#: includes/modules/local-seo/views/titles-options.php:115
+msgid "Guinea"
+msgstr "Guinea"
+
+#: includes/admin/class-admin-helper.php:215
+#: includes/admin/class-admin-helper.php:466
+#: includes/modules/local-seo/views/titles-options.php:116
+msgid "Guinea-Bissau"
+msgstr "Guinea-Bissau"
+
+#: includes/admin/class-admin-helper.php:216
+#: includes/admin/class-admin-helper.php:467
+#: includes/modules/local-seo/views/titles-options.php:117
+msgid "Guyana"
+msgstr "Guyana"
+
+#: includes/admin/class-admin-helper.php:217
+#: includes/admin/class-admin-helper.php:468
+#: includes/modules/local-seo/views/titles-options.php:118
+msgid "Haiti"
+msgstr "Haiti"
+
+#: includes/admin/class-admin-helper.php:218
+msgid "Heard Island and Mcdonald Islands"
+msgstr "جزیره هرد و جزایر مک دونالد"
+
+#: includes/admin/class-admin-helper.php:219
+msgid "Holy See (Vatican City State)"
+msgstr "واتیکان مقدس"
+
+#: includes/admin/class-admin-helper.php:220
+#: includes/admin/class-admin-helper.php:469
+#: includes/modules/local-seo/views/titles-options.php:120
+msgid "Honduras"
+msgstr "Honduras"
+
+#: includes/admin/class-admin-helper.php:221
+#: includes/admin/class-admin-helper.php:470
+#: includes/modules/local-seo/views/titles-options.php:121
+msgid "Hong Kong"
+msgstr "Hong Kong"
+
+#: includes/admin/class-admin-helper.php:222
+#: includes/admin/class-admin-helper.php:471
+#: includes/modules/local-seo/views/titles-options.php:122
+msgid "Hungary"
+msgstr "Hungary"
+
+#: includes/admin/class-admin-helper.php:223
+#: includes/admin/class-admin-helper.php:472
+#: includes/modules/local-seo/views/titles-options.php:123
+msgid "Iceland"
+msgstr "Iceland"
+
+#: includes/admin/class-admin-helper.php:224
+#: includes/admin/class-admin-helper.php:473
+#: includes/modules/local-seo/views/titles-options.php:124
+msgid "India"
+msgstr "India"
+
+#: includes/admin/class-admin-helper.php:225
+#: includes/admin/class-admin-helper.php:474
+#: includes/modules/local-seo/views/titles-options.php:125
+msgid "Indonesia"
+msgstr "Indonesia"
+
+#: includes/admin/class-admin-helper.php:226
+msgid "Iran, Islamic Republic of"
+msgstr "ایران (جمهوری اسلامی)"
+
+#: includes/admin/class-admin-helper.php:227
+#: includes/admin/class-admin-helper.php:476
+#: includes/modules/local-seo/views/titles-options.php:127
+msgid "Iraq"
+msgstr "Iraq"
+
+#: includes/admin/class-admin-helper.php:228
+#: includes/admin/class-admin-helper.php:477
+msgid "Ireland"
+msgstr "ایرلند"
+
+#: includes/admin/class-admin-helper.php:229
+#: includes/admin/class-admin-helper.php:479
+#: includes/modules/local-seo/views/titles-options.php:129
+msgid "Israel"
+msgstr "Israel"
+
+#: includes/admin/class-admin-helper.php:230
+#: includes/admin/class-admin-helper.php:480
+#: includes/modules/local-seo/views/titles-options.php:130
+msgid "Italy"
+msgstr "Italy"
+
+#: includes/admin/class-admin-helper.php:231
+#: includes/admin/class-admin-helper.php:481
+#: includes/modules/local-seo/views/titles-options.php:132
+msgid "Jamaica"
+msgstr "Jamaica"
+
+#: includes/admin/class-admin-helper.php:232
+#: includes/admin/class-admin-helper.php:482
+#: includes/modules/local-seo/views/titles-options.php:133
+msgid "Japan"
+msgstr "Japan"
+
+#: includes/admin/class-admin-helper.php:233
+#: includes/admin/class-admin-helper.php:484
+#: includes/modules/local-seo/views/titles-options.php:135
+msgid "Jordan"
+msgstr "Jordan"
+
+#: includes/admin/class-admin-helper.php:234
+#: includes/admin/class-admin-helper.php:485
+#: includes/modules/local-seo/views/titles-options.php:136
+msgid "Kazakhstan"
+msgstr "Kazakhstan"
+
+#: includes/admin/class-admin-helper.php:235
+#: includes/admin/class-admin-helper.php:486
+#: includes/modules/local-seo/views/titles-options.php:137
+msgid "Kenya"
+msgstr "Kenya"
+
+#: includes/admin/class-admin-helper.php:236
+#: includes/admin/class-admin-helper.php:487
+#: includes/modules/local-seo/views/titles-options.php:138
+msgid "Kiribati"
+msgstr "Kiribati"
+
+#: includes/admin/class-admin-helper.php:237
+msgid "Korea, Democratic People's Republic of"
+msgstr "کره، جمهوری دموکراتیک خلق"
+
+#: includes/admin/class-admin-helper.php:238
+msgid "Korea, Republic of"
+msgstr "کره ، جمهوری"
+
+#: includes/admin/class-admin-helper.php:239
+#: includes/admin/class-admin-helper.php:489
+#: includes/modules/local-seo/views/titles-options.php:139
+msgid "Kuwait"
+msgstr "Kuwait"
+
+#: includes/admin/class-admin-helper.php:240
+#: includes/admin/class-admin-helper.php:490
+#: includes/modules/local-seo/views/titles-options.php:140
+msgid "Kyrgyzstan"
+msgstr "Kyrgyzstan"
+
+#: includes/admin/class-admin-helper.php:241
+msgid "Lao People's Democratic Republic"
+msgstr "جمهوری دموکراتیک خلق لائوس"
+
+#: includes/admin/class-admin-helper.php:242
+#: includes/modules/local-seo/views/titles-options.php:142
+msgid "Latvia"
+msgstr "Latvia"
+
+#: includes/admin/class-admin-helper.php:243
+#: includes/admin/class-admin-helper.php:492
+#: includes/modules/local-seo/views/titles-options.php:143
+msgid "Lebanon"
+msgstr "Lebanon"
+
+#: includes/admin/class-admin-helper.php:244
+#: includes/admin/class-admin-helper.php:493
+#: includes/modules/local-seo/views/titles-options.php:144
+msgid "Lesotho"
+msgstr "Lesotho"
+
+#: includes/admin/class-admin-helper.php:245
+#: includes/admin/class-admin-helper.php:494
+#: includes/modules/local-seo/views/titles-options.php:145
+msgid "Liberia"
+msgstr "Liberia"
+
+#: includes/admin/class-admin-helper.php:246
+msgid "Libyan Arab Jamahiriya"
+msgstr "امارات متحده عربی"
+
+#: includes/admin/class-admin-helper.php:247
+#: includes/admin/class-admin-helper.php:496
+#: includes/modules/local-seo/views/titles-options.php:147
+msgid "Liechtenstein"
+msgstr "Liechtenstein"
+
+#: includes/admin/class-admin-helper.php:248
+#: includes/admin/class-admin-helper.php:497
+#: includes/modules/local-seo/views/titles-options.php:148
+msgid "Lithuania"
+msgstr "Lithuania"
+
+#: includes/admin/class-admin-helper.php:249
+#: includes/admin/class-admin-helper.php:498
+#: includes/modules/local-seo/views/titles-options.php:149
+msgid "Luxembourg"
+msgstr "Luxembourg"
+
+#: includes/admin/class-admin-helper.php:250
+msgid "Macao"
+msgstr "ماکائو"
+
+#: includes/admin/class-admin-helper.php:251
+msgid "Macedonia, the Former Yugosalv Republic of"
+msgstr "مقدونیه، جمهوری یوگسلاوی سابق"
+
+#: includes/admin/class-admin-helper.php:252
+#: includes/admin/class-admin-helper.php:501
+#: includes/modules/local-seo/views/titles-options.php:152
+msgid "Madagascar"
+msgstr "Madagascar"
+
+#: includes/admin/class-admin-helper.php:253
+#: includes/admin/class-admin-helper.php:502
+#: includes/modules/local-seo/views/titles-options.php:153
+msgid "Malawi"
+msgstr "Malawi"
+
+#: includes/admin/class-admin-helper.php:254
+#: includes/admin/class-admin-helper.php:503
+#: includes/modules/local-seo/views/titles-options.php:154
+msgid "Malaysia"
+msgstr "Malaysia"
+
+#: includes/admin/class-admin-helper.php:255
+#: includes/admin/class-admin-helper.php:504
+#: includes/modules/local-seo/views/titles-options.php:155
+msgid "Maldives"
+msgstr "Maldives"
+
+#: includes/admin/class-admin-helper.php:256
+#: includes/admin/class-admin-helper.php:505
+#: includes/modules/local-seo/views/titles-options.php:156
+msgid "Mali"
+msgstr "Mali"
+
+#: includes/admin/class-admin-helper.php:257
+#: includes/admin/class-admin-helper.php:506
+#: includes/modules/local-seo/views/titles-options.php:157
+msgid "Malta"
+msgstr "Malta"
+
+#: includes/admin/class-admin-helper.php:258
+#: includes/admin/class-admin-helper.php:507
+#: includes/modules/local-seo/views/titles-options.php:158
+msgid "Marshall Islands"
+msgstr "Marshall Islands"
+
+#: includes/admin/class-admin-helper.php:259
+#: includes/admin/class-admin-helper.php:508
+#: includes/modules/local-seo/views/titles-options.php:159
+msgid "Martinique"
+msgstr "Martinique"
+
+#: includes/admin/class-admin-helper.php:260
+#: includes/admin/class-admin-helper.php:509
+#: includes/modules/local-seo/views/titles-options.php:160
+msgid "Mauritania"
+msgstr "Mauritania"
+
+#: includes/admin/class-admin-helper.php:261
+#: includes/admin/class-admin-helper.php:510
+#: includes/modules/local-seo/views/titles-options.php:161
+msgid "Mauritius"
+msgstr "Mauritius"
+
+#: includes/admin/class-admin-helper.php:262
+#: includes/admin/class-admin-helper.php:511
+#: includes/modules/local-seo/views/titles-options.php:162
+msgid "Mayotte"
+msgstr "Mayotte"
+
+#: includes/admin/class-admin-helper.php:263
+#: includes/admin/class-admin-helper.php:512
+#: includes/modules/local-seo/views/titles-options.php:163
+msgid "Mexico"
+msgstr "Mexico"
+
+#: includes/admin/class-admin-helper.php:264
+msgid "Micronesia, Federated States of"
+msgstr "میکرونزی، ایالات فدرال"
+
+#: includes/admin/class-admin-helper.php:265
+#: includes/admin/class-admin-helper.php:515
+#: includes/modules/local-seo/views/titles-options.php:166
+msgid "Monaco"
+msgstr "Monaco"
+
+#: includes/admin/class-admin-helper.php:266
+#: includes/admin/class-admin-helper.php:516
+#: includes/modules/local-seo/views/titles-options.php:167
+msgid "Mongolia"
+msgstr "Mongolia"
+
+#: includes/admin/class-admin-helper.php:267
+#: includes/admin/class-admin-helper.php:518
+#: includes/modules/local-seo/views/titles-options.php:169
+msgid "Montserrat"
+msgstr "Montserrat"
+
+#: includes/admin/class-admin-helper.php:268
+#: includes/admin/class-admin-helper.php:519
+#: includes/modules/local-seo/views/titles-options.php:170
+msgid "Morocco"
+msgstr "Morocco"
+
+#: includes/admin/class-admin-helper.php:269
+#: includes/admin/class-admin-helper.php:520
+#: includes/modules/local-seo/views/titles-options.php:171
+msgid "Mozambique"
+msgstr "Mozambique"
+
+#: includes/admin/class-admin-helper.php:270
+#: includes/modules/local-seo/views/titles-options.php:172
+msgid "Myanmar"
+msgstr "Myanmar"
+
+#: includes/admin/class-admin-helper.php:271
+#: includes/admin/class-admin-helper.php:522
+#: includes/modules/local-seo/views/titles-options.php:173
+msgid "Namibia"
+msgstr "Namibia"
+
+#: includes/admin/class-admin-helper.php:272
+#: includes/admin/class-admin-helper.php:523
+#: includes/modules/local-seo/views/titles-options.php:174
+msgid "Nauru"
+msgstr "Nauru"
+
+#: includes/admin/class-admin-helper.php:273
+#: includes/admin/class-admin-helper.php:524
+#: includes/modules/local-seo/views/titles-options.php:175
+msgid "Nepal"
+msgstr "Nepal"
+
+#: includes/admin/class-admin-helper.php:274
+#: includes/admin/class-admin-helper.php:525
+#: includes/modules/local-seo/views/titles-options.php:176
+msgid "Netherlands"
+msgstr "Netherlands"
+
+#: includes/admin/class-admin-helper.php:275
+#: includes/modules/local-seo/views/titles-options.php:177
+msgid "Netherlands Antilles"
+msgstr "Netherlands Antilles"
+
+#: includes/admin/class-admin-helper.php:276
+#: includes/admin/class-admin-helper.php:526
+#: includes/modules/local-seo/views/titles-options.php:178
+msgid "New Caledonia"
+msgstr "New Caledonia"
+
+#: includes/admin/class-admin-helper.php:277
+#: includes/admin/class-admin-helper.php:527
+#: includes/modules/local-seo/views/titles-options.php:179
+msgid "New Zealand"
+msgstr "New Zealand"
+
+#: includes/admin/class-admin-helper.php:278
+#: includes/admin/class-admin-helper.php:528
+#: includes/modules/local-seo/views/titles-options.php:180
+msgid "Nicaragua"
+msgstr "Nicaragua"
+
+#: includes/admin/class-admin-helper.php:279
+#: includes/admin/class-admin-helper.php:529
+#: includes/modules/local-seo/views/titles-options.php:181
+msgid "Niger"
+msgstr "Niger"
+
+#: includes/admin/class-admin-helper.php:280
+#: includes/admin/class-admin-helper.php:530
+#: includes/modules/local-seo/views/titles-options.php:182
+msgid "Nigeria"
+msgstr "Nigeria"
+
+#: includes/admin/class-admin-helper.php:281
+#: includes/admin/class-admin-helper.php:531
+#: includes/modules/local-seo/views/titles-options.php:183
+msgid "Niue"
+msgstr "Niue"
+
+#: includes/admin/class-admin-helper.php:282
+#: includes/admin/class-admin-helper.php:532
+#: includes/modules/local-seo/views/titles-options.php:184
+msgid "Norfolk Island"
+msgstr "Norfolk Island"
+
+#: includes/admin/class-admin-helper.php:283
+#: includes/admin/class-admin-helper.php:534
+msgid "Northern Mariana Islands"
+msgstr "جزایر ماریانای شمالی"
+
+#: includes/admin/class-admin-helper.php:284
+#: includes/admin/class-admin-helper.php:535
+#: includes/modules/local-seo/views/titles-options.php:186
+msgid "Norway"
+msgstr "Norway"
+
+#: includes/admin/class-admin-helper.php:285
+#: includes/admin/class-admin-helper.php:536
+#: includes/modules/local-seo/views/titles-options.php:187
+msgid "Oman"
+msgstr "Oman"
+
+#: includes/admin/class-admin-helper.php:286
+#: includes/admin/class-admin-helper.php:537
+#: includes/modules/local-seo/views/titles-options.php:188
+msgid "Pakistan"
+msgstr "Pakistan"
+
+#: includes/admin/class-admin-helper.php:287
+#: includes/admin/class-admin-helper.php:538
+msgid "Palau"
+msgstr "پالائو"
+
+#: includes/admin/class-admin-helper.php:288
+msgid "Palestinian Territory, Occupied"
+msgstr "سرزمین فلسطین، اشغال شده"
+
+#: includes/admin/class-admin-helper.php:289
+#: includes/admin/class-admin-helper.php:540
+#: includes/modules/local-seo/views/titles-options.php:190
+msgid "Panama"
+msgstr "Panama"
+
+#: includes/admin/class-admin-helper.php:290
+#: includes/admin/class-admin-helper.php:541
+#: includes/modules/local-seo/views/titles-options.php:191
+msgid "Papua New Guinea"
+msgstr "Papua New Guinea"
+
+#: includes/admin/class-admin-helper.php:291
+#: includes/admin/class-admin-helper.php:542
+#: includes/modules/local-seo/views/titles-options.php:192
+msgid "Paraguay"
+msgstr "Paraguay"
+
+#: includes/admin/class-admin-helper.php:292
+#: includes/admin/class-admin-helper.php:543
+#: includes/modules/local-seo/views/titles-options.php:193
+msgid "Peru"
+msgstr "Peru"
+
+#: includes/admin/class-admin-helper.php:293
+#: includes/admin/class-admin-helper.php:544
+#: includes/modules/local-seo/views/titles-options.php:194
+msgid "Philippines"
+msgstr "Philippines"
+
+#: includes/admin/class-admin-helper.php:294
+#: includes/modules/local-seo/views/titles-options.php:195
+msgid "Pitcairn"
+msgstr "Pitcairn"
+
+#: includes/admin/class-admin-helper.php:295
+#: includes/admin/class-admin-helper.php:545
+#: includes/modules/local-seo/views/titles-options.php:196
+msgid "Poland"
+msgstr "Poland"
+
+#: includes/admin/class-admin-helper.php:296
+#: includes/admin/class-admin-helper.php:546
+#: includes/modules/local-seo/views/titles-options.php:197
+msgid "Portugal"
+msgstr "Portugal"
+
+#: includes/admin/class-admin-helper.php:297
+#: includes/admin/class-admin-helper.php:547
+msgid "Puerto Rico"
+msgstr "پورتوریکو"
+
+#: includes/admin/class-admin-helper.php:298
+#: includes/admin/class-admin-helper.php:548
+#: includes/modules/local-seo/views/titles-options.php:198
+msgid "Qatar"
+msgstr "Qatar"
+
+#: includes/admin/class-admin-helper.php:299
+#: includes/modules/local-seo/views/titles-options.php:200
+msgid "Reunion"
+msgstr "Reunion"
+
+#: includes/admin/class-admin-helper.php:300
+#: includes/admin/class-admin-helper.php:549
+#: includes/modules/local-seo/views/titles-options.php:201
+msgid "Romania"
+msgstr "Romania"
+
+#: includes/admin/class-admin-helper.php:301
+msgid "Russian Federation"
+msgstr "فدراسیون روسیه"
+
+#: includes/admin/class-admin-helper.php:302
+#: includes/admin/class-admin-helper.php:551
+#: includes/modules/local-seo/views/titles-options.php:203
+msgid "Rwanda"
+msgstr "Rwanda"
+
+#: includes/admin/class-admin-helper.php:303
+#: includes/modules/local-seo/views/titles-options.php:206
+msgid "Saint Helena"
+msgstr "Saint Helena"
+
+#: includes/admin/class-admin-helper.php:304
+#: includes/modules/local-seo/views/titles-options.php:207
+msgid "Saint Kitts and Nevis"
+msgstr "Saint Kitts and Nevis"
+
+#: includes/admin/class-admin-helper.php:305
+#: includes/modules/local-seo/views/titles-options.php:208
+msgid "Saint Lucia"
+msgstr "Saint Lucia"
+
+#: includes/admin/class-admin-helper.php:306
+#: includes/modules/local-seo/views/titles-options.php:211
+msgid "Saint Pierre and Miquelon"
+msgstr "Saint Pierre and Miquelon"
+
+#: includes/admin/class-admin-helper.php:307
+#: includes/modules/local-seo/views/titles-options.php:212
+msgid "Saint Vincent and the Grenadines"
+msgstr "Saint Vincent and the Grenadines"
+
+#: includes/admin/class-admin-helper.php:308
+#: includes/admin/class-admin-helper.php:553
+msgid "Samoa"
+msgstr "ساموآی غربی"
+
+#: includes/admin/class-admin-helper.php:309
+#: includes/admin/class-admin-helper.php:554
+#: includes/modules/local-seo/views/titles-options.php:213
+msgid "San Marino"
+msgstr "San Marino"
+
+#: includes/admin/class-admin-helper.php:310
+msgid "Sao Tome and Principe"
+msgstr "سائوتومه و پرنسیپه"
+
+#: includes/admin/class-admin-helper.php:311
+#: includes/admin/class-admin-helper.php:555
+#: includes/modules/local-seo/views/titles-options.php:214
+msgid "Saudi Arabia"
+msgstr "Saudi Arabia"
+
+#: includes/admin/class-admin-helper.php:312
+#: includes/admin/class-admin-helper.php:556
+#: includes/modules/local-seo/views/titles-options.php:215
+msgid "Senegal"
+msgstr "Senegal"
+
+#: includes/admin/class-admin-helper.php:313
+#: includes/admin/class-admin-helper.php:557
+#: includes/modules/local-seo/views/titles-options.php:216
+msgid "Serbia"
+msgstr "Serbia"
+
+#: includes/admin/class-admin-helper.php:314
+#: includes/admin/class-admin-helper.php:517
+#: includes/modules/local-seo/views/titles-options.php:168
+msgid "Montenegro"
+msgstr "Montenegro"
+
+#: includes/admin/class-admin-helper.php:315
+#: includes/admin/class-admin-helper.php:558
+#: includes/modules/local-seo/views/titles-options.php:217
+msgid "Seychelles"
+msgstr "Seychelles"
+
+#: includes/admin/class-admin-helper.php:316
+#: includes/admin/class-admin-helper.php:559
+#: includes/modules/local-seo/views/titles-options.php:218
+msgid "Sierra Leone"
+msgstr "Sierra Leone"
+
+#: includes/admin/class-admin-helper.php:317
+#: includes/admin/class-admin-helper.php:560
+#: includes/modules/local-seo/views/titles-options.php:219
+msgid "Singapore"
+msgstr "Singapore"
+
+#: includes/admin/class-admin-helper.php:318
+#: includes/admin/class-admin-helper.php:562
+#: includes/modules/local-seo/views/titles-options.php:220
+msgid "Slovakia"
+msgstr "Slovakia"
+
+#: includes/admin/class-admin-helper.php:319
+#: includes/admin/class-admin-helper.php:563
+#: includes/modules/local-seo/views/titles-options.php:221
+msgid "Slovenia"
+msgstr "Slovenia"
+
+#: includes/admin/class-admin-helper.php:320
+#: includes/admin/class-admin-helper.php:564
+#: includes/modules/local-seo/views/titles-options.php:222
+msgid "Solomon Islands"
+msgstr "Solomon Islands"
+
+#: includes/admin/class-admin-helper.php:321
+#: includes/admin/class-admin-helper.php:565
+#: includes/modules/local-seo/views/titles-options.php:223
+msgid "Somalia"
+msgstr "Somalia"
+
+#: includes/admin/class-admin-helper.php:322
+#: includes/admin/class-admin-helper.php:566
+#: includes/modules/local-seo/views/titles-options.php:224
+msgid "South Africa"
+msgstr "South Africa"
+
+#: includes/admin/class-admin-helper.php:323
+msgid "South Georgia and the South Sandwich Islands"
+msgstr "جورجیا جنوبی و جزایر ساندویچ جنوبی"
+
+#: includes/admin/class-admin-helper.php:324
+#: includes/admin/class-admin-helper.php:569
+#: includes/modules/local-seo/views/titles-options.php:228
+msgid "Spain"
+msgstr "Spain"
+
+#: includes/admin/class-admin-helper.php:325
+#: includes/admin/class-admin-helper.php:570
+#: includes/modules/local-seo/views/titles-options.php:229
+msgid "Sri Lanka"
+msgstr "Sri Lanka"
+
+#: includes/admin/class-admin-helper.php:326
+#: includes/admin/class-admin-helper.php:577
+#: includes/modules/local-seo/views/titles-options.php:230
+msgid "Sudan"
+msgstr "Sudan"
+
+#: includes/admin/class-admin-helper.php:327
+#: includes/admin/class-admin-helper.php:578
+#: includes/modules/local-seo/views/titles-options.php:231
+msgid "Suriname"
+msgstr "Suriname"
+
+#: includes/admin/class-admin-helper.php:328
+#: includes/modules/local-seo/views/titles-options.php:232
+msgid "Svalbard and Jan Mayen"
+msgstr "Svalbard and Jan Mayen"
+
+#: includes/admin/class-admin-helper.php:329
+#: includes/admin/class-admin-helper.php:580
+#: includes/modules/local-seo/views/titles-options.php:233
+msgid "Swaziland"
+msgstr "Swaziland"
+
+#: includes/admin/class-admin-helper.php:330
+#: includes/admin/class-admin-helper.php:581
+#: includes/modules/local-seo/views/titles-options.php:234
+msgid "Sweden"
+msgstr "Sweden"
+
+#: includes/admin/class-admin-helper.php:331
+#: includes/admin/class-admin-helper.php:582
+#: includes/modules/local-seo/views/titles-options.php:235
+msgid "Switzerland"
+msgstr "Switzerland"
+
+#: includes/admin/class-admin-helper.php:332
+msgid "Syrian Arab Republic"
+msgstr "جمهوری عربی سوریه"
+
+#: includes/admin/class-admin-helper.php:333
+msgid "Taiwan, Province of China"
+msgstr "تایوان ، متعلق به چین"
+
+#: includes/admin/class-admin-helper.php:334
+#: includes/admin/class-admin-helper.php:586
+#: includes/modules/local-seo/views/titles-options.php:238
+msgid "Tajikistan"
+msgstr "Tajikistan"
+
+#: includes/admin/class-admin-helper.php:335
+msgid "Tanzania, United Republic of"
+msgstr "جمهوری متحده تانزانیا"
+
+#: includes/admin/class-admin-helper.php:336
+#: includes/admin/class-admin-helper.php:588
+#: includes/modules/local-seo/views/titles-options.php:240
+msgid "Thailand"
+msgstr "Thailand"
+
+#: includes/admin/class-admin-helper.php:337
+#: includes/admin/class-admin-helper.php:589
+#: includes/modules/local-seo/views/titles-options.php:241
+msgid "Timor-Leste"
+msgstr "Timor-Leste"
+
+#: includes/admin/class-admin-helper.php:338
+#: includes/admin/class-admin-helper.php:590
+#: includes/modules/local-seo/views/titles-options.php:242
+msgid "Togo"
+msgstr "Togo"
+
+#: includes/admin/class-admin-helper.php:339
+#: includes/modules/local-seo/views/titles-options.php:243
+msgid "Tokelau"
+msgstr "Tokelau"
+
+#: includes/admin/class-admin-helper.php:340
+#: includes/admin/class-admin-helper.php:591
+#: includes/modules/local-seo/views/titles-options.php:244
+msgid "Tonga"
+msgstr "Tonga"
+
+#: includes/admin/class-admin-helper.php:341
+#: includes/modules/local-seo/views/titles-options.php:245
+msgid "Trinidad and Tobago"
+msgstr "Trinidad and Tobago"
+
+#: includes/admin/class-admin-helper.php:342
+#: includes/admin/class-admin-helper.php:593
+#: includes/modules/local-seo/views/titles-options.php:246
+msgid "Tunisia"
+msgstr "Tunisia"
+
+#: includes/admin/class-admin-helper.php:343
+#: includes/admin/class-admin-helper.php:594
+#: includes/modules/local-seo/views/titles-options.php:247
+msgid "Turkey"
+msgstr "Turkey"
+
+#: includes/admin/class-admin-helper.php:344
+#: includes/admin/class-admin-helper.php:595
+#: includes/modules/local-seo/views/titles-options.php:248
+msgid "Turkmenistan"
+msgstr "Turkmenistan"
+
+#: includes/admin/class-admin-helper.php:345
+#: includes/modules/local-seo/views/titles-options.php:249
+msgid "Turks and Caicos Islands"
+msgstr "Turks and Caicos Islands"
+
+#: includes/admin/class-admin-helper.php:346
+#: includes/admin/class-admin-helper.php:597
+#: includes/modules/local-seo/views/titles-options.php:250
+msgid "Tuvalu"
+msgstr "Tuvalu"
+
+#: includes/admin/class-admin-helper.php:347
+#: includes/admin/class-admin-helper.php:599
+#: includes/modules/local-seo/views/titles-options.php:251
+msgid "Uganda"
+msgstr "Uganda"
+
+#: includes/admin/class-admin-helper.php:348
+#: includes/admin/class-admin-helper.php:600
+#: includes/modules/local-seo/views/titles-options.php:252
+msgid "Ukraine"
+msgstr "Ukraine"
+
+#: includes/admin/class-admin-helper.php:349
+#: includes/admin/class-admin-helper.php:601
+#: includes/modules/local-seo/views/titles-options.php:253
+msgid "United Arab Emirates"
+msgstr "United Arab Emirates"
+
+#: includes/admin/class-admin-helper.php:350
+#: includes/admin/class-admin-helper.php:602
+msgid "United Kingdom"
+msgstr "انگلستان"
+
+#: includes/admin/class-admin-helper.php:351
+#: includes/admin/class-admin-helper.php:603
+msgid "United States"
+msgstr "آمریکا"
+
+#: includes/admin/class-admin-helper.php:352
+msgid "United States Minor Outlying Islands"
+msgstr "جزایر کوچک حاشیه های ایالات متحده"
+
+#: includes/admin/class-admin-helper.php:353
+#: includes/admin/class-admin-helper.php:604
+#: includes/modules/local-seo/views/titles-options.php:256
+msgid "Uruguay"
+msgstr "Uruguay"
+
+#: includes/admin/class-admin-helper.php:354
+#: includes/admin/class-admin-helper.php:605
+#: includes/modules/local-seo/views/titles-options.php:257
+msgid "Uzbekistan"
+msgstr "Uzbekistan"
+
+#: includes/admin/class-admin-helper.php:355
+#: includes/admin/class-admin-helper.php:606
+#: includes/modules/local-seo/views/titles-options.php:258
+msgid "Vanuatu"
+msgstr "Vanuatu"
+
+#: includes/admin/class-admin-helper.php:356
+#: includes/admin/class-admin-helper.php:607
+#: includes/modules/local-seo/views/titles-options.php:260
+msgid "Venezuela"
+msgstr "Venezuela"
+
+#: includes/admin/class-admin-helper.php:357
+msgid "Viet Nam"
+msgstr "ویتنام"
+
+#: includes/admin/class-admin-helper.php:358
+msgid "Virgin Islands, British"
+msgstr "جزایر ویرجین، بریتانیا"
+
+#: includes/admin/class-admin-helper.php:359
+msgid "Virgin Islands, U.S."
+msgstr "جزایر ویرجین، ایالات متحده آمریکا."
+
+#: includes/admin/class-admin-helper.php:360
+#: includes/modules/local-seo/views/titles-options.php:262
+msgid "Wallis and Futuna"
+msgstr "Wallis and Futuna"
+
+#: includes/admin/class-admin-helper.php:361
+#: includes/admin/class-admin-helper.php:610
+#: includes/modules/local-seo/views/titles-options.php:263
+msgid "Western Sahara"
+msgstr "Western Sahara"
+
+#: includes/admin/class-admin-helper.php:362
+#: includes/admin/class-admin-helper.php:611
+#: includes/modules/local-seo/views/titles-options.php:265
+msgid "Yemen"
+msgstr "Yemen"
+
+#: includes/admin/class-admin-helper.php:363
+#: includes/admin/class-admin-helper.php:612
+#: includes/modules/local-seo/views/titles-options.php:266
+msgid "Zambia"
+msgstr "Zambia"
+
+#: includes/admin/class-admin-helper.php:364
+#: includes/admin/class-admin-helper.php:613
+#: includes/modules/local-seo/views/titles-options.php:267
+msgid "Zimbabwe"
+msgstr "Zimbabwe"
+
+#: includes/admin/class-admin-helper.php:377
+msgid "Aland Islands"
+msgstr "جزایر الند"
+
+#: includes/admin/class-admin-helper.php:385
+msgid "Antigua & Barbuda"
+msgstr "آنتیگوا و باربودا"
+
+#: includes/admin/class-admin-helper.php:403
+msgid "Bosnia & Herzegovina"
+msgstr "بوسنی و هرزگوین"
+
+#: includes/admin/class-admin-helper.php:407
+#: includes/modules/local-seo/views/titles-options.php:57
+msgid "British Virgin Islands"
+msgstr "British Virgin Islands"
+
+#: includes/admin/class-admin-helper.php:408
+#: includes/modules/local-seo/views/titles-options.php:58
+msgid "Brunei"
+msgstr "Brunei"
+
+#: includes/admin/class-admin-helper.php:416
+msgid "Caribbean Netherlands"
+msgstr "کارائیب هلند"
+
+#: includes/admin/class-admin-helper.php:425
+msgid "Congo - Brazzaville"
+msgstr "کنگو - برازاویل"
+
+#: includes/admin/class-admin-helper.php:426
+msgid "Congo - Kinshasa"
+msgstr "کنگو - کینشاسا"
+
+#: includes/admin/class-admin-helper.php:431
+#: includes/modules/local-seo/views/titles-options.php:81
+msgid "Curaçao"
+msgstr "Curaçao"
+
+#: includes/admin/class-admin-helper.php:433
+msgid "Czechia"
+msgstr "چک"
+
+#: includes/admin/class-admin-helper.php:445
+msgid "Falkland Islands (Islas Malvinas)"
+msgstr "جزایر فالکلند (جزایر فالکلند)"
+
+#: includes/admin/class-admin-helper.php:464
+#: includes/modules/local-seo/views/titles-options.php:114
+msgid "Guernsey"
+msgstr "Guernsey"
+
+#: includes/admin/class-admin-helper.php:475
+#: includes/modules/local-seo/views/titles-options.php:126
+msgid "Iran"
+msgstr "ایران"
+
+#: includes/admin/class-admin-helper.php:478
+#: includes/modules/local-seo/views/titles-options.php:128
+msgid "Isle of Man"
+msgstr "Isle of Man"
+
+#: includes/admin/class-admin-helper.php:483
+#: includes/modules/local-seo/views/titles-options.php:134
+msgid "Jersey"
+msgstr "Jersey"
+
+#: includes/admin/class-admin-helper.php:488
+msgid "Kosovo"
+msgstr "کوزوو"
+
+#: includes/admin/class-admin-helper.php:491
+#: includes/modules/local-seo/views/titles-options.php:141
+msgid "Laos"
+msgstr "Laos"
+
+#: includes/admin/class-admin-helper.php:495
+#: includes/modules/local-seo/views/titles-options.php:146
+msgid "Libya"
+msgstr "Libya"
+
+#: includes/admin/class-admin-helper.php:499
+msgid "Macau"
+msgstr "ماکائو"
+
+#: includes/admin/class-admin-helper.php:500
+#: includes/modules/local-seo/views/titles-options.php:151
+msgid "Macedonia"
+msgstr "Macedonia"
+
+#: includes/admin/class-admin-helper.php:513
+#: includes/modules/local-seo/views/titles-options.php:164
+msgid "Micronesia"
+msgstr "Micronesia"
+
+#: includes/admin/class-admin-helper.php:514
+#: includes/modules/local-seo/views/titles-options.php:165
+msgid "Moldova"
+msgstr "Moldova"
+
+#: includes/admin/class-admin-helper.php:521
+msgid "Myanmar (Burma)"
+msgstr "میانمار (برمه)"
+
+#: includes/admin/class-admin-helper.php:533
+#: includes/modules/local-seo/views/titles-options.php:185
+msgid "North Korea"
+msgstr "North Korea"
+
+#: includes/admin/class-admin-helper.php:539
+msgid "Palestine"
+msgstr "فلسطین"
+
+#: includes/admin/class-admin-helper.php:550
+#: includes/modules/local-seo/views/titles-options.php:202
+msgid "Russia"
+msgstr "Russia"
+
+#: includes/admin/class-admin-helper.php:552
+msgid "Réunion"
+msgstr "ملاقات"
+
+#: includes/admin/class-admin-helper.php:561
+msgid "Sint Maarten"
+msgstr "سنت مارتن"
+
+#: includes/admin/class-admin-helper.php:567
+#: includes/modules/local-seo/views/titles-options.php:226
+msgid "South Korea"
+msgstr "South Korea"
+
+#: includes/admin/class-admin-helper.php:568
+#: includes/modules/local-seo/views/titles-options.php:227
+msgid "South Sudan"
+msgstr "South Sudan"
+
+#: includes/admin/class-admin-helper.php:571
+msgid "St. Helena"
+msgstr "سنت هلن"
+
+#: includes/admin/class-admin-helper.php:572
+msgid "St. Kitts & Nevis"
+msgstr "سنت کیتس و نویس"
+
+#: includes/admin/class-admin-helper.php:573
+msgid "St. Lucia"
+msgstr "خیابان لوسیا"
+
+#: includes/admin/class-admin-helper.php:574
+msgid "St. Martin"
+msgstr "خیابان مارتین"
+
+#: includes/admin/class-admin-helper.php:575
+msgid "St. Pierre & Miquelon"
+msgstr "سنت پیر و میکلون"
+
+#: includes/admin/class-admin-helper.php:576
+msgid "St. Vincent & Grenadines"
+msgstr "سنت وینسنت و گرنادین"
+
+#: includes/admin/class-admin-helper.php:579
+msgid "Svalbard & Jan Mayen"
+msgstr "سوالبارد و یان ماین"
+
+#: includes/admin/class-admin-helper.php:583
+#: includes/modules/local-seo/views/titles-options.php:236
+msgid "Syria"
+msgstr "Syria"
+
+#: includes/admin/class-admin-helper.php:584
+msgid "São Tomé & Príncipe"
+msgstr "سائوتومه و پرینسیپ"
+
+#: includes/admin/class-admin-helper.php:585
+#: includes/modules/local-seo/views/titles-options.php:237
+msgid "Taiwan"
+msgstr "Taiwan"
+
+#: includes/admin/class-admin-helper.php:587
+#: includes/modules/local-seo/views/titles-options.php:239
+msgid "Tanzania"
+msgstr "Tanzania"
+
+#: includes/admin/class-admin-helper.php:592
+msgid "Trinidad & Tobago"
+msgstr "ترینیداد و توباگو"
+
+#: includes/admin/class-admin-helper.php:596
+msgid "Turks & Caicos Islands"
+msgstr "جزایر تورکس و کایکوس"
+
+#: includes/admin/class-admin-helper.php:598
+msgid "U.S. Virgin Islands"
+msgstr "جزایر ویرجین ایالات متحده"
+
+#: includes/admin/class-admin-helper.php:608
+#: includes/modules/local-seo/views/titles-options.php:261
+msgid "Vietnam"
+msgstr "Vietnam"
+
+#: includes/admin/class-admin-helper.php:609
+msgid "Wallis & Futuna"
+msgstr "والیس و فوتونا"
+
+#: includes/admin/class-admin-helper.php:614
+msgid "Unknown Region"
+msgstr "ناحیۀ ناشناخته"
+
+#: includes/admin/class-admin-helper.php:652
+msgid "Could not generate. Please try again later."
+msgstr "ایجاد نشد. لطفاً بعداً دوباره امتحان کنید."
+
+#: includes/admin/class-admin.php:101
+msgid "Special Sitemaps:"
+msgstr "نقشه‌های سایت ویژه:"
+
+#: includes/admin/class-admin.php:122
+msgid "Enable Search Intent"
+msgstr "فعال‌سازی جستجوی هدفمند"
+
+#: includes/admin/class-admin.php:124
+#, php-format
+msgid "Determine the Keyword's Search Intent for Writing Tailored Content. %s"
+msgstr "هدف جستجوی کلمه کلیدی را برای نوشتن محتوای متناسب تعیین کنید. %s"
+
+#: includes/admin/class-admin.php:124
+msgid "Read more"
+msgstr "مطالعه بیشتر"
+
+#: includes/admin/class-api.php:238
+msgid "Unknown error, call getLastResponse() to find out what happened."
+msgstr "خطای ناشناخته، برای فهمیدن علت، تابع getLastResponse() را فراخوانی کنید."
+
+#: includes/admin/class-bulk-actions.php:122
+#: includes/admin/class-bulk-actions.php:313
+#, php-format
+msgid "Robots meta edited for %1$d %2$s."
+msgstr "متای ربات برای %1$d %2$s ویرایش شد."
+
+#: includes/admin/class-bulk-actions.php:144
+#: includes/admin/class-bulk-actions.php:339
+#, php-format
+msgid "%d redirection moved to Trash."
+msgid_plural "%d redirections moved to Trash."
+msgstr[0] "%d مورد از ریدایرکت‌ها به زباله‌دان منتقل شدند."
+msgstr[1] "%d ریدایرکت به زباله‌دان منتقل شد."
+
+#: includes/admin/class-bulk-actions.php:158
+#: includes/admin/class-bulk-actions.php:172
+#, php-format
+msgid "Schema edited for %1$d %2$s."
+msgstr "اسکیما برای %1$d %2$s ویرایش شد."
+
+#: includes/admin/class-bulk-actions.php:187
+#, php-format
+msgid "Custom Canonical URL removed from %1$d %2$s."
+msgstr "آدرس اینترنتی کنونیکال سفارشی از %1$d %2$s حذف شد."
+
+#: includes/admin/class-bulk-actions.php:200
+msgid "Focus keywords are not added for the selected posts. Please add the Focus keywords and try again."
+msgstr "کلمات کلیدی اصلی برای پست‌های انتخاب‌شده اضافه نشده‌اند. لطفاً کلمات کلیدی اصلی را اضافه کنید و دوباره امتحان کنید."
+
+#: includes/admin/class-bulk-actions.php:224
+#, php-format
+msgid "Search Intent updated for %d Focus Keyword."
+msgid_plural "Search Intent updated for %d Focus Keywords."
+msgstr[0] "هدف جستجو برای %d کلمه کلیدی اصلی به‌روزرسانی شد."
+msgstr[1] "هدف جستجو برای %d کلمه کلیدی اصلی به‌روزرسانی شد."
+
+#: includes/admin/class-licence-activation.php:161
+msgid "Unable to validate Rank Math SEO registration data."
+msgstr "اعتبارسنجی داده‌های ثبت نام سئو در Rank Math امکان‌پذیر نیست."
+
+#: includes/admin/class-licence-activation.php:162
+msgid "Please try reconnecting."
+msgstr "لطفا دوباره وصل شدن را امتحان کنید."
+
+#: includes/admin/class-licence-activation.php:165
+#, php-format
+msgid "If the issue persists, please try the solution described in our Knowledge Base article: %s"
+msgstr "اگر مشکل همچنان ادامه داشت، لطفاً راه حل شرح داده شده در مقاله پایگاه دانش ما را امتحان کنید: %s"
+
+#: includes/admin/class-licence-activation.php:166
+msgid "[3. Unable to Encrypt]"
+msgstr ""
+
+#: includes/admin/class-licence-activation.php:169
+#: includes/admin/class-licence-activation.php:170
+msgid "Activation failed: "
+msgstr "فعال سازی ناموفق بود:"
+
+#: includes/admin/class-licence-activation.php:169
+msgid "Site not recognized or not registered with your license - please contact your Reseller."
+msgstr "سایت شناسایی نشده یا در لایسنس شما ثبت نشده است - لطفا با نماینده فروش خود تماس بگیرید."
+
+#: includes/admin/class-licence-activation.php:170
+msgid "Invalid username or API key - please contact your Reseller."
+msgstr "نام کاربری یا کلید API نامعتبر است - لطفا با نماینده فروش خود تماس بگیرید."
+
+#: includes/admin/class-licence-activation.php:171
+#: includes/admin/class-licence-activation.php:172
+msgid "Activation denied: "
+msgstr "فعال‌سازی رد شد:"
+
+#: includes/admin/class-licence-activation.php:171
+msgid "Your account has been banned - please contact your Reseller for assistance."
+msgstr "حساب شما مسدود شده است - لطفاً برای راهنمایی با نماینده فروش خود تماس بگیرید."
+
+#: includes/admin/class-licence-activation.php:172
+msgid "This website is blocked from using the plugin - please contact your Reseller."
+msgstr "این وب‌سایت اجازه استفاده از افزونه را ندارد - لطفاً با نماینده فروش خود تماس بگیرید."
+
+#: includes/admin/class-links.php:80
+msgid "Affiliate Link Prefix"
+msgstr "پیشوند لینک همکاری در فروش"
+
+#: includes/admin/class-links.php:81
+msgid "Add the URI prefixes you use for affiliate (cloaked) links, which redirect to external sites. These will not count as internal links in the content analysis. Add one per line."
+msgstr "پیشوندهای آدرس اینترنتی مورد استفاده خود را برای لینک‌های همکاری در فروش (مخفی) که به سایت‌های خارجی ریدایرکت داده می‌شوند اضافه کنید. این‌ها به‌عنوان لینک‌های داخلی در تجزیه و تحلیل محتوا محسوب نمی‌شوند. در هر خط یکی اضافه کنید."
+
+#: includes/admin/class-links.php:88
+msgid "Example: /get/"
+msgstr "مثال: /get/"
+
+#: includes/admin/class-media-filters.php:56
+#: includes/admin/class-media-filters.php:70
+msgid "Rank Math SEO Filters"
+msgstr "فیلترهای رنک مث"
+
+#: includes/admin/class-media-filters.php:181
+msgid "Missing alt tag"
+msgstr "تگ alt موجود نیست"
+
+#: includes/admin/class-media-filters.php:182
+msgid "Missing or default title tag"
+msgstr "تگ عنوان موجود نیست یا در حالت پیش‌فرض است"
+
+#: includes/admin/class-media-filters.php:183
+msgid "Missing caption"
+msgstr "توضیحات موجود نیست"
+
+#: includes/admin/class-post-filters.php:47
+msgid "Custom Canonical URL"
+msgstr "آدرس اینترنتی کنونیکال سفارشی"
+
+#: includes/admin/class-post-filters.php:48
+msgid "Custom Meta Title"
+msgstr "عنوان متای سفارشی"
+
+#: includes/admin/class-post-filters.php:49
+msgid "Custom Meta Description"
+msgstr "توضیحات متای سفارشی"
+
+#: includes/admin/class-post-filters.php:53
+msgid "Redirected Posts"
+msgstr "پست‌های ریدایرکت شده"
+
+#: includes/admin/class-post-filters.php:57
+msgid "Orphan Posts"
+msgstr "پست های بدون دسته بندی"
+
+#: includes/admin/class-post-filters.php:61
+msgid "Filter by Schema Type"
+msgstr "فیلتر بر اساس نوع اسکیما"
+
+#: includes/admin/class-post-filters.php:78
+msgid "Turned Off"
+msgstr "خاموش"
+
+#: includes/admin/class-post-filters.php:79
+msgid "Article"
+msgstr "مقاله"
+
+#: includes/admin/class-post-filters.php:80
+msgid "Blog Post"
+msgstr "نوشته وبلاگ"
+
+#: includes/admin/class-post-filters.php:81
+msgid "News Article"
+msgstr "مقاله خبری"
+
+#: includes/admin/class-post-filters.php:82
+msgid "Book"
+msgstr "کتاب"
+
+#: includes/admin/class-post-filters.php:83
+msgid "Course"
+msgstr "دوره"
+
+#: includes/admin/class-post-filters.php:84
+msgid "Event"
+msgstr "رویداد"
+
+#: includes/admin/class-post-filters.php:85
+#: includes/class-modules.php:74
+#: includes/modules/podcast/class-podcast.php:99
+msgid "Podcast"
+msgstr "پادکست"
+
+#: includes/admin/class-post-filters.php:86
+msgid "Job Posting"
+msgstr "آگهی استخدام"
+
+#: includes/admin/class-post-filters.php:87
+#: includes/modules/podcast/views/options.php:68
+msgid "Music"
+msgstr "موسیقی"
+
+#: includes/admin/class-post-filters.php:88
+#: includes/modules/schema/class-admin.php:111
+msgid "Movie"
+msgstr "فیلم"
+
+#: includes/admin/class-post-filters.php:89
+#: includes/modules/local-seo/views/titles-options.php:276
+msgid "Person"
+msgstr "شخص"
+
+#: includes/admin/class-post-filters.php:90
+msgid "Product"
+msgstr "محصول"
+
+#: includes/admin/class-post-filters.php:91
+msgid "Recipe"
+msgstr "دستور آشپزی"
+
+#: includes/admin/class-post-filters.php:92
+msgid "Restaurant"
+msgstr "رستوران"
+
+#: includes/admin/class-post-filters.php:93
+msgid "Service"
+msgstr "خدمت"
+
+#: includes/admin/class-post-filters.php:94
+msgid "Software"
+msgstr "نرم افزار"
+
+#: includes/admin/class-post-filters.php:95
+#: includes/modules/video-sitemap/sitemap-xsl.php:152
+msgid "Video"
+msgstr "ویدئو"
+
+#: includes/admin/class-post-filters.php:96
+msgid "Dataset"
+msgstr "مجموعه داده"
+
+#: includes/admin/class-post-filters.php:97
+msgid "FAQ"
+msgstr "سوالات متداول"
+
+#: includes/admin/class-post-filters.php:98
+msgid "FactCheck"
+msgstr "بررسی دلیل"
+
+#: includes/admin/class-post-filters.php:99
+msgid "How To"
+msgstr "چگونگی"
+
+#: includes/admin/class-post-filters.php:343
+#: includes/modules/redirections/class-categories.php:340
+msgid "Clear Filter"
+msgstr "حذف فیلتر"
+
+#: includes/admin/class-quick-edit.php:62
+msgid "SEO Details"
+msgstr "جزئیات سئو"
+
+#: includes/admin/class-quick-edit.php:219
+msgid "Index"
+msgstr "ایندکس"
+
+#: includes/admin/class-quick-edit.php:220
+msgid "No Index"
+msgstr "نو ایندکس"
+
+#: includes/admin/class-quick-edit.php:221
+msgid "No Follow"
+msgstr "نو فالو"
+
+#: includes/admin/class-quick-edit.php:222
+msgid "No Archive"
+msgstr "نو آرشیو"
+
+#: includes/admin/class-quick-edit.php:223
+msgid "No Image Index"
+msgstr "تصویر نو ایندکس"
+
+#: includes/admin/class-quick-edit.php:224
+msgid "No Snippet"
+msgstr "نو اسنیپت"
+
+#: includes/admin/class-quick-edit.php:234
+#: includes/admin/class-quick-edit.php:339
+msgid "SEO Settings"
+msgstr "تنظیمات سئو"
+
+#: includes/admin/class-quick-edit.php:243
+#: includes/admin/class-quick-edit.php:343
+msgid "SEO Title"
+msgstr "عنوان سئو"
+
+#: includes/admin/class-quick-edit.php:254
+#: includes/admin/class-quick-edit.php:349
+msgid "SEO Description"
+msgstr "توضیحات سئو"
+
+#: includes/admin/class-quick-edit.php:261
+#: includes/admin/class-quick-edit.php:353
+msgid "Robots Meta"
+msgstr "متای ربات"
+
+#: includes/admin/class-quick-edit.php:279
+#: includes/admin/class-quick-edit.php:366
+msgid "Primary Focus Keyword"
+msgstr "کلمه کلیدی کانونی اصلی"
+
+#: includes/admin/class-quick-edit.php:285
+#: includes/admin/class-quick-edit.php:372
+msgid "Canonical URL"
+msgstr "آدرس اینترنتی کنونیکال"
+
+#: includes/admin/class-quick-edit.php:300
+#, php-format
+msgid "Primary %s"
+msgstr "%s اصلی"
+
+#: includes/admin/class-quick-edit.php:314
+msgid "&mdash; Not Selected &mdash;"
+msgstr "&mdash; انتخاب نشده &mdash;"
+
+#: includes/admin/class-quick-edit.php:659
+msgid "Commercial"
+msgstr "تجاری"
+
+#: includes/admin/class-quick-edit.php:660
+msgid "Informational"
+msgstr "اطلاعات"
+
+#: includes/admin/class-quick-edit.php:661
+msgid "Navigational"
+msgstr "ناوبری"
+
+#: includes/admin/class-quick-edit.php:662
+msgid "Transactional"
+msgstr "تراکنشی"
+
+#: includes/admin/csv-import-export/class-csv-import-export.php:99
+msgid "Are you sure you want to import meta data from this CSV file?"
+msgstr "آیا مطمئن هستید که می‌خواهید متادیتاها را از این فایل CSV درون‌ریزی کنید؟"
+
+#: includes/admin/csv-import-export/class-csv-import-export.php:100
+msgid "Are you sure you want to stop the import process?"
+msgstr "آیا مطمئن هستید که می‌خواهید فرآیند درون‌ریزی را متوقف کنید؟"
+
+#: includes/admin/csv-import-export/class-csv-import-export.php:117
+#: includes/modules/redirections/csv-import-redirections/class-csv-import-export-redirections.php:199
+msgid "CSV import is in progress..."
+msgstr "درون‌ریزی فایل CSV در حال انجام است..."
+
+#: includes/admin/csv-import-export/class-csv-import-export.php:131
+#: includes/admin/csv-import-export/class-exporter.php:107
+msgid "Please select at least one object type to export."
+msgstr "لطفاً حداقل یک نوع شیء را برای برون‌بری انتخاب کنید."
+
+#: includes/admin/csv-import-export/class-csv-import-export.php:136
+#: includes/modules/redirections/class-redirections.php:90
+#: includes/modules/redirections/csv-import-redirections/class-csv-import-export-redirections.php:212
+#: includes/modules/redirections/csv-import-redirections/class-csv-import-export-redirections.php:238
+msgid "Invalid nonce."
+msgstr "کلید سری وردپرس معتبر نیست."
+
+#: includes/admin/csv-import-export/class-csv-import-export.php:140
+msgid "Sorry, you are not allowed to export the content of this site."
+msgstr "با عرض معذرت، شما مجاز به برون‌بری محتوای این سایت نیستید."
+
+#: includes/admin/csv-import-export/class-csv-import-export.php:215
+#: includes/admin/csv-import-export/class-csv-import-export.php:220
+#: includes/modules/redirections/csv-import-redirections/class-csv-import-export-redirections.php:284
+#: includes/modules/redirections/csv-import-redirections/class-csv-import-export-redirections.php:289
+msgid "CSV could not be imported:"
+msgstr "درون‌ریزی فایل CSV انجام نشد:"
+
+#: includes/admin/csv-import-export/class-csv-import-export.php:225
+#: includes/modules/redirections/csv-import-redirections/class-csv-import-export-redirections.php:294
+msgid "CSV could not be imported: Upload failed."
+msgstr "درون‌ریزی فایل CSV انجام نشد: فرآیند بارگذاری ناموفق بود."
+
+#: includes/admin/csv-import-export/class-csv-import-export.php:231
+#: includes/modules/redirections/csv-import-redirections/class-csv-import-export-redirections.php:300
+msgid "CSV could not be imported: File type error."
+msgstr "درون‌ریزی فایل CSV انجام نشد: با خطای نوع فایل مواجه شد."
+
+#: includes/admin/csv-import-export/class-csv-import-export.php:284
+#: includes/modules/redirections/csv-import-redirections/class-csv-import-export-redirections.php:336
+msgid "Posts"
+msgstr "نوشته‌ها"
+
+#: includes/admin/csv-import-export/class-csv-import-export.php:285
+#: includes/modules/redirections/csv-import-redirections/class-csv-import-export-redirections.php:337
+msgid "Terms"
+msgstr "مقررات"
+
+#: includes/admin/csv-import-export/class-csv-import-export.php:286
+#: includes/modules/redirections/csv-import-redirections/class-csv-import-export-redirections.php:338
+msgid "Users"
+msgstr "کاربران"
+
+#: includes/admin/csv-import-export/class-csv-import-export.php:307
+#: includes/modules/redirections/csv-import-redirections/class-csv-import-export-redirections.php:387
+msgid "Import could not be canceled."
+msgstr "امکان لغو فرآیند درون‌ریزی وجود ندارد."
+
+#: includes/admin/csv-import-export/class-csv-import-export.php:325
+#: includes/modules/redirections/csv-import-redirections/class-csv-import-export-redirections.php:397
+msgid "CSV import canceled."
+msgstr "درون‌ریزی فایل CSV لغو شد."
+
+#: includes/admin/csv-import-export/class-csv-import-export.php:359
+#: includes/modules/redirections/csv-import-redirections/class-csv-import-export-redirections.php:435
+msgid "Import in progress..."
+msgstr "درون‌ریزی در حال انجام است..."
+
+#: includes/admin/csv-import-export/class-csv-import-export.php:362
+#: includes/modules/redirections/csv-import-redirections/class-csv-import-export-redirections.php:438
+#, php-format
+msgid "Items processed: %1$s/%2$s"
+msgstr "آیتم‌های پردازش شده: %1$s/%2$s"
+
+#: includes/admin/csv-import-export/class-csv-import-export.php:395
+#: includes/modules/redirections/csv-import-redirections/class-csv-import-export-redirections.php:472
+#, php-format
+msgid "CSV import completed. Successfully imported %d rows."
+msgstr "درون‌ریزی CSV به پایان رسید. %d ردیف با موفقیت درون‌ریزی شد."
+
+#: includes/admin/csv-import-export/class-csv-import-export.php:400
+#: includes/modules/redirections/csv-import-redirections/class-csv-import-export-redirections.php:477
+msgid "CSV import completed."
+msgstr "درون‌ریزی CSV به پایان رسید."
+
+#: includes/admin/csv-import-export/class-csv-import-export.php:403
+#: includes/modules/redirections/csv-import-redirections/class-csv-import-export-redirections.php:480
+#, php-format
+msgid "Imported %d rows."
+msgstr "%d ردیف درون‌ریزی شد."
+
+#: includes/admin/csv-import-export/class-csv-import-export.php:408
+#: includes/modules/redirections/csv-import-redirections/class-csv-import-export-redirections.php:485
+msgid "One or more errors occured while importing: "
+msgstr "هنگام درون‌ریزی یک یا چند خطا رخ داده است: "
+
+#: includes/admin/csv-import-export/class-csv-import-export.php:412
+#: includes/modules/redirections/csv-import-redirections/class-csv-import-export-redirections.php:489
+msgid "The following lines could not be imported: "
+msgstr "درون‌ریزی خطوط زیر امکان‌پذیر نیست: "
+
+#: includes/admin/csv-import-export/class-import-background-process.php:79
+#, php-format
+msgid "CSV import in progress. You can see its progress and cancel it in the %1$sImport & Export panel%2$s."
+msgstr "درون‌ریزی CSV در حال انجام است. شما می‌توانید در %1$sپنل درون‌ریزی و برون‌بری%2$s پیشرفت آن را ببینید یا درون‌ریزی را لغو کنید."
+
+#: includes/admin/csv-import-export/class-importer.php:396
+#: includes/modules/redirections/csv-import-redirections/class-importer.php:189
+msgid "Missing import file."
+msgstr "فایل درون‌ریزی وجود ندارد."
+
+#: includes/admin/csv-import-export/class-importer.php:403
+#: includes/modules/redirections/csv-import-redirections/class-importer.php:196
+msgid "Missing CSV headers."
+msgstr "هدر‌های CSV وجود ندارند."
+
+#: includes/admin/csv-import-export/class-importer.php:409
+#: includes/modules/redirections/csv-import-redirections/class-importer.php:202
+msgid "Missing one or more required columns."
+msgstr "یک یا چند ستون مورد نیاز وجود ندارند."
+
+#: includes/admin/csv-import-export/class-importer.php:419
+#: includes/modules/redirections/csv-import-redirections/class-importer.php:212
+msgid "Empty column data."
+msgstr "داده‌های ستون خالی هستند."
+
+#: includes/admin/csv-import-export/class-importer.php:429
+#: includes/modules/redirections/csv-import-redirections/class-importer.php:222
+msgid "Columns number mismatch."
+msgstr "تعداد ستون‌ها مطابقت ندارند."
+
+#: includes/admin/csv-import-export/class-importer.php:436
+msgid "Unknown object type."
+msgstr "نوع شیء نامعلوم است."
+
+#: includes/class-common.php:68
+msgid "Rich Pins Validator"
+msgstr "اعتبارسنجی Rich Pins"
+
+#: includes/class-common.php:71
+msgid "Pinterest Debugger"
+msgstr "اشکال‌زادیی Pinterest"
+
+#: includes/class-common.php:89
+msgid "Activate now"
+msgstr "فعال‌سازی"
+
+#: includes/class-modules.php:50
+#: includes/modules/news-sitemap/class-admin.php:177
+msgid "News Sitemap"
+msgstr "نقشه سایت خبری"
+
+#: includes/class-modules.php:51
+msgid "Create a News Sitemap for your news-related content. You only need a News sitemap if you plan on posting news-related content on your website."
+msgstr "برای محتوای مرتبط با خبرهای خود یک نقشه سایت خبری ایجاد کنید. تنها درصورتی که قصد انتشار مطالب مرتبط با اخبار را در وبسایت خود دارید، به نقشه سایت خبری نیاز دارید."
+
+#: includes/class-modules.php:58
+msgid "Please activate Sitemap module to use this module."
+msgstr "لطفاً برای استفاده از این ماژول، ابتدا ماژول \"نقشه سایت\" را فعال کنید."
+
+#: includes/class-modules.php:62
+#: includes/modules/video-sitemap/class-video-sitemap.php:64
+#: includes/modules/video-sitemap/sitemap-xsl.php:103
+msgid "Video Sitemap"
+msgstr "نقشه سایت ویدیویی"
+
+#: includes/class-modules.php:63
+msgid "For your video content, a Video Sitemap is a recommended step for better rankings and inclusion in the Video search."
+msgstr "برای محتوای ویدیویی شما، استفاده از یک نقشه سایت ویدیویی یک مرحله توصیه شده برای رتبه‌بندی بهتر و درج در جستجوی ویدئو است."
+
+#: includes/class-modules.php:70
+msgid "Please activate Schema & Sitemap module to use this module."
+msgstr "لطفاً برای استفاده از این ماژول، ابتدا ماژول \"اسکیما و نقشه سایت\" را فعال کنید."
+
+#: includes/class-modules.php:75
+msgid "Make your podcasts discoverable via Google Podcasts, Apple Podcasts, and similar services with Podcast RSS feed and Schema Markup generated by Rank Math."
+msgstr "پادکست‌های خود را از طریق پادکست گوگل، پادکست اپل و سرویس‌های مشابه با فید RSS پادکست و اسکیمای ایجاد شده توسط رنک مث قابل شناسایی کنید."
+
+#: includes/class-modules.php:83
+msgid "Please activate Schema module to use this module."
+msgstr "لطفاً ماژول اسکیما را برای استفاده از این ماژول فعال کنید."
+
+#: includes/class-register-vars.php:40
+#: includes/class-register-vars.php:51
+msgid "Random Word"
+msgstr "کلمه تصادفی"
+
+#: includes/class-register-vars.php:41
+msgid "Persistent random word chosen from a list"
+msgstr "کلمه تصادفی ثابت انتخاب شده از یک لیست"
+
+#: includes/class-register-vars.php:52
+msgid "Non-persistent random word chosen from a list. A new random word will be chosen on each page load."
+msgstr "کلمه تصادفی غیر پایدار انتخاب شده از یک لیست. در هر بارگذاری صفحه یک کلمه تصادفی جدید انتخاب می‌شود."
+
+#: includes/class-rest.php:129
+#: includes/modules/redirections/csv-import-redirections/class-csv-import-export-redirections.php:235
+msgid "Please select a file to import."
+msgstr "لطفاً یک فایل را برای درون‌ریزی انتخاب کنید."
+
+#: includes/class-rest.php:138
+msgid "Something went wrong! Please try again later."
+msgstr "مشکلی پیش آمد! لطفاً بعداً دوباره امتحان کنید."
+
+#: includes/class-rest.php:224
+msgid "API Key."
+msgstr "کلید API."
+
+#: includes/class-rest.php:231
+msgid "Username."
+msgstr "نام کاربری."
+
+#: includes/class-rest.php:238
+msgid "Plan."
+msgstr "پلن."
+
+#: includes/class-rest.php:245
+msgid "Keywords."
+msgstr "کلمات کلیدی."
+
+#: includes/class-rest.php:252
+msgid "Settings."
+msgstr "تنظیمات."
+
+#: includes/class-rest.php:269
+msgid "The keyword used to determine the intent."
+msgstr "کلمه کلیدی مورد استفاده برای تعیین هدف."
+
+#: includes/class-setup-wizard.php:96
+msgid "Import successful."
+msgstr "درون‌ریزی با موفقیت انجام شد."
+
+#: includes/class-setup-wizard.php:100
+msgid "No settings found to be imported."
+msgstr "هیچ تنظیماتی برای درون‌ریزی یافت نشد."
+
+#: includes/class-setup-wizard.php:192
+msgid "No file selected."
+msgstr "هیچ فایلی انتخاب نشده است."
+
+#: includes/class-setup-wizard.php:198
+msgid "Settings file could not be imported:"
+msgstr "متأسفانه فایل تنظیمات درون‌ریزی نشد:"
+
+#: includes/class-setup-wizard.php:203
+msgid "Settings could not be imported:"
+msgstr "درون‌ریزی تنظیمات انجام نشد:"
+
+#: includes/class-setup-wizard.php:208
+msgid "Settings could not be imported: Upload failed."
+msgstr "درون‌ریزی تنظیمات انجام نشد: فرآیند بارگذاری ناموفق بود."
+
+#: includes/class-thumbnail-overlays.php:151
+#: includes/class-thumbnail-overlays.php:542
+msgid "A Custom Watermark item could not be saved because the name field is empty."
+msgstr "یک آیتم واترمارک سفارشی ذخیره نمی‌شود زیرا بخش نام خالی است."
+
+#: includes/class-thumbnail-overlays.php:368
+msgid "Off"
+msgstr "خاموش"
+
+#: includes/class-thumbnail-overlays.php:378
+#: includes/class-thumbnail-overlays.php:444
+msgid "Default Thumbnail Watermark"
+msgstr "واترمارک بندانگشتی پیش‌فرض"
+
+#: includes/class-thumbnail-overlays.php:379
+#: includes/class-thumbnail-overlays.php:445
+msgid "Select the default watermark that will be applied if no specific watermark is selected."
+msgstr "یک واترمارک پیش‌فرض انتخاب کنید تا در مواقعی که هیچ واترمارک مشخصی انتخاب نشده است، واترمارک پیش‌فرض نمایش داده شود."
+
+#: includes/class-thumbnail-overlays.php:395
+msgid "Custom Image Watermarks"
+msgstr "واترمارک سفارشی تصویر"
+
+#: includes/class-thumbnail-overlays.php:396
+msgid "Add more image watermarks to choose from for the social thumbnails."
+msgstr "واترمارک تصویری بیشتری اضافه کنید تا از میان تصاویر بندانگشتی شبکه‌های اجتماعی انتخاب کنید."
+
+#: includes/class-thumbnail-overlays.php:398
+msgid "Add Watermark"
+msgstr "افزودن واترمارک"
+
+#: includes/class-thumbnail-overlays.php:399
+#: includes/modules/image-seo/options.php:157
+#: includes/modules/local-seo/views/titles-options.php:421
+#: includes/modules/local-seo/views/titles-options.php:477
+#: includes/modules/local-seo/views/titles-options.php:520
+msgid "Remove"
+msgstr "حذف کردن"
+
+#: includes/class-thumbnail-overlays.php:415
+msgid "Add Image"
+msgstr "افزودن تصویر"
+
+#: includes/class-thumbnail-overlays.php:425
+msgid "Name*"
+msgstr "نام*"
+
+#: includes/class-thumbnail-overlays.php:557
+msgid "Top Left"
+msgstr "بالا چپ"
+
+#: includes/class-thumbnail-overlays.php:558
+msgid "Top Center"
+msgstr "بالا وسط"
+
+#: includes/class-thumbnail-overlays.php:559
+msgid "Top Right"
+msgstr "بالا راست"
+
+#: includes/class-thumbnail-overlays.php:561
+msgid "Middle Left"
+msgstr "وسط چپ"
+
+#: includes/class-thumbnail-overlays.php:562
+msgid "Middle Center"
+msgstr "وسط وسط"
+
+#: includes/class-thumbnail-overlays.php:563
+msgid "Middle Right"
+msgstr "وسط راست"
+
+#: includes/class-thumbnail-overlays.php:565
+msgid "Bottom Left"
+msgstr "پایین چپ"
+
+#: includes/class-thumbnail-overlays.php:566
+msgid "Bottom Center"
+msgstr "پایین وسط"
+
+#: includes/class-thumbnail-overlays.php:567
+msgid "Bottom Right"
+msgstr "پایین راست"
+
+#: includes/modules/404-monitor/class-monitor-pro.php:61
+#: includes/modules/404-monitor/class-monitor-pro.php:100
+#: includes/views/csv-import-export-panel.php:126
+#: includes/views/csv-import-redirections-panel.php:72
+msgid "Export"
+msgstr "برون‌بری"
+
+#: includes/modules/404-monitor/class-monitor-pro.php:76
+msgid "Export 404 Logs"
+msgstr "از گزارش‌های 404 خروجی بگیرید"
+
+#: includes/modules/404-monitor/class-monitor-pro.php:78
+msgid "Export and download 404 logs from a selected period of time in the form of a CSV file. Leave the from/to fields empty to export all logs."
+msgstr "گزارش‌های 404 مربوط به یک دوره زمانی مشخص را در قالب یک فایل CSV برون‌بری و دانلود کنید. برای برون‌بری همه گزارش‌ها، فیلدهای از/به را خالی بگذارید."
+
+#: includes/modules/404-monitor/class-monitor-pro.php:87
+msgid "From date"
+msgstr "از تاریخ"
+
+#: includes/modules/404-monitor/class-monitor-pro.php:94
+msgid "To date"
+msgstr "تا تاریخ"
+
+#: includes/modules/404-monitor/class-monitor-pro.php:119
+msgid "Sorry, your user does not seem to have the necessary capabilities to export."
+msgstr "با عرض معذرت، به نظر می‌رسد کاربری شما توانایی لازم برای برون‌بری را ندارد."
+
+#: includes/modules/404-monitor/class-monitor-pro.php:123
+msgid "Nonce error. Please try again."
+msgstr "کلید سری وردپرس معتبر نیست. لطفاً دوباره تلاش کنید."
+
+#: includes/modules/404-monitor/class-monitor-pro.php:216
+msgid "Hits"
+msgstr "بازدید"
+
+#: includes/modules/acf/class-acf.php:45
+msgid "Include Images from the ACF Fields."
+msgstr "شامل تصاویر از فیلدهای ACF."
+
+#: includes/modules/acf/class-acf.php:46
+msgid "Include images added in the ACF fields."
+msgstr "شامل تصاویر اضافه شده در فیلدهای ACF."
+
+#: includes/modules/acf/class-acf.php:49
+#: includes/modules/local-seo/views/titles-options.php:351
+#: includes/modules/local-seo/views/titles-options.php:674
+#: includes/modules/local-seo/views/titles-options.php:689
+#: includes/modules/local-seo/views/titles-options.php:704
+#: includes/modules/schema/class-video.php:79
+#: includes/modules/schema/class-video.php:94
+#: includes/modules/schema/class-video.php:120
+#: includes/modules/woocommerce/class-admin.php:51
+msgid "Custom"
+msgstr "سفارشی"
+
+#: includes/modules/analytics/class-ajax.php:44
+#: includes/modules/analytics/class-ajax.php:73
+#: includes/modules/analytics/class-analytics.php:173
+msgid "Data import will not work for this service as sufficient permissions are not given."
+msgstr "درون‌ریزی داده برای این سرویس کار نخواهد کرد زیرا مجوزهای کافی داده نشده‌است."
+
+#: includes/modules/analytics/class-analytics.php:146
+msgid "AdSense"
+msgstr "AdSense"
+
+#: includes/modules/analytics/class-analytics.php:158
+msgid "Account"
+msgstr "حساب"
+
+#: includes/modules/analytics/class-analytics.php:160
+msgid "Select Account"
+msgstr "انتخاب حساب"
+
+#: includes/modules/analytics/class-analytics.php:311
+msgid "Post Analytics"
+msgstr "انتشار آنالیتیکس"
+
+#: includes/modules/analytics/class-analytics.php:313
+msgid "Analytics Report"
+msgstr "گزارش‌گیری از آنالیتیکس"
+
+#: includes/modules/analytics/class-analytics.php:368
+#: includes/modules/analytics/class-analytics.php:387
+msgid "Country"
+msgstr "کشور"
+
+#: includes/modules/analytics/class-analytics.php:452
+msgid "Enter the number of days to keep Analytics data in your database. The maximum allowed days are 180. Though, 2x data will be stored in the DB for calculating the difference properly."
+msgstr "تعداد روزهایی را که میخواهید داده‌های آنالیتیکس در پایگاه داده شما نگهداری شوند وارد کنید. حداکثر روزهای مجاز 180 است. اگرچه داده‌های 2x (دو برابر آن بازه زمانی) برای محاسبه صحیح تفاوت در پایگاه داده ذخیره می‌شوند."
+
+#: includes/modules/analytics/class-analytics.php:473
+msgid "Monitor SEO Performance"
+msgstr "مانیتور عمکرد سئو"
+
+#: includes/modules/analytics/class-analytics.php:476
+#, php-format
+msgid "This option allows you to monitor the SEO performance of all of your sites in one centralized dashboard on RankMath.com, so you can check up on sites at a glance. <a href=\"%1$s\" target=\"_blank\">Learn more</a>."
+msgstr "این گزینه به شما امکان می‌دهد عملکرد سئو کلیۀ سایت‌های خود را در یک پیشخوان متمرکز در سایت RankMath.com کنترل کنید، بنابراین می‌توانید با یک نگاه در سایت‌ها چک کنید. <a href=\"%1$s\" target=\"_blank\">در این مورد بیشتر بدانید</a>."
+
+#: includes/modules/analytics/class-analytics.php:488
+msgid "Google Core Updates in the Graphs"
+msgstr "به‌روز رسانی‌های هسته گوگل در نمودارها"
+
+#: includes/modules/analytics/class-analytics.php:491
+#, php-format
+msgid "This option allows you to show %s in the Analytics graphs."
+msgstr "این گزینه به شما امکان می‌دهد %s را در نمودارهای آنالیز نشان دهید."
+
+#: includes/modules/analytics/class-analytics.php:492
+msgid "Google Core Updates"
+msgstr "آپدیت‌های هسته گوگل"
+
+#: includes/modules/analytics/class-analytics.php:619
+msgid "AdSense: "
+msgstr "ادسنس:"
+
+#: includes/modules/analytics/class-analytics.php:620
+msgid "Analytics: "
+msgstr "تجزیه و تحلیل:"
+
+#: includes/modules/analytics/class-analytics.php:777
+msgid "Search Traffic:"
+msgstr "ترافیک جستجو:"
+
+#: includes/modules/analytics/class-analytics.php:778
+msgid "Search Impression:"
+msgstr "نمایش جستجو:"
+
+#: includes/modules/analytics/class-email-reports.php:121
+#: includes/modules/local-seo/views/titles-options.php:327
+msgid "Logo"
+msgstr "لوگو"
+
+#: includes/modules/analytics/class-email-reports.php:177
+msgid "Every 15 Days"
+msgstr "هر 15 روز"
+
+#: includes/modules/analytics/class-email-reports.php:183
+msgid "Every 7 Days"
+msgstr "هر روز هفته"
+
+#: includes/modules/analytics/class-email-reports.php:193
+#: includes/modules/analytics/class-email-reports.php:322
+msgid "Include Only Tracked Keywords"
+msgstr "شامل فقط کلمات کلیدی پیگیری شده است"
+
+#: includes/modules/analytics/class-email-reports.php:194
+msgid "When enabled, the Winning Keywords section will only show Tracked Keywords."
+msgstr "وقتی فعال باشد، بخش کلمات کلیدی برنده فقط کلمات کلیدی پیگیری شده را نشان می‌دهد."
+
+#: includes/modules/analytics/class-email-reports.php:209
+msgid "Report Email Address"
+msgstr "آدرس ایمیل گزارش"
+
+#: includes/modules/analytics/class-email-reports.php:210
+msgid "Address where the reports will be sent. You can add multiple recipients separated with commas."
+msgstr "آدرس محل ارسال گزارش می‌توانید چندین گیرنده را با کاما از هم جدا کنید و اضافه نمایید."
+
+#: includes/modules/analytics/class-email-reports.php:221
+msgid "Report Email Subject"
+msgstr "موضوع ایمیل گزارش"
+
+#: includes/modules/analytics/class-email-reports.php:222
+msgid "Subject of the report emails."
+msgstr "موضوع ایمیل‌های گزارش."
+
+#: includes/modules/analytics/class-email-reports.php:233
+msgid "Report Logo"
+msgstr "لوگوی گزارش"
+
+#: includes/modules/analytics/class-email-reports.php:234
+msgid "Logo appearing in the header part of the report."
+msgstr "لوگو در قسمت هدر گزارش ظاهر می‌شود."
+
+#: includes/modules/analytics/class-email-reports.php:246
+msgid "Logo Link"
+msgstr "لینک لوگو"
+
+#: includes/modules/analytics/class-email-reports.php:247
+msgid "URL where the logo link should point to."
+msgstr "آدرس URL جایی که لینک لوگو باید به آن اشاره کند."
+
+#: includes/modules/analytics/class-email-reports.php:258
+msgid "Report Header Background"
+msgstr "پس زمینه هدر گزارش"
+
+#: includes/modules/analytics/class-email-reports.php:259
+msgid "Color hex code or any other valid value for the <code>background:</code> CSS property."
+msgstr "کد هگز رنگ یا هر مقدار معتبر دیگری برای ویژگی <code>پس زمینه:</code> CSS."
+
+#: includes/modules/analytics/class-email-reports.php:273
+msgid "Link to Full Report"
+msgstr "لینک به گزارش کامل"
+
+#: includes/modules/analytics/class-email-reports.php:274
+msgid "Select whether to include a link to the Full Report admin page in the email or not."
+msgstr "انتخاب کنید که آیا لینکی به صفحۀ مدیریت گزارش کامل در ایمیل اضافه شود یا خیر."
+
+#: includes/modules/analytics/class-email-reports.php:285
+msgid "Report Top Text"
+msgstr "متن بالای گزارش"
+
+#: includes/modules/analytics/class-email-reports.php:286
+msgid "Text or basic HTML to insert below the title."
+msgstr "متن یا HTML اصلی برای درج زیر عنوان."
+
+#: includes/modules/analytics/class-email-reports.php:297
+msgid "Include Sections"
+msgstr "شامل بخش‌ها"
+
+#: includes/modules/analytics/class-email-reports.php:298
+msgid "Select which tables to show in the report."
+msgstr "جداول را برای نمایش در گزارش انتخاب کنید."
+
+#: includes/modules/analytics/class-email-reports.php:300
+msgid "Basic Summary"
+msgstr "خلاصه اولیه"
+
+#: includes/modules/analytics/class-email-reports.php:301
+msgid "Positions Summary"
+msgstr "خلاصه موقعیت‌ها"
+
+#: includes/modules/analytics/class-email-reports.php:302
+#: includes/modules/analytics/views/email-reports/sections/winning-posts.php:21
+msgid "Top Winning Posts"
+msgstr "نوشته‌های برنده برتر"
+
+#: includes/modules/analytics/class-email-reports.php:303
+#: includes/modules/analytics/views/email-reports/sections/losing-posts.php:21
+msgid "Top Losing Posts"
+msgstr "نوشته‌های برتر"
+
+#: includes/modules/analytics/class-email-reports.php:304
+#: includes/modules/analytics/views/email-reports/sections/winning-keywords.php:21
+msgid "Top Winning Keywords"
+msgstr "برنده‌ترین کلمه‌های کلیدی"
+
+#: includes/modules/analytics/class-email-reports.php:305
+#: includes/modules/analytics/views/email-reports/sections/losing-keywords.php:21
+msgid "Top Losing Keywords"
+msgstr "کلمه‌های کلیدی پربازدید"
+
+#: includes/modules/analytics/class-email-reports.php:323
+msgid "When enabled, the Winning Keywords and Losing Keywords sections will only show Tracked Keywords."
+msgstr "وقتی فعال باشد، بخش‌های کلیدواژه‌های برنده و کلیدواژه‌های بازنده فقط کلمات کلیدی پیگیری شده را نشان می‌دهند."
+
+#: includes/modules/analytics/class-email-reports.php:334
+msgid "Report Footer Text"
+msgstr "متن فوتر گزارش"
+
+#: includes/modules/analytics/class-email-reports.php:335
+msgid "Text or basic HTML to insert in the footer area."
+msgstr "متن یا HTML اصلی برای قرار دادن در بخش فوتر."
+
+#: includes/modules/analytics/class-email-reports.php:346
+msgid "Additional CSS code"
+msgstr "کد CSS اضافی"
+
+#: includes/modules/analytics/class-email-reports.php:347
+msgid "Additional CSS code to customize the appearance of the reports. Insert the CSS code directly, without the wrapping style tag. Please note that the CSS support is limited in email clients and the appearance may vary greatly."
+msgstr "کد CSS اضافی برای سفارشی کردن ظاهر گزارش‌ها. کد CSS را مستقیماً بدون تگ wrapping style وارد کنید. لطفاً توجه داشته باشید که پشتیبانی CSS در ایمیل مشتریان محدود است و ظاهر ممکن است بسیار متفاوت باشد."
+
+#: includes/modules/analytics/class-email-reports.php:365
+#, php-format
+msgid "This email was sent to you as a registered member of %s."
+msgstr "این اییمل به عنوان عضو ثبت شده %s برای شما ارسال شده است."
+
+#: includes/modules/analytics/class-email-reports.php:368
+#, php-format
+msgid "To update your email preferences, %s. ###ADDRESS###"
+msgstr "برای به‌روز رسانی تنظیمات ترجیحات ایمیل، %s. ###ADDRESS###"
+
+#: includes/modules/analytics/class-email-reports.php:368
+msgid "click here"
+msgstr "اینجا کلیک کنید"
+
+#: includes/modules/analytics/class-email-reports.php:445
+msgid "Preview"
+msgstr "پیش‌نمایش"
+
+#: includes/modules/analytics/class-email-reports.php:475
+#, php-format
+msgid "Rank Math [SEO Report] - %s"
+msgstr "رنک مث [گزارش سئو] - %s"
+
+#: includes/modules/analytics/class-rest.php:520
+msgid "An error occurred while running the SEO analysis."
+msgstr "هنگام اجرای تحلیل سئو خطایی روی داد."
+
+#: includes/modules/analytics/class-rest.php:525
+#: includes/modules/analytics/class-rest.php:536
+#, php-format
+msgid "SEO Analysis failed: %s"
+msgstr "تحلیل سئو ناموفق بود: %s"
+
+#: includes/modules/analytics/class-rest.php:531
+msgid "No results found for the SEO analysis."
+msgstr "هیچ نتیجه‌ای برای تحلیل سئو یافت نشد."
+
+#: includes/modules/analytics/class-rest.php:602
+msgid "Keyword to search."
+msgstr "کلمه کلیدی برای جستجو."
+
+#: includes/modules/analytics/class-rest.php:625
+msgid "Query to search."
+msgstr "پرس‌وجو برای جستجو."
+
+#: includes/modules/analytics/class-rest.php:634
+#: includes/modules/analytics/class-rest.php:664
+#: includes/modules/analytics/class-rest.php:719
+#: includes/modules/analytics/class-rest.php:787
+#: includes/modules/analytics/class-rest.php:815
+#, php-format
+msgid "The %s parameter must not be empty."
+msgstr "پارامتر %s نباید خالی باشد."
+
+#: includes/modules/analytics/class-rest.php:655
+msgid "Keyword to add."
+msgstr "کلمه کلیدی برای افزودن."
+
+#: includes/modules/analytics/class-rest.php:685
+msgid "Data to add."
+msgstr "داده برای افزودن."
+
+#: includes/modules/analytics/class-rest.php:728
+#, php-format
+msgid "The %s parameter must be numeric."
+msgstr "پارامتر %s باید عددی باشد."
+
+#: includes/modules/analytics/class-rest.php:738
+#, php-format
+msgid "The %s parameter must be array."
+msgstr "پارامتر %s باید از نوع آرایه باشد."
+
+#: includes/modules/analytics/class-rest.php:747
+#, php-format
+msgid "The %s parameter must be valid post type."
+msgstr "پارامتر %s باید از نوع پست معتبر باشد."
+
+#: includes/modules/analytics/class-rest.php:757
+#: includes/modules/analytics/class-rest.php:834
+#: includes/modules/analytics/class-rest.php:853
+#, php-format
+msgid "The %s parameter must be boolean."
+msgstr "پارامتر %s باید از نوع بولی باشد."
+
+#: includes/modules/analytics/class-rest.php:778
+msgid "Record id."
+msgstr "شناسه رکورد."
+
+#: includes/modules/analytics/class-rest.php:796
+#, php-format
+msgid "The %s parameter must be integer."
+msgstr "پارامتر %s باید عدد صحیح باشد."
+
+#: includes/modules/analytics/class-rest.php:806
+msgid "Post id."
+msgstr "شناسه پست."
+
+#: includes/modules/analytics/class-rest.php:825
+msgid "Force update pagespeed."
+msgstr "به‌روزرسانی اجباری سرعت صفحه."
+
+#: includes/modules/analytics/class-rest.php:844
+msgid "Is admin bar."
+msgstr "نوار مدیریت است."
+
+#: includes/modules/analytics/class-rest.php:874
+msgid "Order sort attribute ascending or descending."
+msgstr "ویژگی مرتب‌سازی ترتیبی (صعودی یا نزولی)."
+
+#: includes/modules/analytics/class-rest.php:883
+msgid "Sort collection by post attribute."
+msgstr "مرتب‌سازی مجموعه بر اساس ویژگی پست."
+
+#: includes/modules/analytics/views/email-reports/header-after.php:17
+msgid "SEO Report of Your Website"
+msgstr "گزارش سئوی وب سایت شما"
+
+#: includes/modules/analytics/views/email-reports/header-after.php:25
+msgid "FULL REPORT"
+msgstr "گزارش کامل"
+
+#: includes/modules/analytics/views/email-reports/header-after.php:26
+msgid "External Link Icon"
+msgstr "آیکون لینک خارجی"
+
+#: includes/modules/analytics/views/email-reports/header-after.php:37
+msgid "Uh-oh"
+msgstr "اوه"
+
+#: includes/modules/analytics/views/email-reports/header-after.php:38
+msgid "It seems that there are no stats to show right now."
+msgstr "به نظر می‌رسد که در حال حاضر هیچ آماری برای نمایش دادن وجود ندارد."
+
+#: includes/modules/analytics/views/email-reports/header-after.php:40
+#, php-format
+msgid "If you can see the site data in your Search Console and Analytics accounts, but not here, then %1$s try reconnecting your account %2$s and make sure that the correct properties are selected in the %1$s Analytics Settings%2$s."
+msgstr "اگر می‌توانید داده‌های سایت را در کنسول جستجو و حساب‌های آنالیز خود ببینید، اما نه در اینجا، سپس سعی کنید %1$s حساب خود را مجدد متصل کنید %2$s و مطمئن شوید که ویژگی‌های صحیح را در تنظیمات %1$s Analytics%2$s انتخاب شده است."
+
+#: includes/modules/analytics/views/email-reports/report.php:35
+msgid "VIEW DETAILED ANALYTICS"
+msgstr "مشاهده تجزیه و تحلیل دقیق"
+
+#: includes/modules/analytics/views/email-reports/sections/losing-keywords.php:32
+#: includes/modules/analytics/views/email-reports/sections/winning-keywords.php:32
+#: includes/modules/schema/shortcode/dataset.php:47
+#: includes/modules/schema/shortcode/recipe.php:34
+msgid "Keywords"
+msgstr "کلمات کلیدی"
+
+#: includes/modules/analytics/views/email-reports/sections/losing-keywords.php:35
+#: includes/modules/analytics/views/email-reports/sections/losing-posts.php:37
+#: includes/modules/analytics/views/email-reports/sections/winning-keywords.php:35
+#: includes/modules/analytics/views/email-reports/sections/winning-posts.php:37
+msgid "Impressions"
+msgstr "در معرض"
+
+#: includes/modules/analytics/views/email-reports/sections/losing-keywords.php:38
+#: includes/modules/analytics/views/email-reports/sections/losing-posts.php:41
+#: includes/modules/analytics/views/email-reports/sections/winning-keywords.php:38
+#: includes/modules/analytics/views/email-reports/sections/winning-posts.php:41
+msgid "Position"
+msgstr "جایگاه"
+
+#: includes/modules/analytics/views/email-reports/sections/losing-keywords.php:61
+#: includes/modules/analytics/views/email-reports/sections/losing-posts.php:69
+#: includes/modules/analytics/views/email-reports/sections/winning-keywords.php:61
+#: includes/modules/analytics/views/email-reports/sections/winning-posts.php:69
+msgid "No data to show."
+msgstr "هیچ داده‌ای برای نمایش نیست."
+
+#: includes/modules/analytics/views/email-reports/sections/losing-posts.php:29
+#: includes/modules/analytics/views/email-reports/sections/winning-posts.php:29
+msgid "Post"
+msgstr "نوشته"
+
+#: includes/modules/analytics/views/email-reports/sections/losing-posts.php:33
+#: includes/modules/analytics/views/email-reports/sections/summary.php:24
+#: includes/modules/analytics/views/email-reports/sections/winning-posts.php:33
+msgid "Search Traffic"
+msgstr "ترافیک جستجو"
+
+#: includes/modules/analytics/views/email-reports/sections/summary.php:39
+#: includes/modules/analytics/views/email-reports/sections/summary.php:70
+msgid "Total Impressions"
+msgstr "مجموع کل Impressions"
+
+#: includes/modules/analytics/views/email-reports/sections/summary.php:55
+msgid "Total Clicks"
+msgstr "مجموع کلیک ها"
+
+#: includes/modules/analytics/views/email-reports/sections/summary.php:87
+msgid "Total Keywords"
+msgstr "مجموع کل کلمه‌های کلیدی"
+
+#: includes/modules/analytics/views/email-reports/sections/summary.php:101
+msgid "Average Position"
+msgstr "متوسط موقعیت"
+
+#: includes/modules/bbPress/class-bbpress.php:82
+msgid "Mark Unsolved."
+msgstr "به‌عنوان حل نشده علامت‌گذاری کنید."
+
+#: includes/modules/bbPress/class-bbpress.php:83
+msgid "Mark Solved."
+msgstr "به‌عنوان حل شده علامت‌گذاری کنید."
+
+#: includes/modules/image-seo/class-image-seo-pro.php:112
+msgid "Image Alt"
+msgstr "Alt تصویر"
+
+#: includes/modules/image-seo/class-image-seo-pro.php:113
+msgid "Alt text set for the current image."
+msgstr "تنظیم متن Alt برای تصویر کنونی."
+
+#: includes/modules/image-seo/class-image-seo-pro.php:124
+msgid "Image Title"
+msgstr "عنوان تصویر"
+
+#: includes/modules/image-seo/class-image-seo-pro.php:125
+msgid "Title text set for the current image."
+msgstr "متن عنوان برای تصویر فعلی تنظیم شده است."
+
+#: includes/modules/image-seo/class-image-seo-pro.php:311
+#, php-format
+msgid "Avatar of %s"
+msgstr "آواتار %s"
+
+#: includes/modules/image-seo/class-rest.php:82
+#, php-format
+msgid "%s Unable to install the Imagify plugin. Please try again later."
+msgstr "%s افزونه‌ی Imagify نصب نشد. لطفاً بعداً دوباره امتحان کنید."
+
+#: includes/modules/image-seo/class-rest.php:83
+msgid "Installation Failed:"
+msgstr "نصب ناموفق بود:"
+
+#: includes/modules/image-seo/class-rest.php:108
+#, php-format
+msgid "Imagify has been successfully activated! %s."
+msgstr "Imagify با موفقیت فعال شد! %s."
+
+#: includes/modules/image-seo/class-rest.php:109
+msgid "Configure settings now"
+msgstr "اکنون تنظیمات را پیکربندی کنید"
+
+#: includes/modules/image-seo/options.php:17
+msgid "Add missing image caption"
+msgstr "زیرنویس تصویر را اضافه کنید"
+
+#: includes/modules/image-seo/options.php:18
+msgid "Add a caption for all images without a caption automatically. The caption is dynamically applied when the content is displayed, the stored content is not changed."
+msgstr "برای همه تصاویری که زیرنویس (کپشن) ندارند به‌صورت خودکار زیرنویس اضافه کنید. زیرنویس در لحظۀ نمایش محتوا به‌صورت پویا اعمال می‌شود، محتوای ذخیره شده تغییر نمی‌کند."
+
+#: includes/modules/image-seo/options.php:28
+msgid "Caption format"
+msgstr "فرمت زیرنویس"
+
+#: includes/modules/image-seo/options.php:29
+msgid "Format used for the new captions."
+msgstr "این فرمت برای زیرنویس جدید استفاده می‌شود."
+
+#: includes/modules/image-seo/options.php:43
+msgid "Add missing image description"
+msgstr "توضیحات تصویر را اضافه کنید"
+
+#: includes/modules/image-seo/options.php:44
+msgid "Add a description for all images without a description automatically. The description is dynamically applied when the content is displayed, the stored content is not changed."
+msgstr "برای همه تصاویری که توضیحات ندارند به‌صورت خودکار توضیحات اضافه کنید. توضیحات در لحظۀ نمایش محتوا به‌صورت پویا اعمال می‌شود، محتوای ذخیره شده تغییر نمی‌کند."
+
+#: includes/modules/image-seo/options.php:54
+msgid "Description format"
+msgstr "فرمت توضیحات"
+
+#: includes/modules/image-seo/options.php:55
+msgid "Format used for the new descriptions."
+msgstr "این فرمت برای توضیحات جدید استفاده می‌شود."
+
+#: includes/modules/image-seo/options.php:69
+msgid "Change title casing"
+msgstr "طرح نوشتاری عنوان را تغییر دهید"
+
+#: includes/modules/image-seo/options.php:70
+msgid "Capitalization settings for the <code>title</code> attribute values. This will be applied for <strong>all</strong> <code>title</code> attributes."
+msgstr "تنظیمات حروف بزرگ برای المان‌های <code>عنوان</code>. این تنظیم بر روی <strong>همه</strong> توابع <code>عنوان</code> اعمال خواهد شد."
+
+#: includes/modules/image-seo/options.php:73
+#: includes/modules/image-seo/options.php:91
+#: includes/modules/image-seo/options.php:109
+#: includes/modules/image-seo/options.php:128
+msgid "No change"
+msgstr "بدون تغییر"
+
+#: includes/modules/image-seo/options.php:74
+#: includes/modules/image-seo/options.php:92
+#: includes/modules/image-seo/options.php:110
+#: includes/modules/image-seo/options.php:129
+msgid "Title Casing"
+msgstr "طرح نوشتاری عنوان"
+
+#: includes/modules/image-seo/options.php:75
+#: includes/modules/image-seo/options.php:93
+#: includes/modules/image-seo/options.php:111
+#: includes/modules/image-seo/options.php:130
+msgid "Sentence casing"
+msgstr "طرح نوشتاری جمله"
+
+#: includes/modules/image-seo/options.php:76
+#: includes/modules/image-seo/options.php:94
+#: includes/modules/image-seo/options.php:112
+#: includes/modules/image-seo/options.php:131
+msgid "all lowercase"
+msgstr "همه با حروف کوچک"
+
+#: includes/modules/image-seo/options.php:77
+#: includes/modules/image-seo/options.php:95
+#: includes/modules/image-seo/options.php:113
+#: includes/modules/image-seo/options.php:132
+msgid "ALL UPPERCASE"
+msgstr "همه با حروف بزرگ"
+
+#: includes/modules/image-seo/options.php:87
+msgid "Change alt attribute casing"
+msgstr "طرح نوشتاری نام عکس را تغییر دهید"
+
+#: includes/modules/image-seo/options.php:88
+msgid "Capitalization settings for the <code>alt</code> attribute values. This will be applied for <strong>all</strong> <code>alt</code> attributes."
+msgstr "تنظیمات حروف بزرگ برای المان‌های <code>نام عکس</code>. این تنظیم بر روی <strong>همه</strong> توابع <code> نام عکس </code> اعمال خواهد شد."
+
+#: includes/modules/image-seo/options.php:105
+msgid "Change description casing"
+msgstr "طرح نوشتاری توضیحات را تغییر دهید"
+
+#: includes/modules/image-seo/options.php:106
+msgid "Capitalization settings for the image descriptions. This will be applied for <strong>all</strong> image descriptions."
+msgstr "تنظیمات حروف بزرگ برای المان‌های <code>توضیحات عکس</code>. این تنظیم بر روی <strong>همه</strong> توابع <code> >توضیحات عکس </code> اعمال خواهد شد."
+
+#: includes/modules/image-seo/options.php:124
+msgid "Change caption casing"
+msgstr "طرح نوشتاری توضیح زیر عکس را تغییر دهید"
+
+#: includes/modules/image-seo/options.php:125
+msgid "Capitalization settings for the image captions.  This will be applied for <strong>all</strong> image captions."
+msgstr "تنظیمات حروف بزرگ برای المان‌های <code> توضیح زیر عکس</code>. این تنظیم بر روی <strong>همه</strong> توابع <code> > توضیح زیر عکس</code> اعمال خواهد شد."
+
+#: includes/modules/image-seo/options.php:142
+msgid "Add ALT attributes for avatars"
+msgstr "اضافه کردن المان نام عکس به تصویر پروفایل (آواتار)"
+
+#: includes/modules/image-seo/options.php:143
+msgid "Add <code>alt</code> attributes for commenter profile pictures (avatars) automatically. The alt attribute value will be the username."
+msgstr "المان <code>نام عکس (alt)</code> را برای تصاویر پروفایل (آواتار) نظر دهنده‌ها به طور خودکار اضافه کنید. محتوای نام عکس (alt) با نام کاربری شخص (username) مقداردهی خواهد شد."
+
+#: includes/modules/image-seo/options.php:153
+msgid "Replacements"
+msgstr "جایگزینی‌ها"
+
+#: includes/modules/image-seo/options.php:154
+msgid "Replace characters or words in the alt tags, title tags, or in the captions."
+msgstr "حروف یا کلمات را در المان نام عکس (alt)، برچسب‌های عنوان یا توضیحات زیر عکس جایگزین کنید."
+
+#: includes/modules/image-seo/options.php:156
+msgid "Add another"
+msgstr "افزودن یک مورد دیگر"
+
+#: includes/modules/image-seo/options.php:169
+msgid "Find"
+msgstr "پیدا کردن"
+
+#: includes/modules/image-seo/options.php:179
+msgid "Replace"
+msgstr "جایگزین کردن"
+
+#: includes/modules/image-seo/options.php:191
+msgid "Alt"
+msgstr "المان نام عکس (Alt)"
+
+#: includes/modules/image-seo/options.php:192
+#: includes/modules/video-sitemap/sitemap-xsl.php:153
+msgid "Title"
+msgstr "عنوان"
+
+#: includes/modules/image-seo/options.php:193
+msgid "Caption"
+msgstr "توضیح"
+
+#: includes/modules/image-seo/options.php:208
+#, php-format
+msgid "%1$s Install Imagify to automatically optimize all your images to improve site performance and enhance your SEO visibility. %2$s or %3$s"
+msgstr "%1$s برای بهینه‌سازی خودکار تمام تصاویر خود، Imagify را نصب کنید تا عملکرد سایت بهبود یابد و سئو سایت شما بهبود یابد. %2$s یا %3$s"
+
+#: includes/modules/image-seo/options.php:209
+msgid "Optimize Images:"
+msgstr "بهینه سازی تصاویر:"
+
+#: includes/modules/image-seo/options.php:210
+msgid "Install Now"
+msgstr "نصب"
+
+#: includes/modules/image-seo/options.php:211
+msgid "Learn More."
+msgstr "بیشتر بدانید."
+
+#: includes/modules/local-seo/class-admin.php:61
+msgid "Local Sitemap"
+msgstr "نقشه سایت محلی"
+
+#: includes/modules/local-seo/class-admin.php:63
+#, php-format
+msgid "KML is a file format used to display geographic data in an Earth browser such as Google Earth. More information: <a href=\"%s\" target=\"_blank\">Locations KML</a>"
+msgstr "KML فرمت فایلی است که برای نمایش داده‌های جغرافیایی در مرورگر Earth مانند Google Earth استفاده می‌شود: <a href=\"%s\" target=\"_blank\">مکان‌های KML</a>"
+
+#: includes/modules/local-seo/class-admin.php:66
+#, php-format
+msgid "Your Locations KML file can be found here: %s"
+msgstr "فایل KML مکان‌های شما را می‌توانید در اینجا پیدا کنید: %s"
+
+#: includes/modules/local-seo/class-admin.php:84
+#: includes/modules/podcast/views/options.php:59
+msgid "None"
+msgstr "هیچ کدام"
+
+#: includes/modules/local-seo/class-admin.php:85
+msgid "Local Business"
+msgstr "کسب و کار محلی"
+
+#: includes/modules/local-seo/class-local-seo.php:147
+#, php-format
+msgid "All %s"
+msgstr "همۀ %s"
+
+#: includes/modules/local-seo/class-local-seo.php:149
+#, php-format
+msgid "Add New %s"
+msgstr "افزودن %s جدید"
+
+#: includes/modules/local-seo/class-local-seo.php:151
+#, php-format
+msgid "New %s"
+msgstr "%s جدید"
+
+#: includes/modules/local-seo/class-local-seo.php:153
+#, php-format
+msgid "Edit %s"
+msgstr "ویرایش %s"
+
+#: includes/modules/local-seo/class-local-seo.php:155
+#, php-format
+msgid "Update %s"
+msgstr "به‌روزرسانی %s"
+
+#: includes/modules/local-seo/class-local-seo.php:157
+#: includes/modules/local-seo/class-local-seo.php:159
+#, php-format
+msgid "View %s"
+msgstr "مشاهدۀ %s"
+
+#: includes/modules/local-seo/class-local-seo.php:161
+#, php-format
+msgid "Search %s"
+msgstr "جستجوی %s"
+
+#: includes/modules/local-seo/class-local-seo.php:163
+#, php-format
+msgid "No %s found."
+msgstr "هیچ %s پیدا نشد."
+
+#: includes/modules/local-seo/class-local-seo.php:165
+#, php-format
+msgid "No %s found in Trash."
+msgstr "هیچ %s در زبانه دادن پیدا نشد."
+
+#: includes/modules/local-seo/class-local-seo.php:167
+#, php-format
+msgid "%s published."
+msgstr "%s منتشر شده است."
+
+#: includes/modules/local-seo/class-local-seo.php:169
+#, php-format
+msgid "%s published privately."
+msgstr "%s به صورت خصوصی منتشر شد."
+
+#: includes/modules/local-seo/class-local-seo.php:171
+#, php-format
+msgid "%s reverted to draft."
+msgstr "%s به پیش‌نویس بازگشت."
+
+#: includes/modules/local-seo/class-local-seo.php:173
+#, php-format
+msgid "%s scheduled."
+msgstr "%s برنامه ریزی شده."
+
+#: includes/modules/local-seo/class-local-seo.php:175
+#, php-format
+msgid "%s updated."
+msgstr "%s به‌روز شد."
+
+#: includes/modules/local-seo/class-local-seo.php:218
+#: includes/modules/local-seo/class-local-seo.php:232
+#, php-format
+msgid "%s categories"
+msgstr "دسته‌های %s"
+
+#: includes/modules/local-seo/class-local-seo.php:220
+#, php-format
+msgid "%s category"
+msgstr "دستۀ %s"
+
+#: includes/modules/local-seo/class-local-seo.php:222
+#, php-format
+msgid "All %s categories"
+msgstr "همۀ دسته‌های %s"
+
+#: includes/modules/local-seo/class-local-seo.php:224
+#, php-format
+msgid "Edit %s category"
+msgstr "ویرایش دستۀ %s"
+
+#: includes/modules/local-seo/class-local-seo.php:226
+#, php-format
+msgid "Update %s category"
+msgstr "به‌روزرسانی دستۀ %s"
+
+#: includes/modules/local-seo/class-local-seo.php:228
+#, php-format
+msgid "Add New %s category"
+msgstr "افزودن دستۀ %s جدید"
+
+#: includes/modules/local-seo/class-local-seo.php:230
+#, php-format
+msgid "New %s category"
+msgstr "دستۀ %s جدید"
+
+#: includes/modules/local-seo/class-local-seo.php:233
+msgid "Search categories"
+msgstr "جستجوی دسته‌ها"
+
+#: includes/modules/local-seo/class-local-seo.php:234
+#: includes/modules/redirections/class-categories.php:78
+msgid "Parent Category"
+msgstr "دستۀ مادر"
+
+#: includes/modules/local-seo/class-local-seo.php:235
+#: includes/modules/redirections/class-categories.php:79
+msgid "Parent Category:"
+msgstr "دستۀ مادر:"
+
+#: includes/modules/local-seo/class-local-seo.php:272
+#: includes/modules/local-seo/views/titles-options.php:381
+msgid "Address"
+msgstr "آدرس"
+
+#: includes/modules/local-seo/class-local-seo.php:273
+#: includes/modules/local-seo/shortcodes/class-address.php:42
+#: includes/modules/local-seo/views/titles-options.php:371
+msgid "Phone"
+msgstr "تلفن"
+
+#: includes/modules/local-seo/class-location-shortcode.php:132
+#, php-format
+msgid "This page can't load Google Maps correctly. Please add %s."
+msgstr "این صفحه نمی‌تواند نقشۀ گوگل را به درستی بارگذاری کند. لطفاً %s را وارد کنید."
+
+#: includes/modules/local-seo/class-location-shortcode.php:133
+msgid "API Key"
+msgstr "کلید API"
+
+#: includes/modules/local-seo/class-location-shortcode.php:309
+#: includes/modules/local-seo/shortcodes/class-store-locator.php:169
+msgid "Sorry, no locations were found."
+msgstr "متأسفانه هیچ مکانی یافت نشد."
+
+#: includes/modules/local-seo/shortcodes/class-address.php:46
+msgid "Secondary phone"
+msgstr "تلفن فرعی"
+
+#: includes/modules/local-seo/shortcodes/class-address.php:50
+msgid "Fax"
+msgstr "فکس"
+
+#: includes/modules/local-seo/shortcodes/class-address.php:54
+#: includes/modules/local-seo/views/titles-options.php:362
+msgid "Email"
+msgstr "ایمیل"
+
+#: includes/modules/local-seo/shortcodes/class-address.php:58
+#: includes/modules/local-seo/views/titles-options.php:337
+#: includes/modules/schema/shortcode/claimreview.php:19
+#: includes/modules/schema/shortcode/dataset.php:21
+#: includes/modules/schema/shortcode/dataset.php:118
+msgid "URL"
+msgstr "آدرس اینترنتی"
+
+#: includes/modules/local-seo/shortcodes/class-address.php:62
+msgid "VAT ID"
+msgstr "VAT ID"
+
+#: includes/modules/local-seo/shortcodes/class-address.php:66
+msgid "Tax ID"
+msgstr "شناسه مالیاتی"
+
+#: includes/modules/local-seo/shortcodes/class-address.php:70
+msgid "Chamber of Commerce ID"
+msgstr "Chamber of Commerce ID"
+
+#: includes/modules/local-seo/shortcodes/class-address.php:74
+msgid "Price indication"
+msgstr "نشانگر قیمت"
+
+#: includes/modules/local-seo/shortcodes/class-address.php:136
+msgid "Address:"
+msgstr "آدرس:"
+
+#: includes/modules/local-seo/shortcodes/class-map.php:94
+#: includes/modules/local-seo/shortcodes/class-store-locator.php:68
+#: includes/modules/redirections/class-categories.php:322
+msgid "Select Category"
+msgstr "انتخاب دسته"
+
+#: includes/modules/local-seo/shortcodes/class-opening-hours.php:31
+msgid "Open 24/7"
+msgstr "24/7 باز"
+
+#: includes/modules/local-seo/shortcodes/class-opening-hours.php:41
+msgid "Opening Hours:"
+msgstr "ساعات کاری:"
+
+#: includes/modules/local-seo/shortcodes/class-opening-hours.php:45
+msgid " and "
+msgstr "و"
+
+#: includes/modules/local-seo/shortcodes/class-opening-hours.php:45
+msgid "Closed"
+msgstr "بسته"
+
+#: includes/modules/local-seo/shortcodes/class-opening-hours.php:134
+msgid "Open now"
+msgstr "اکنون باز است"
+
+#: includes/modules/local-seo/shortcodes/class-store-locator.php:77
+msgid "Address, Suburb, Region, Zip or Landmark"
+msgstr "آدرس، محله، منطقه، کدپستی یا مکان اختصاصی"
+
+#: includes/modules/local-seo/shortcodes/class-store-locator.php:83
+msgid "Search"
+msgstr "جستجو"
+
+#: includes/modules/local-seo/shortcodes/class-store-locator.php:100
+msgid "Detect Location"
+msgstr "شناسایی مکان"
+
+#: includes/modules/local-seo/shortcodes/class-store-locator.php:208
+msgid "Hide route"
+msgstr "مخفی کردن مسیر"
+
+#: includes/modules/local-seo/shortcodes/class-store-locator.php:213
+msgid "Route"
+msgstr "مسیر"
+
+#: includes/modules/local-seo/shortcodes/class-store-locator.php:217
+msgid "Your location:"
+msgstr "مکان شما:"
+
+#: includes/modules/local-seo/shortcodes/class-store-locator.php:219
+msgid "Show route"
+msgstr "نمایش مسیر"
+
+#: includes/modules/local-seo/views/sitemap-settings.php:17
+msgid "Include KML File in the Sitemap"
+msgstr "فایل KML را در نقشه سایت قرار دهید"
+
+#: includes/modules/local-seo/views/sitemap-settings.php:18
+msgid "locations.kml Sitemap is generated automatically when the Local SEO module is enabled, and the geo-coordinates are added."
+msgstr "locations.kml زمانی که ماژول سئو محلی فعال باشد، نقشه سایت به طور خودکار ایجاد می‌شود و مختصات جغرافیایی اضافه می‌شود."
+
+#: includes/modules/local-seo/views/titles-options.php:23
+msgid "Choose a country"
+msgstr "یک کشور انتخاب کنید"
+
+#: includes/modules/local-seo/views/titles-options.php:24
+msgid "Åland Islands"
+msgstr "Åland Islands"
+
+#: includes/modules/local-seo/views/titles-options.php:44
+msgid "Belau"
+msgstr "Belau"
+
+#: includes/modules/local-seo/views/titles-options.php:51
+msgid "Bonaire, Sint Eustatius and Saba"
+msgstr "Bonaire, Sint Eustatius and Saba"
+
+#: includes/modules/local-seo/views/titles-options.php:75
+msgid "Congo (Brazzaville)"
+msgstr "Congo (Brazzaville)"
+
+#: includes/modules/local-seo/views/titles-options.php:76
+msgid "Congo (Kinshasa)"
+msgstr "Congo (Kinshasa)"
+
+#: includes/modules/local-seo/views/titles-options.php:95
+msgid "Falkland Islands"
+msgstr "Falkland Islands"
+
+#: includes/modules/local-seo/views/titles-options.php:119
+msgid "Heard Island and McDonald Islands"
+msgstr "Heard Island and McDonald Islands"
+
+#: includes/modules/local-seo/views/titles-options.php:131
+msgid "Ivory Coast"
+msgstr "Ivory Coast"
+
+#: includes/modules/local-seo/views/titles-options.php:150
+msgid "Macao S.A.R., China"
+msgstr "Macao S.A.R., China"
+
+#: includes/modules/local-seo/views/titles-options.php:189
+msgid "Palestinian Territory"
+msgstr "Palestinian Territory"
+
+#: includes/modules/local-seo/views/titles-options.php:199
+msgid "Republic of Ireland"
+msgstr "Republic of Ireland"
+
+#: includes/modules/local-seo/views/titles-options.php:204
+msgid "São Tomé and Príncipe"
+msgstr "São Tomé and Príncipe"
+
+#: includes/modules/local-seo/views/titles-options.php:205
+msgid "Saint Barthélemy"
+msgstr "Saint Barthélemy"
+
+#: includes/modules/local-seo/views/titles-options.php:209
+msgid "Saint Martin (Dutch part)"
+msgstr "Saint Martin (Dutch part)"
+
+#: includes/modules/local-seo/views/titles-options.php:210
+msgid "Saint Martin (French part)"
+msgstr "Saint Martin (French part)"
+
+#: includes/modules/local-seo/views/titles-options.php:225
+msgid "South Georgia/Sandwich Islands"
+msgstr "South Georgia/Sandwich Islands"
+
+#: includes/modules/local-seo/views/titles-options.php:254
+msgid "United Kingdom (UK)"
+msgstr "United Kingdom (UK)"
+
+#: includes/modules/local-seo/views/titles-options.php:255
+msgid "United States (US)"
+msgstr "United States (US)"
+
+#: includes/modules/local-seo/views/titles-options.php:259
+msgid "Vatican"
+msgstr "Vatican"
+
+#: includes/modules/local-seo/views/titles-options.php:264
+msgid "Western Samoa"
+msgstr "Western Samoa"
+
+#: includes/modules/local-seo/views/titles-options.php:274
+msgid "Person or Company"
+msgstr "شخص یا شرکت"
+
+#: includes/modules/local-seo/views/titles-options.php:277
+msgid "Organization"
+msgstr "سازمان"
+
+#: includes/modules/local-seo/views/titles-options.php:279
+msgid "Choose whether the site represents a person or an organization."
+msgstr "اینکه آیا سایت شما نماینده یک شخص است یا یک سازمان را مشخص کنید."
+
+#: includes/modules/local-seo/views/titles-options.php:288
+msgid "Website Name"
+msgstr "نام وب سایت"
+
+#: includes/modules/local-seo/views/titles-options.php:289
+msgid "Enter the name of your site to appear in search results."
+msgstr "نام سایت خود را وارد کنید تا در نتایج جستجو ظاهر شود."
+
+#: includes/modules/local-seo/views/titles-options.php:298
+msgid "Website Alternate Name"
+msgstr "نام جایگزین وب سایت"
+
+#: includes/modules/local-seo/views/titles-options.php:299
+msgid "An alternate version of your site name (for example, an acronym or shorter name)."
+msgstr "یک نسخه جایگزین از نام سایت شما (به عنوان نمونه، مخفف یا نام کوتاه‌تر)."
+
+#: includes/modules/local-seo/views/titles-options.php:307
+msgid "Person/Organization Name"
+msgstr "نام شخص/سازمان"
+
+#: includes/modules/local-seo/views/titles-options.php:308
+msgid "Your name or company name intended to feature in Google's Knowledge Panel."
+msgstr "نام یا نام شرکت شما قصد دارد در پنل پایگاه دانش گوگل نمایش داده شود."
+
+#: includes/modules/local-seo/views/titles-options.php:317
+#: includes/modules/schema/shortcode/dataset.php:85
+#: includes/modules/video-sitemap/sitemap-xsl.php:154
+msgid "Description"
+msgstr "توضیحات"
+
+#: includes/modules/local-seo/views/titles-options.php:318
+msgid "Provide a detailed description of your organization."
+msgstr "شرح مفصلی از سازمان خود ارائه دهید."
+
+#: includes/modules/local-seo/views/titles-options.php:328
+msgid "<strong>Min Size: 112Χ112px</strong>.<br /> A squared image is preferred by the search engines."
+msgstr "<strong>اندازه حداقل: 112Χ112px</strong>.<br /> یک تصویر مربعی توسط موتورهای جستجو ترجیح داده می‌شود."
+
+#: includes/modules/local-seo/views/titles-options.php:338
+msgid "URL of your website or your company’s website."
+msgstr "آدرس وب سایت یا وب سایت شرکت شما."
+
+#: includes/modules/local-seo/views/titles-options.php:347
+msgid "Use Multiple Locations"
+msgstr "استفاده از چندین مکان"
+
+#: includes/modules/local-seo/views/titles-options.php:348
+msgid "Once you save the changes, we will create a new custom post type called \"Locations\" where you can add multiple locations of your business/organization."
+msgstr "هنگامی که تغییرات را ذخیره کردید، یک پست تایپ سفارشی جدید به نام \"مکان‌ها\" ایجاد خواهیم کرد که در آن می‌توانید چندین مکان از کسب و کار یا سازمان خود را اضافه کنید."
+
+#: includes/modules/local-seo/views/titles-options.php:363
+msgid "Enter the contact email address that could be displayed on search engines."
+msgstr "آدرس ایمیل مخاطب را که می تواند در موتورهای جستجو نمایش داده شود وارد کنید."
+
+#: includes/modules/local-seo/views/titles-options.php:372
+#: includes/modules/local-seo/views/titles-options.php:474
+msgid "Search engines may prominently display your contact phone number for mobile users."
+msgstr "موتورهای جستجو ممکن است شماره تلفن شما را به کاربرانی که با موبایل هستند، به‌صورت برجسته نمایش دهند."
+
+#: includes/modules/local-seo/views/titles-options.php:390
+msgid "Address Format"
+msgstr "فرمت آدرس"
+
+#: includes/modules/local-seo/views/titles-options.php:391
+msgid "Format used when the address is displayed using the <code>[rank_math_contact_info]</code> shortcode.<br><strong>Available Tags: {address}, {locality}, {region}, {postalcode}, {country}, {gps}</strong>"
+msgstr "فرمتی که هنگام نمایش آدرس با استفاده از کد کوتاه <code>[rank_math_contact_info]</code> استفاده می‌شود.<br><strong>تگ‌های موجود: {address} ، {locality} ، {region} ، {postalcode} ، {country} ، {gps}</strong>"
+
+#: includes/modules/local-seo/views/titles-options.php:406
+msgid "Business Type"
+msgstr "نوع کسب و کار"
+
+#: includes/modules/local-seo/views/titles-options.php:417
+msgid "Opening Hours"
+msgstr "ساعات کاری"
+
+#: includes/modules/local-seo/views/titles-options.php:418
+msgid "Select opening hours. You can add multiple sets if you have different opening or closing hours on some days or if you have a mid-day break. Times are specified using 24:00 time."
+msgstr "ساعات کاری را انتخاب کنید. اگر در بعضی از روزها در ساعت‌های مختلفی کسب و کار خود را باز می‌کنید یا تعطیل می‌کنید یا می‌خواهید یک استراحت در اواسط روز داشته باشید، می‌توانید چندین مجموعه اضافه کنید. زمان‌ها با فرمت 24:00 ساعته مشخص می‌شوند."
+
+#: includes/modules/local-seo/views/titles-options.php:420
+msgid "Add time"
+msgstr "افزودن زمان"
+
+#: includes/modules/local-seo/views/titles-options.php:434
+msgid "Monday"
+msgstr "دوشنبه"
+
+#: includes/modules/local-seo/views/titles-options.php:435
+msgid "Tuesday"
+msgstr "سه‌شنبه"
+
+#: includes/modules/local-seo/views/titles-options.php:436
+msgid "Wednesday"
+msgstr "چهارشنبه"
+
+#: includes/modules/local-seo/views/titles-options.php:437
+msgid "Thursday"
+msgstr "پنج‌شنبه"
+
+#: includes/modules/local-seo/views/titles-options.php:438
+msgid "Friday"
+msgstr "جمعه"
+
+#: includes/modules/local-seo/views/titles-options.php:439
+msgid "Saturday"
+msgstr "شنبه"
+
+#: includes/modules/local-seo/views/titles-options.php:440
+msgid "Sunday"
+msgstr "یکشنبه"
+
+#: includes/modules/local-seo/views/titles-options.php:450
+msgid "e.g. 09:00-17:00"
+msgstr "به‌عنوان مثال: 09:00-17:00"
+
+#: includes/modules/local-seo/views/titles-options.php:458
+msgid "Opening Hours Format"
+msgstr "فرمت ساعات کاری"
+
+#: includes/modules/local-seo/views/titles-options.php:463
+msgid "Time format used in the contact shortcode."
+msgstr "فرمت زمانی که در کدکوتاه تماس استفاده می‌شود."
+
+#: includes/modules/local-seo/views/titles-options.php:473
+msgid "Phone Number"
+msgstr "شماره تلفن"
+
+#: includes/modules/local-seo/views/titles-options.php:476
+msgid "Add number"
+msgstr "افزودن شماره"
+
+#: includes/modules/local-seo/views/titles-options.php:498
+msgid "Format: +1-401-555-1212"
+msgstr "فرمت: +98-913-555-1212"
+
+#: includes/modules/local-seo/views/titles-options.php:506
+msgid "Price Range"
+msgstr "محدوده قیمت"
+
+#: includes/modules/local-seo/views/titles-options.php:507
+msgid "The price range of the business, for example $$$."
+msgstr "دامنه قیمت کسب و کار، به عنوان مثال: $$$."
+
+#: includes/modules/local-seo/views/titles-options.php:516
+msgid "Additional Info"
+msgstr "اطلاعات اضافی"
+
+#: includes/modules/local-seo/views/titles-options.php:517
+msgid "Provide relevant details of your company to include in the Organization Schema."
+msgstr "جزئیات مربوط به شرکت خود را برای درج در طرحواره سازمان ارائه دهید."
+
+#: includes/modules/local-seo/views/titles-options.php:519
+msgid "Add"
+msgstr "افزودن"
+
+#: includes/modules/local-seo/views/titles-options.php:549
+msgid "Hide Opening Hours"
+msgstr "مخفی کردن ساعات کاری"
+
+#: includes/modules/local-seo/views/titles-options.php:550
+msgid "Don't add opening hours data in Schema"
+msgstr "داده‌های مربوط به ساعات کاری را در اسکیما اضافه نکنید"
+
+#: includes/modules/local-seo/views/titles-options.php:565
+msgid "Closed label"
+msgstr "برچسب بسته"
+
+#: includes/modules/local-seo/views/titles-options.php:566
+msgid "Text to show in Opening hours when business is closed."
+msgstr "متنی که می‌خواهید در ساعاتی که بیزینس شما بسته است نمایش داده شود."
+
+#: includes/modules/local-seo/views/titles-options.php:576
+msgid "Open 24/7 label"
+msgstr "برچسب 24/7 باز است"
+
+#: includes/modules/local-seo/views/titles-options.php:577
+msgid "Select the text to display alongside your opening hours when your store is open 24/7."
+msgstr "زمانی که فروشگاه شما 24 ساعت باز است، متنی را برای نمایش در کنار ساعات کاری خود انتخاب کنید."
+
+#: includes/modules/local-seo/views/titles-options.php:587
+msgid "Open 24h label"
+msgstr "برچست 24 ساعت باز است"
+
+#: includes/modules/local-seo/views/titles-options.php:597
+msgid "Measurement system"
+msgstr "سیستم اندازه‌گیری"
+
+#: includes/modules/local-seo/views/titles-options.php:598
+msgid "Select your preferred measurement system (miles or kilometers)."
+msgstr "سیستم اندازه گیری دلخواه خود را (مایل یا کیلومتر) را انتخاب کنید."
+
+#: includes/modules/local-seo/views/titles-options.php:600
+msgid "Kilometers"
+msgstr "کیلومتر"
+
+#: includes/modules/local-seo/views/titles-options.php:601
+msgid "Miles"
+msgstr "مایل"
+
+#: includes/modules/local-seo/views/titles-options.php:612
+msgid "Map Style"
+msgstr "استایل نقشه"
+
+#: includes/modules/local-seo/views/titles-options.php:613
+msgid "Select the map style you wish to use on the frontend of your website."
+msgstr "استایل نقشه‌ای را که می‌خواهید در فرانت اند وب سایت خود استفاده کنید، انتخاب نمایید."
+
+#: includes/modules/local-seo/views/titles-options.php:615
+msgid "Hybrid"
+msgstr "ترکیبی"
+
+#: includes/modules/local-seo/views/titles-options.php:616
+msgid "Satellite"
+msgstr "ماهواره‌ای"
+
+#: includes/modules/local-seo/views/titles-options.php:617
+msgid "Roadmap"
+msgstr "نقشه راه"
+
+#: includes/modules/local-seo/views/titles-options.php:618
+msgid "Terrain"
+msgstr "زمینی"
+
+#: includes/modules/local-seo/views/titles-options.php:629
+msgid "Maximum number of locations to show"
+msgstr "حداکثر تعداد مکان‌هایی که باید نمایش داده شود"
+
+#: includes/modules/local-seo/views/titles-options.php:630
+msgid "Limit the number of locations shown on your website to those nearest your user."
+msgstr "تعداد مکان‌های نمایش داده شده در وب‌سایت خود را به نزدیک ترین مکان‌های کاربر خود محدود کنید."
+
+#: includes/modules/local-seo/views/titles-options.php:648
+msgid "Primary Country"
+msgstr "کشور اصلی"
+
+#: includes/modules/local-seo/views/titles-options.php:649
+msgid "Select your organization’s primary country of operation. This helps improve the accuracy of the store locator."
+msgstr "انتخاب کشور اصلی فعالیت سازمان خود را انتخاب کنید. این به بهبود دقت مکان یاب فروشگاه کمک می‌کند."
+
+#: includes/modules/local-seo/views/titles-options.php:659
+msgid "Show Route label"
+msgstr "برچسب مسیر را نشان دهید"
+
+#: includes/modules/local-seo/views/titles-options.php:660
+msgid "Customize the label of the option users can use can click to get directions to your business location on the frontend."
+msgstr "سفارشی کردن برچسب گزینه‌ای که کاربران می‌توانند برای دریافت مسیرها به محل کسب و کار شما در فرانت‌اند کلیک کنند."
+
+#: includes/modules/local-seo/views/titles-options.php:670
+msgid "Location Detection"
+msgstr "شناسایی مکان"
+
+#: includes/modules/local-seo/views/titles-options.php:671
+msgid "Automatically detect the user's location as the starting point."
+msgstr "به طور خودکار مکان کاربر را به‌عنوان نقطه شروع شناسایی کنید."
+
+#: includes/modules/local-seo/views/titles-options.php:685
+msgid "All Locations are part of the same Organization"
+msgstr "همه مکان‌ها بخشی از یک سازمان هستند"
+
+#: includes/modules/local-seo/views/titles-options.php:686
+msgid "Enable if all of the locations where you serve customers are a part of the same legal entity."
+msgstr "اگر همۀ مکان‌هایی که به مشتریان خدمات ارائه می‌کنید بخشی از یک نهاد حقوقی باشند، فعال کنید."
+
+#: includes/modules/local-seo/views/titles-options.php:700
+msgid "Enhanced Search"
+msgstr "جستجوی پیشرفته"
+
+#: includes/modules/local-seo/views/titles-options.php:701
+msgid "Include business locations in site-wide search results."
+msgstr "مکان‌های بیزینسی را در نتایج جستجوی سراسر سایت بگنجانید."
+
+#: includes/modules/local-seo/views/titles-options.php:715
+msgid "Google Maps API Key"
+msgstr "کلید API نقشه گوگل"
+
+#: includes/modules/local-seo/views/titles-options.php:717
+#, php-format
+msgid "An API Key is required to display embedded Google Maps on your site. Get it here: %s"
+msgstr "یک کلید API برای نمایش نقشه‌های گوگل در سایت شما لازم است. آن را از اینجا دریافت کنید: %s"
+
+#: includes/modules/local-seo/views/titles-options.php:717
+msgid "Google Maps Embed API"
+msgstr "Google Maps Embed API"
+
+#: includes/modules/local-seo/views/titles-options.php:727
+msgid "Geo Coordinates"
+msgstr "مختصات جغرافیایی"
+
+#: includes/modules/local-seo/views/titles-options.php:728
+msgid "Latitude and longitude values separated by comma."
+msgstr "مقادیر عرض جغرافیایی و طول جغرافیایی که با کاما از هم جدا شده‌اند."
+
+#: includes/modules/local-seo/views/titles-options.php:737
+msgid "Locations Post Type Base"
+msgstr "پایه پست تایپ مکان‌ها"
+
+#: includes/modules/local-seo/views/titles-options.php:748
+msgid "Locations Category Base"
+msgstr "پایه دسته مکان‌ها"
+
+#: includes/modules/local-seo/views/titles-options.php:759
+msgid "Location Post Type Name"
+msgstr "نام پست تایپ موقعیت"
+
+#: includes/modules/local-seo/views/titles-options.php:761
+msgid "The label that appears in the sidebar for the custom post type where you can add & manage locations."
+msgstr "برچسبی که در سایدبار برای پست تایپ سفارشی ظاهر می‌شود و می‌توانید مکان‌ها را اضافه و مدیریت کنید."
+
+#: includes/modules/local-seo/views/titles-options.php:770
+msgid "Locations Post Type Name (Plural)"
+msgstr "مکان‌ها نام نوع پست (جمع)"
+
+#: includes/modules/local-seo/views/titles-options.php:772
+msgid "As above, but the label that would be applicable for more than one location (default: RM Locations)."
+msgstr "همانطور که در بالا ذکر شد، اما برچسبی که برای بیش از یک مکان قابل استفاده است (پیش‌فرض: مکان‌های RM)"
+
+#: includes/modules/local-seo/views/titles-options.php:778
+#: includes/modules/local-seo/views/titles-options.php:794
+msgid "Select Page"
+msgstr "انتخاب صفحه"
+
+#: includes/modules/local-seo/views/titles-options.php:787
+msgid "About Page"
+msgstr "صفحه درباره ما"
+
+#: includes/modules/local-seo/views/titles-options.php:788
+#: includes/modules/local-seo/views/titles-options.php:804
+msgid "Select a page on your site where you want to show the LocalBusiness meta data."
+msgstr "صفحه‌ای را در سایت خود انتخاب کنید که می‌خواهید متادیتاهای محلی کسب و کار خود را در نشان دهید."
+
+#: includes/modules/local-seo/views/titles-options.php:803
+msgid "Contact Page"
+msgstr "صفحه تماس با ما"
+
+#: includes/modules/news-sitemap/class-admin.php:181
+#, php-format
+msgid "News Sitemaps allow you to control which content you submit to Google News. More information: <a href=\"%s\" target=\"_blank\">News Sitemaps overview</a>"
+msgstr "نقشه سایت اخبار به شما امکان می‌دهد محتوای را که به اخبار گوگل ارسال می‌کنید کنترل کنید. اطلاعات بیشتر: <a href=\"%s\" target=\"_blank\">نمای کلی نقشه‌های سایت اخبار</a>"
+
+#: includes/modules/news-sitemap/class-admin.php:185
+#, php-format
+msgid "Your News Sitemap index can be found here: : %s"
+msgstr "می‌توانید ایندکس نقشه سایت خبری خود را از اینجا مشاهده نمائید: %s"
+
+#: includes/modules/news-sitemap/class-rest.php:51
+msgid "Sorry, only authenticated users can research the keyword."
+msgstr "با عرض پوزش، فقط کاربران احراز هویت می توانند در مورد کلمه کلیدی تحقیق کنند."
+
+#: includes/modules/news-sitemap/class-rest.php:80
+msgid "Taxonomy to look for terms"
+msgstr "تاکسونومی برای جستجوی اصطلاحات"
+
+#: includes/modules/news-sitemap/class-rest.php:86
+msgid "Searched string"
+msgstr "رشته جستجو شده"
+
+#: includes/modules/news-sitemap/settings-news.php:20
+msgid "Google News Publication Name"
+msgstr "نام انتشارات گوگل نیوز"
+
+#: includes/modules/news-sitemap/settings-news.php:21
+msgid "The name of the news publication. It must match the name exactly as it appears on your articles in news.google.com, omitting any trailing parentheticals. <a href=\"https://support.google.com/news/publisher-center/answer/9606710\" target=\"_blank\">More information at support.google.com</a>"
+msgstr "این نام انتشارات خبری است. این نام باید (بدون پرانتزهای انتهایی) دقیقاً با نامی مطابقت داشته باشد که در مقاله‌های شما در news.google.com نشان داده می‌شود. <a href=\"https://support.google.com/news/publisher-center/answer/9606710\" target=\"_blank\">اطلاعات بیشتر را در support.google.com بخوانید</a>"
+
+#: includes/modules/news-sitemap/settings-news.php:34
+msgid "News Post Type"
+msgstr "پست تایپ خبری"
+
+#: includes/modules/news-sitemap/settings-news.php:35
+msgid "Select the post type you use for News articles."
+msgstr "پست تایپی را که برای مقالات خبری استفاده می‌کنید انتخاب کنید."
+
+#: includes/modules/news-sitemap/settings-news.php:73
+#, php-format
+msgid "Exclude %s Terms "
+msgstr "محروم کردن %s شرایط "
+
+#: includes/modules/news-sitemap/settings-news.php:88
+#, php-format
+msgid "%1$s to exclude for %2$s."
+msgstr "مستثنا کردن %1$s از داخل %2$s."
+
+#: includes/modules/news-sitemap/sitemap-xsl.php:107
+msgid "XML Sitemap"
+msgstr "نقشه سایت XML"
+
+#: includes/modules/news-sitemap/sitemap-xsl.php:114
+#, php-format
+msgid "This XML Sitemap is generated by <a href=\"%s\" target=\"_blank\">Rank Math WordPress SEO Plugin</a>. It is what search engines like Google use to crawl and re-crawl posts/pages/products/images/archives on your website."
+msgstr "این نقشه سایت XML توسط <a href=\"%s\" target=\"_blank\">افزونه سئوی وردپرس رنک مث</a> ایجاد شده است. این نقشه سایت دقیقاً همان چیزی است که موتورهای جستجو مانند گوگل از آن استفاده می‌کنند تا بتوانند با خزیدن در پست‌ها/صفحه‌ها/محصولات/تصاویر/بایگانی‌های سایت شما، محتواهایتان را ایندکس کنند."
+
+#: includes/modules/news-sitemap/sitemap-xsl.php:127
+#, php-format
+msgid "Learn more about <a href=\"%s\" target=\"_blank\">XML Sitemaps</a>."
+msgstr "در مورد <a href=\"%s\" target=\"_blank\">XML Sitemaps</a> بیشتر بدانید."
+
+#: includes/modules/news-sitemap/sitemap-xsl.php:139
+#: includes/modules/video-sitemap/sitemap-xsl.php:135
+#, php-format
+msgid "This XML Sitemap contains <strong>%s</strong> URLs."
+msgstr "این نقشه سایت XML حاوی آدرس‌های اینترنتی <strong>%s</strong> است."
+
+#: includes/modules/news-sitemap/sitemap-xsl.php:149
+#: includes/modules/video-sitemap/sitemap-xsl.php:144
+#, php-format
+msgid "<a href=\"%s\">&#8592; Sitemap Index</a>"
+msgstr "<a href=\"%s\">&#8592; ایندکس نقشه سایت</a>"
+
+#: includes/modules/news-sitemap/sitemap-xsl.php:160
+msgid "Publication Date"
+msgstr "تاریخ انتشار"
+
+#: includes/modules/podcast/class-podcast.php:69
+#: includes/modules/podcast/views/options.php:86
+msgid "Podcast Image"
+msgstr "تصویر پادکست"
+
+#: includes/modules/podcast/class-podcast.php:70
+msgid "Podcast channel image configured in the Rank Math Settings."
+msgstr "تصویر کانال پادکست در تنظیمات Rank Math پیکربندی شده‌است."
+
+#: includes/modules/podcast/class-podcast.php:101
+#, php-format
+msgid "Make your podcasts discoverable via Google Podcasts, Apple Podcasts, and similar services. %s."
+msgstr "پادکست‌های خود را از طریق Apple Google Podcasts, Google Podcasts و سرویس‌های مشابه قابل شناسایی کنید. %s."
+
+#: includes/modules/podcast/class-podcast.php:101
+msgid "Learn more"
+msgstr "بیشتر بدانید"
+
+#: includes/modules/podcast/class-podcast.php:104
+#, php-format
+msgid "Your Podcast RSS feed can be found here: %s"
+msgstr "فید RSS پادکست شما را می‌توانید در اینجا پیدا کنید: %s"
+
+#: includes/modules/podcast/views/options.php:17
+msgid "Podcast Name"
+msgstr "نام محصول"
+
+#: includes/modules/podcast/views/options.php:18
+msgid "Name of the podcast."
+msgstr "نام پادکست."
+
+#: includes/modules/podcast/views/options.php:28
+msgid "Podcast Description"
+msgstr "توضیحات پادکست"
+
+#: includes/modules/podcast/views/options.php:29
+msgid "A plaintext description of the podcast."
+msgstr "توضیح متن ساده پادکست."
+
+#: includes/modules/podcast/views/options.php:39
+msgid "Owner Name"
+msgstr "نام مالک"
+
+#: includes/modules/podcast/views/options.php:40
+msgid "The podcast owner contact name."
+msgstr "نام تماس صاحب پادکست."
+
+#: includes/modules/podcast/views/options.php:48
+msgid "Owner Email "
+msgstr "ایمیل مالک "
+
+#: includes/modules/podcast/views/options.php:49
+msgid "The email address of the podcast owner. Please make sure the email address is active and monitored."
+msgstr "آدرس ایمیل صاحب پادکست. لطفاً مطمئن شوید که آدرس ایمیل فعال و تحت نظارت است."
+
+#: includes/modules/podcast/views/options.php:57
+msgid "Podcast Category"
+msgstr "دسته بندی پادکست"
+
+#: includes/modules/podcast/views/options.php:60
+msgid "Arts"
+msgstr "هنر"
+
+#: includes/modules/podcast/views/options.php:61
+msgid "Business"
+msgstr "تجاری"
+
+#: includes/modules/podcast/views/options.php:62
+msgid "Comedy"
+msgstr "کمدی"
+
+#: includes/modules/podcast/views/options.php:63
+msgid "Education"
+msgstr "آموزشی"
+
+#: includes/modules/podcast/views/options.php:64
+msgid "Games &amp; Hobbies"
+msgstr "بازی و سرگرمی"
+
+#: includes/modules/podcast/views/options.php:65
+msgid "Government &amp; Organizations"
+msgstr "دولت و سازمان‌ها"
+
+#: includes/modules/podcast/views/options.php:66
+msgid "Health"
+msgstr "سلامت"
+
+#: includes/modules/podcast/views/options.php:67
+msgid "Kids &amp; Family"
+msgstr "کودک و خانواده"
+
+#: includes/modules/podcast/views/options.php:69
+msgid "News &amp; Politics"
+msgstr "خبر و سیاست"
+
+#: includes/modules/podcast/views/options.php:70
+msgid "Religion &amp; Spirituality"
+msgstr "دین و معنویت"
+
+#: includes/modules/podcast/views/options.php:71
+msgid "Science &amp; Medicine"
+msgstr "علم و دارو"
+
+#: includes/modules/podcast/views/options.php:72
+msgid "Society &amp; Culture"
+msgstr "جامعه و فرهنگ"
+
+#: includes/modules/podcast/views/options.php:73
+msgid "Sports &amp; Recreation"
+msgstr "ورزش و تفریح"
+
+#: includes/modules/podcast/views/options.php:74
+msgid "TV &amp; Film"
+msgstr "TV &amp; Film"
+
+#: includes/modules/podcast/views/options.php:75
+msgid "Technology"
+msgstr "فناوری"
+
+#: includes/modules/podcast/views/options.php:78
+msgid "Select the category that best reflects the content of your show."
+msgstr "دسته‌ای را انتخاب کنید که به بهترین نحو محتوای نمایش شما را منعکس می‌کند."
+
+#: includes/modules/podcast/views/options.php:87
+msgid "<strong>Min Size: 1400x1400px, Max Size: 3000x3000px</strong>.<br /> The filesize should not exceed 0.5MB."
+msgstr "<strong>حداقل اندازه: 160Χ90px و حداکثر اندازه: 1920X1080px می‌باشد</ strong>.<br/> موتورهای جستجو تصویر مربعی را بیشتر می‌پسندند."
+
+#: includes/modules/podcast/views/options.php:96
+msgid "Tracking Prefix"
+msgstr "پیشوند ردیابی"
+
+#: includes/modules/podcast/views/options.php:97
+msgid "Add the tracking prefix provided by your tracking service like Chartable, Podsights, Podtrac, etc."
+msgstr "پیشوند ردیابی ارائه شده توسط سرویس ردیابی خود مانند، Chartable و Podsights و Podtrac و غیره را اضافه کنید."
+
+#: includes/modules/podcast/views/options.php:106
+msgid "Is Explicit"
+msgstr "صریح است"
+
+#: includes/modules/podcast/views/options.php:107
+msgid "Indicates whether the podcast is explicit language or adult content."
+msgstr "نشان می‌دهد که پادکست به زبان صریح است یا محتوای بزرگسالان است."
+
+#: includes/modules/podcast/views/options.php:116
+msgid "Copyright Text"
+msgstr "متن بخش کپی رایت"
+
+#: includes/modules/podcast/views/options.php:117
+msgid "Add copyright details if your show is copyrighted."
+msgstr "اگر نمایش شما دارای کپی رایت است، جزئیات کپی رایت را اضافه کنید."
+
+#: includes/modules/redirections/class-categories.php:74
+msgctxt "taxonomy general name"
+msgid "Redirection Categories"
+msgstr "دسته‌های ریدایرکت‌ها"
+
+#: includes/modules/redirections/class-categories.php:75
+msgctxt "taxonomy singular name"
+msgid "Redirection Category"
+msgstr "دستۀ ریدایرکت"
+
+#: includes/modules/redirections/class-categories.php:76
+msgid "Search Redirection Categories"
+msgstr "جستجوی دسته‌های ریدایرکت‌ها"
+
+#: includes/modules/redirections/class-categories.php:77
+msgid "All Redirection Categories"
+msgstr "همۀ دسته‌های ریدایرکت‌ها"
+
+#: includes/modules/redirections/class-categories.php:80
+msgid "Edit Category"
+msgstr "ویرایش دسته"
+
+#: includes/modules/redirections/class-categories.php:81
+msgid "Update Category"
+msgstr "به‌روزرسانی دسته"
+
+#: includes/modules/redirections/class-categories.php:82
+msgid "Add New Category"
+msgstr "افزودن دستۀ جدید"
+
+#: includes/modules/redirections/class-categories.php:83
+msgid "New Category Name"
+msgstr "نام دستۀ جدید"
+
+#: includes/modules/redirections/class-categories.php:84
+msgid "Redirection Categories"
+msgstr "دسته‌های ریدایرکت‌ها"
+
+#: includes/modules/redirections/class-categories.php:119
+msgid "Add to Category"
+msgstr "افزودن به دسته"
+
+#: includes/modules/redirections/class-categories.php:153
+msgid "No valid ID provided."
+msgstr "شناسۀ معتبری ارائه نشده است."
+
+#: includes/modules/redirections/class-categories.php:162
+#, php-format
+msgid "%d redirections have been assigned to the category."
+msgstr "%d ریدایرکت به دسته اختصاص داده شده است."
+
+#: includes/modules/redirections/class-categories.php:204
+msgid "Category"
+msgstr "دسته"
+
+#: includes/modules/redirections/class-categories.php:234
+msgid "Uncategorized"
+msgstr "دسته‌بندی نشده"
+
+#: includes/modules/redirections/class-categories.php:334
+msgid "Filter"
+msgstr "فیلتر کردن"
+
+#: includes/modules/redirections/class-categories.php:428
+msgid "&larr; Go Back to the Redirections"
+msgstr "&larr; بازگشت به ریدایرکت‌ها"
+
+#: includes/modules/redirections/class-categories.php:471
+msgid "Manage Categories"
+msgstr "مدیریت دسته‌ها"
+
+#: includes/modules/redirections/class-redirections.php:67
+#: includes/modules/redirections/class-redirections.php:73
+msgid "Sync to .htaccess"
+msgstr "همگام‌سازی با .htaccess"
+
+#: includes/modules/redirections/class-redirections.php:69
+msgid "Copy all active redirections to the .htaccess file."
+msgstr "همۀ ریدایرکت‌های فعال را در فایل htaccess. کپی کنید."
+
+#: includes/modules/redirections/class-redirections.php:93
+#: includes/modules/redirections/csv-import-redirections/class-csv-import-export-redirections.php:215
+msgid "Sorry, you are not allowed to export redirections on this site."
+msgstr "با عرض معذرت، شما مجاز به برون‌بری ریدایرکت‌های این سایت نیستید."
+
+#: includes/modules/redirections/class-redirections.php:98
+msgid "The redirections could not be synced because the .htaccess file does not exist or it is not writable."
+msgstr "ریدایرکت‌ها همگام‌سازی نمی‌شوند زیرا فایل htaccess. وجود ندارد یا قابل نوشتن نیست."
+
+#: includes/modules/redirections/class-redirections.php:103
+msgid "No valid redirection found."
+msgstr "هیچ ریدایرکت معتبری یافت نشد."
+
+#: includes/modules/redirections/class-redirections.php:111
+msgid "Redirections successfully synced to the .htaccess file."
+msgstr "ریدایرکت‌ها با موفقیت در فایل htaccess. همگام‌سازی شدند."
+
+#: includes/modules/redirections/class-schedule.php:305
+msgid "One or more of the selected redirections could not be changed because they are scheduled for future activation/deactivation."
+msgstr "یک یا چند مورد از ریدایرکت‌های انتخاب را نمی‌توان تغییر داد زیرا برای فعال‌سازی/غیرفعال‌سازی آینده برنامه ریزی شده‌اند."
+
+#: includes/modules/redirections/csv-import-redirections/class-csv-import-export-redirections.php:59
+#, php-format
+msgid "Use the following columns in the CSV file (the order does not matter): %s"
+msgstr "از ستون‌های زیر در فایل CSV استفاده کنید (ترتیب اهمیتی ندارد): %s"
+
+#: includes/modules/redirections/csv-import-redirections/class-csv-import-export-redirections.php:62
+#, php-format
+msgid "Only the %1$s and the %2$s columns are required, the others are optional."
+msgstr "فقط ستون‌های %1$s و %2$s مورد نیاز هستند، بقیه اختیاری هستند."
+
+#: includes/modules/redirections/csv-import-redirections/class-csv-import-export-redirections.php:65
+#, php-format
+msgid "The %1$s column may contain the value %2$s, or nothing."
+msgstr "ستون %1$s ممکن است حاوی مقدار %2$s یا چیزی نباشد."
+
+#: includes/modules/redirections/csv-import-redirections/class-csv-import-export-redirections.php:68
+#, php-format
+msgid "If the numeric ID is specified in the %s column, then the redirection will be edited. If it is not set or empty, then a new redirection will be created."
+msgstr "اگر شناسه عددی در ستون %s مشخص شده باشد، آن ریدایرکت ویرایش می‌شود. اگر تنظیم نباشد یا خالی باشد، یک ریدایرکت جدید ایجاد می‌شود."
+
+#: includes/modules/redirections/csv-import-redirections/class-csv-import-export-redirections.php:71
+#, php-format
+msgid "If an imported redirection differs from an existing redirection (or another imported redirection) only by the source value, then those redirections will be merged into a single redirection with multiple sources. You can change this behavior with the %s filter hook."
+msgstr "اگر یک ریدایرکت وارد شده با یک ریدایرکت موجود (یا یک ریدایرکت وارد شده دیگر) فقط با مقدار منبع متفاوت باشد، آن ریدایرکت در یک ریدایرکت واحد با چندین منبع ادغام خواهند شد. می‌توانید این رفتار را با هوک فیلتر %s تغییر دهید."
+
+#: includes/modules/redirections/csv-import-redirections/class-csv-import-export-redirections.php:74
+#, php-format
+msgid "Use %1$s (case-sensitive) as the value for the %2$s column to delete a redirection."
+msgstr "از %1$s (که به حروف کوچک و بزرگ حساس است) به‌عنوان مقدار ستون %2$s برای حذف ریدایرکت استفاده کنید."
+
+#: includes/modules/redirections/csv-import-redirections/class-csv-import-export-redirections.php:77
+#, php-format
+msgid "For more information, please see %s."
+msgstr "برای اطلاعات بیشتر، لطفاً %s را ببینید."
+
+#: includes/modules/redirections/csv-import-redirections/class-csv-import-export-redirections.php:77
+msgid "our Knowledge Base article"
+msgstr "مقاله پایگاه دانش ما"
+
+#: includes/modules/redirections/csv-import-redirections/class-csv-import-export-redirections.php:83
+msgid "CSV Import"
+msgstr "درون‌ریزی CSV"
+
+#: includes/modules/redirections/csv-import-redirections/class-csv-import-export-redirections.php:98
+#: includes/views/csv-import-export-panel.php:67
+#: includes/views/csv-import-redirections-panel.php:60
+msgid "Import"
+msgstr "درون‌ریزی"
+
+#: includes/modules/redirections/csv-import-redirections/class-csv-import-export-redirections.php:120
+#: includes/views/csv-import-export-panel.php:18
+#: includes/views/csv-import-export-panel.php:41
+#: includes/views/csv-import-redirections-panel.php:40
+msgid "CSV File"
+msgstr "فایل CSV"
+
+#: includes/modules/redirections/csv-import-redirections/class-csv-import-export-redirections.php:123
+#: includes/views/csv-import-export-panel.php:44
+#: includes/views/csv-import-redirections-panel.php:43
+msgid "Please select a CSV file to import."
+msgstr "لطفاً یک فایل CSV را برای درون‌ریزی انتخاب کنید."
+
+#: includes/modules/redirections/csv-import-redirections/class-csv-import-export-redirections.php:126
+#, php-format
+msgid "Import a CSV file to create or update redirections. The file must include at least the following columns: %s"
+msgstr "برای ایجاد یا به‌روزرسانی ریدایرکت‌ها، یک فایل CSV درون‌ریزی کنید. این فایل باید حداقل شامل ستون‌های زیر باشد: %s"
+
+#: includes/modules/redirections/csv-import-redirections/class-csv-import-export-redirections.php:127
+msgid "More details"
+msgstr "جزئیات بیشتر"
+
+#: includes/modules/redirections/csv-import-redirections/class-csv-import-export-redirections.php:140
+#: includes/views/csv-import-export-panel.php:64
+#: includes/views/csv-import-redirections-panel.php:57
+msgid "Cancel Import"
+msgstr "لغو درون‌ریزی"
+
+#: includes/modules/redirections/csv-import-redirections/class-csv-import-export-redirections.php:142
+#: includes/views/csv-import-export-panel.php:28
+msgid "Import CSV"
+msgstr "درون‌ریزی CSV"
+
+#: includes/modules/redirections/csv-import-redirections/class-csv-import-export-redirections.php:157
+#: includes/modules/redirections/csv-import-redirections/class-csv-import-export-redirections.php:162
+#: includes/views/csv-import-export-panel.php:32
+msgid "Export CSV"
+msgstr "برون‌بری CSV"
+
+#: includes/modules/redirections/csv-import-redirections/class-csv-import-export-redirections.php:158
+#: includes/views/csv-import-redirections-panel.php:66
+msgid "Include deactivated redirections"
+msgstr "ریدایرکت‌های غیرفعال را اضافه کنید"
+
+#: includes/modules/redirections/csv-import-redirections/class-csv-import-export-redirections.php:176
+msgid "Import & Export"
+msgstr "درون‌ریزی و برون‌بری"
+
+#: includes/modules/redirections/csv-import-redirections/class-csv-import-export-redirections.php:241
+msgid "Sorry, you are not allowed to import redirections on this site."
+msgstr "با عرض معذرت، شما مجاز به درون‌ریزی ریدایرکت‌ها در این سایت نیستید."
+
+#: includes/modules/redirections/csv-import-redirections/class-csv-import-export-redirections.php:357
+msgid "Import could not be canceled: invalid nonce. Please try again."
+msgstr "امکان لغو فرآیند درون‌ریزی وجود ندارد: کلید سری وردپرس معتبر نیست. لطفاً دوباره تلاش کنید."
+
+#: includes/modules/redirections/csv-import-redirections/class-csv-import-export-redirections.php:362
+msgid "Import could not be canceled: you are not allowed to import content to this site."
+msgstr "امکان لغو فرآیند درون‌ریزی وجود ندارد: شما مجاز به درون‌ریزی محتوا به این سایت نیستید."
+
+#: includes/modules/redirections/csv-import-redirections/class-csv-import-export-redirections.php:510
+msgid "Created"
+msgstr "ایحاد شده"
+
+#: includes/modules/redirections/csv-import-redirections/class-csv-import-export-redirections.php:511
+msgid "Updated"
+msgstr "بەروز شده"
+
+#: includes/modules/redirections/csv-import-redirections/class-csv-import-export-redirections.php:512
+msgid "Deleted"
+msgstr "حذف"
+
+#: includes/modules/redirections/csv-import-redirections/class-csv-import-export-redirections.php:513
+msgid "Merged"
+msgstr "ادغام شده"
+
+#: includes/modules/redirections/csv-import-redirections/class-import-row.php:276
+msgid "Could not import redirection."
+msgstr "درون‌ریزی ریدایرکت انجام نشد."
+
+#: includes/modules/schema/class-admin.php:109
+msgid "DataSet"
+msgstr "مجموعه داده"
+
+#: includes/modules/schema/class-admin.php:110
+msgid "Fact Check"
+msgstr "بررسی واقعیت"
+
+#: includes/modules/schema/class-admin.php:117
+msgid "None (Click here to set one)"
+msgstr "هیچ‌کدام (برای تنظیم یک مورد اینجا کلیک کنید)"
+
+#: includes/modules/schema/class-admin.php:145
+msgid "Insert/edit link"
+msgstr "درج/ویرایش لینک"
+
+#: includes/modules/schema/class-admin.php:146
+msgid "Update"
+msgstr "به‌روز رسانی"
+
+#: includes/modules/schema/class-admin.php:147
+msgid "Add Link"
+msgstr "افزودن لینک"
+
+#: includes/modules/schema/class-admin.php:148
+msgid "(no title)"
+msgstr "(بدون عنوان)"
+
+#: includes/modules/schema/class-admin.php:149
+msgid "No matches found."
+msgstr "هیچ موردی مطابق با جستجوی شما یافت نشد."
+
+#: includes/modules/schema/class-admin.php:150
+msgid "Link selected."
+msgstr "لینک انتخاب شد."
+
+#: includes/modules/schema/class-admin.php:151
+msgid "Link inserted."
+msgstr "لینک درج شد."
+
+#: includes/modules/schema/class-admin.php:156
+msgid "Use in Schema Markup"
+msgstr "استفاده در نشانه‌گذاری اسکیما"
+
+#: includes/modules/schema/class-admin.php:157
+msgid "Link Title"
+msgstr "عنوان لینک"
+
+#: includes/modules/schema/class-admin.php:447
+msgid "All Taxonomies"
+msgstr "همۀ طبقه بندی‌ها"
+
+#: includes/modules/schema/class-ajax.php:42
+msgid "No url found."
+msgstr "هیچ آدرس اینترنتی یافت نشد."
+
+#: includes/modules/schema/class-parser.php:44
+msgid "No html body found."
+msgstr "هیچ بدنۀ html یافت نشد."
+
+#: includes/modules/schema/class-post-type.php:40
+msgctxt "Post Type General Name"
+msgid "Schemas"
+msgstr "اسکیماها"
+
+#: includes/modules/schema/class-post-type.php:41
+msgctxt "Post Type Singular Name"
+msgid "Schema"
+msgstr "اسکیما"
+
+#: includes/modules/schema/class-post-type.php:42
+msgid "Schemas"
+msgstr "اسکیماها"
+
+#: includes/modules/schema/class-post-type.php:43
+#: includes/modules/schema/class-post-type.php:59
+msgid "Schema"
+msgstr "اسکیما"
+
+#: includes/modules/schema/class-post-type.php:44
+msgid "All Schemas"
+msgstr "همۀ اسکیماها"
+
+#: includes/modules/schema/class-post-type.php:45
+#: includes/modules/schema/class-post-type.php:46
+msgid "Add New Schema"
+msgstr "افزودن اسکیما جدید"
+
+#: includes/modules/schema/class-post-type.php:47
+msgid "New Schema"
+msgstr "اسکیما جدید"
+
+#: includes/modules/schema/class-post-type.php:48
+msgid "Edit Schema"
+msgstr "ویرایش اسکیما"
+
+#: includes/modules/schema/class-post-type.php:49
+msgid "Update Schema"
+msgstr "به‌روزرسانی اسکیما"
+
+#: includes/modules/schema/class-post-type.php:50
+msgid "View Schema"
+msgstr "مشاهدۀ اسکیما"
+
+#: includes/modules/schema/class-post-type.php:51
+msgid "View Schemas"
+msgstr "مشاهدۀ اسکیماها"
+
+#: includes/modules/schema/class-post-type.php:52
+msgid "Search schemas"
+msgstr "جستجوی اسکیماها"
+
+#: includes/modules/schema/class-post-type.php:53
+msgid "No schema found."
+msgstr "هیچ اسکیمای پیدا نشد."
+
+#: includes/modules/schema/class-post-type.php:54
+msgid "No schema found in Trash."
+msgstr "هیچ اسکیمای در زباله دان پیدا نشد."
+
+#: includes/modules/schema/class-post-type.php:60
+msgid "Rank Math Schema Templates"
+msgstr "الگوهای اسکیمای رنک مث"
+
+#: includes/modules/schema/class-post-type.php:102
+#: includes/modules/schema/class-post-type.php:103
+msgid "Schema Templates"
+msgstr "الگوهای اسکیما"
+
+#: includes/modules/schema/class-rest.php:130
+msgid "Post ID."
+msgstr "شناسه نوشته."
+
+#: includes/modules/schema/class-rest.php:136
+msgid "Schema data."
+msgstr "داده اسکیما."
+
+#: includes/modules/schema/class-rest.php:163
+msgid "Cannot modify non-template posts."
+msgstr "نمی‌توان پست‌های بدون الگو را تغییر داد."
+
+#: includes/modules/schema/class-rest.php:174
+msgid "Sorry, you are not allowed to edit this template."
+msgstr "متاسفیم، شما مجاز به ویرایش این الگو نیستید."
+
+#: includes/modules/schema/class-rest.php:187
+msgid "Sorry, you are not allowed to save template."
+msgstr "با عرض معذرت، شما مجاز به ذخیره الگو نیستید."
+
+#: includes/modules/schema/class-rest.php:202
+msgid "Object unique id"
+msgstr "شناسه منحصربفرد شی"
+
+#: includes/modules/schema/class-rest.php:207
+msgid "Video URL."
+msgstr "آدرس URL ویدیو."
+
+#: includes/modules/schema/class-schema.php:184
+msgid "Estimated Cost:"
+msgstr "هزینه تخمینی:"
+
+#: includes/modules/schema/class-schema.php:208
+msgid "Supply:"
+msgstr "تولید:"
+
+#: includes/modules/schema/class-schema.php:232
+msgid "Tools:"
+msgstr "ابزارها:"
+
+#: includes/modules/schema/class-schema.php:251
+msgid "Materials:"
+msgstr "اطلاعات تکمیلی:"
+
+#: includes/modules/schema/class-snippet-pro-shortcode.php:103
+msgid "Pros"
+msgstr "مثبت"
+
+#: includes/modules/schema/class-snippet-pro-shortcode.php:104
+msgid "Cons"
+msgstr "منفی"
+
+#: includes/modules/schema/class-video-schema-generator.php:78
+msgid "Rank Math: Added Video Schema to posts successfully."
+msgstr "رنک مث: اسکیمای ویدیویی با موفقیت به نوشته‌ها اضافه شده است."
+
+#: includes/modules/schema/class-video.php:75
+msgid "Autodetect Video"
+msgstr "شناسایی خودکار ویدئو"
+
+#: includes/modules/schema/class-video.php:76
+msgid "Populate automatic Video Schema by auto-detecting any video in the content."
+msgstr "با شناسایی خودکار هر ویدیویی در محتوا، اسکیمای ویدئو را به‌صورت اتوماتیک تکمیل کنید."
+
+#: includes/modules/schema/class-video.php:90
+msgid "Autogenerate Image"
+msgstr "تولید خودکار تصویر"
+
+#: includes/modules/schema/class-video.php:91
+msgid "Auto-generate image for the auto detected video."
+msgstr "تولید خودکار تصویر برای ویدیوی شناسایی شده خودکار."
+
+#: includes/modules/schema/class-video.php:116
+#: includes/modules/schema/class-video.php:117
+msgid "Remove Media Data from RSS feed"
+msgstr "حذف داده‌های رسانه از فید RSS"
+
+#: includes/modules/schema/class-video.php:192
+msgid "Generate Video Schema for Old Posts/Pages"
+msgstr "ایجاد اسکیمای ویدیو برای نوشته‌ها/صفحه‌های قدیمی"
+
+#: includes/modules/schema/class-video.php:193
+msgid "Add Video schema to posts which have YouTube or Vimeo Video in the content. Applies to only those Posts/Pages/CPTs in which Autodetect Video Option is On."
+msgstr "افزودن اسکیمای ویدیو به نوشته‌هایی که دارای YouTube یا Vimeo در محتوا هستند. فقط برای آن دسته از نوشته‌ها/صفحه‌ها/CPT هایی که گزینه تشخیص خودکار ویدیو در آن‌ها روشن است اعمال می‌شود."
+
+#: includes/modules/schema/class-video.php:194
+msgid "Are you sure you want to add Video Schema to the posts/pages with the video in the content? This action is irreversible."
+msgstr "آیا مطمئن هستید که می‌خواهید اسکیمای ویدیویی را به نوشته‌ها/صفحه‌های دارای ویدیو در محتوا اضافه کنید؟ این عمل غیرقابل برگشت است."
+
+#: includes/modules/schema/class-video.php:195
+msgid "Generate"
+msgstr "تولید"
+
+#: includes/modules/schema/class-video.php:214
+msgid "No posts found to convert."
+msgstr "هیچ پستی برای تبدیل پیدا نشد."
+
+#: includes/modules/schema/class-video.php:219
+msgid "Conversion started. A success message will be shown here once the process completes. You can close this page."
+msgstr "تبدیل شروع شد. پس از تکمیل فرآیند پیام موفق آمیز در اینجا نمایش داده می‌شود. می‌توانید این صفحه را ببندید."
+
+#: includes/modules/schema/shortcode/claimreview.php:26
+msgid "Author Name"
+msgstr "نام نویسنده"
+
+#: includes/modules/schema/shortcode/claimreview.php:33
+msgid "Published Date"
+msgstr "تاریخ اکران"
+
+#: includes/modules/schema/shortcode/claimreview.php:40
+msgid "Appearance Headline"
+msgstr "نمایش عنوان"
+
+#: includes/modules/schema/shortcode/claimreview.php:47
+msgid "Appearance URL"
+msgstr "آدرس اینترنتی فیلم"
+
+#: includes/modules/schema/shortcode/claimreview.php:54
+msgid "Appearance Author"
+msgstr "نویسنده فیلم"
+
+#: includes/modules/schema/shortcode/claimreview.php:61
+msgid "Appearance Published Date"
+msgstr "تاریخ اکران فیلم"
+
+#: includes/modules/schema/shortcode/claimreview.php:68
+msgid "Alternate Name"
+msgstr "نام جایگزین"
+
+#: includes/modules/schema/shortcode/dataset.php:28
+msgid "Reference Web page "
+msgstr "صفحه وب مرجع "
+
+#: includes/modules/schema/shortcode/dataset.php:37
+msgid "Identifier"
+msgstr "شناسه"
+
+#: includes/modules/schema/shortcode/dataset.php:55
+#: includes/modules/schema/shortcode/dataset.php:86
+msgid "License"
+msgstr "مجوز"
+
+#: includes/modules/schema/shortcode/dataset.php:62
+msgid "Catalog"
+msgstr "کاتالوگ"
+
+#: includes/modules/schema/shortcode/dataset.php:69
+msgid "Temporal Coverage"
+msgstr "پوشش زمانی"
+
+#: includes/modules/schema/shortcode/dataset.php:76
+msgid "Special Coverage"
+msgstr "پوشش ویژه"
+
+#: includes/modules/schema/shortcode/dataset.php:84
+msgid "Name"
+msgstr "نام"
+
+#: includes/modules/schema/shortcode/dataset.php:87
+msgid "Creator"
+msgstr "خالق"
+
+#: includes/modules/schema/shortcode/dataset.php:90
+msgid "Data Sets"
+msgstr "مجموعه داده‌ها"
+
+#: includes/modules/schema/shortcode/dataset.php:117
+msgid "Format"
+msgstr "فرمت"
+
+#: includes/modules/schema/shortcode/dataset.php:121
+msgid "Distribution"
+msgstr "اکران فیلم"
+
+#: includes/modules/schema/shortcode/jobposting.php:20
+msgid "Salary"
+msgstr "حقوق"
+
+#: includes/modules/schema/shortcode/jobposting.php:27
+msgid "Salary Currency"
+msgstr "ارز حقوق و دستمزد"
+
+#: includes/modules/schema/shortcode/jobposting.php:34
+msgid "Payroll"
+msgstr "حقوق و دستمزد"
+
+#: includes/modules/schema/shortcode/jobposting.php:41
+msgid "Date Posted"
+msgstr "تاریخ ارسال"
+
+#: includes/modules/schema/shortcode/jobposting.php:48
+msgid "Posting Expiry Date"
+msgstr "تاریخ انقضای ارسال"
+
+#: includes/modules/schema/shortcode/jobposting.php:55
+msgid "Unpublish when expired"
+msgstr "لغو زماین که انقضاء یافت"
+
+#: includes/modules/schema/shortcode/jobposting.php:62
+msgid "Employment Type "
+msgstr "نوع اشتغال "
+
+#: includes/modules/schema/shortcode/jobposting.php:69
+msgid "Hiring Organization "
+msgstr "سازمان استخدام "
+
+#: includes/modules/schema/shortcode/jobposting.php:76
+msgid "Organization URL"
+msgstr "آدرس URL سازمان"
+
+#: includes/modules/schema/shortcode/jobposting.php:83
+msgid "Organization Logo"
+msgstr "لوگوی سازمانی"
+
+#: includes/modules/schema/shortcode/jobposting.php:90
+msgid "Job Type"
+msgstr "نوع کسب و کار"
+
+#: includes/modules/schema/shortcode/jobposting.php:106
+msgid "Job Location"
+msgstr "مکان شغل"
+
+#: includes/modules/schema/shortcode/jobposting.php:114
+msgid "Location"
+msgstr "موقعیت جغرافیایی"
+
+#: includes/modules/schema/shortcode/jobposting.php:130
+msgid "Education Required"
+msgstr "تحصیلات مورد نیاز"
+
+#: includes/modules/schema/shortcode/jobposting.php:140
+msgid "Experience Required"
+msgstr "تجربه لازم است"
+
+#: includes/modules/schema/shortcode/jobposting.php:141
+msgid "Months"
+msgstr "ماه‌"
+
+#: includes/modules/schema/shortcode/movie.php:19
+msgid "Director"
+msgstr "کارگردان"
+
+#: includes/modules/schema/shortcode/movie.php:26
+msgid "Date Created"
+msgstr "تاریخ ایجاد شد"
+
+#: includes/modules/schema/shortcode/podcastepisode.php:40
+#, php-format
+msgid "%d Hour"
+msgstr "%d ساعت"
+
+#: includes/modules/schema/shortcode/podcastepisode.php:43
+#, php-format
+msgid "%d Min"
+msgstr "%d دقیقه"
+
+#: includes/modules/schema/shortcode/podcastepisode.php:46
+#, php-format
+msgid "%d Sec"
+msgstr "%d ثانیه"
+
+#: includes/modules/schema/shortcode/podcastepisode.php:86
+msgid "Season"
+msgstr "فصل"
+
+#: includes/modules/schema/shortcode/podcastepisode.php:97
+msgid "Episode"
+msgstr "قسمت"
+
+#: includes/modules/schema/shortcode/podcastepisode.php:120
+msgid "By"
+msgstr "توسط"
+
+#: includes/modules/schema/shortcode/product.php:25
+msgid "Product SKU"
+msgstr "کد محصول"
+
+#: includes/modules/schema/shortcode/product.php:35
+#: includes/modules/schema/shortcode/product.php:41
+msgid "Product Brand"
+msgstr "برند محصول"
+
+#: includes/modules/schema/shortcode/product.php:59
+msgid "Product Currency"
+msgstr "واحد ارز محصول"
+
+#: includes/modules/schema/shortcode/product.php:66
+msgid "Product Price"
+msgstr "قیمت محصول"
+
+#: includes/modules/schema/shortcode/product.php:73
+msgid "Price Valid Until"
+msgstr "قیمت Valid Until"
+
+#: includes/modules/schema/shortcode/product.php:80
+msgid "Product In-Stock"
+msgstr "محصول موجود انبار"
+
+#: includes/modules/schema/shortcode/recipe.php:20
+msgid "Type"
+msgstr "نوع"
+
+#: includes/modules/schema/shortcode/recipe.php:27
+msgid "Cuisine"
+msgstr "غذا"
+
+#: includes/modules/schema/shortcode/recipe.php:41
+msgid "Recipe Yield"
+msgstr "دستور العمل آشپزی"
+
+#: includes/modules/schema/shortcode/recipe.php:48
+msgid "Calories"
+msgstr "کالری"
+
+#: includes/modules/schema/shortcode/recipe.php:55
+msgid "Preparation Time"
+msgstr "زمان آماده سازی"
+
+#: includes/modules/schema/shortcode/recipe.php:62
+msgid "Cooking Time"
+msgstr "زمان پخت"
+
+#: includes/modules/schema/shortcode/recipe.php:69
+msgid "Total Time"
+msgstr "زمان کل"
+
+#: includes/modules/schema/shortcode/recipe.php:76
+msgid "Recipe Video Name"
+msgstr "دستورالعمل نام ویدیو"
+
+#: includes/modules/schema/shortcode/recipe.php:83
+msgid "Recipe Video Description"
+msgstr "دستورالعمل توضیح ویدیو"
+
+#: includes/modules/schema/shortcode/recipe.php:90
+msgid "Recipe Video Thumbnail"
+msgstr "تصویر کوچک ویدیوی دستور غذا"
+
+#: includes/modules/schema/shortcode/recipe.php:110
+msgid "Recipe Ingredients"
+msgstr "دستورالعمل‌های لازم"
+
+#: includes/modules/schema/shortcode/recipe.php:119
+#: includes/modules/schema/shortcode/recipe.php:127
+#: includes/modules/schema/shortcode/recipe.php:135
+#: includes/modules/schema/shortcode/recipe.php:148
+msgid "Recipe Instructions"
+msgstr "دستورالعمل‌های غذا"
+
+#: includes/modules/schema/video/class-parser.php:348
+msgid "Video Thumbnail"
+msgstr "تصویر بندانگشتی ویدیو"
+
+#: includes/modules/schema/video/class-parser.php:376
+#, php-format
+msgid "Video Thumbnail: %s"
+msgstr "تصویر بندانگشتی: %s"
+
+#: includes/modules/status/class-system-status.php:45
+msgid "Free version"
+msgstr "نسخه رایگان"
+
+#: includes/modules/status/class-system-status.php:52
+msgid "PRO version"
+msgstr "نسخه پرو"
+
+#: includes/modules/video-sitemap/class-video-sitemap.php:66
+#, php-format
+msgid "Video Sitemaps give search engines information about video content on your site. More information: <a href=\"%s\" target=\"_blank\">Video Sitemaps</a>"
+msgstr "نقشه سایت ویدیویی اطلاعاتی در مورد محتوای ویدیویی در سایت شما به موتورهای جستجو می‌دهد. اطلاعات بیشتر در مورد: <a href=\"%s\" target=\"_blank\">نقشه‌های سایت ویدیویی</a>"
+
+#: includes/modules/video-sitemap/class-video-sitemap.php:69
+#, php-format
+msgid "Your Video Sitemap index can be found here: %s"
+msgstr "ایندکس نقشه سایت ویدیویی شما از اینجا قابل مشاهده است: %s"
+
+#: includes/modules/video-sitemap/settings-video.php:19
+msgid "Hide Sitemap"
+msgstr "مخفی‌سازی نقشه سایت"
+
+#: includes/modules/video-sitemap/settings-video.php:20
+msgid "Hide the sitemap from normal visitors?"
+msgstr "نقشه سایت را برای بازدیدکنندگان معمولی مخفی می‌کنید؟"
+
+#: includes/modules/video-sitemap/settings-video.php:33
+msgid "Video Post Type"
+msgstr "پست تایپ ویدیویی"
+
+#: includes/modules/video-sitemap/settings-video.php:34
+msgid "Select the post type where you use videos and want them to be shown in the Video search."
+msgstr "پست تایپی را که از محتوای ویدیویی استفاده می‌کنید و می‌خواهید در جستجوی ویدئوها نشان داده شوند انتخاب کنید."
+
+#: includes/modules/video-sitemap/settings-video.php:44
+msgid "YouTube API Key"
+msgstr "کلید API یوتیوب"
+
+#: includes/modules/video-sitemap/settings-video.php:48
+#, php-format
+msgid "Enter your %s to fetch video details automatically. Leave blank to use the default public API, which may have limitations and lower reliability."
+msgstr "برای دریافت خودکار جزئیات ویدیو، %s خود را وارد کنید. برای استفاده از API عمومی پیش‌فرض، که ممکن است محدودیت‌ها و قابلیت اطمینان کمتری داشته باشد، خالی بگذارید."
+
+#: includes/modules/video-sitemap/settings-video.php:61
+msgid "Custom Fields"
+msgstr "فیلدهای سفارشی"
+
+#: includes/modules/video-sitemap/settings-video.php:62
+msgid "List of custom fields name to check for video content. Add one per line."
+msgstr "این لیست نام فیلدهای سفارشی برای بررسی محتوای ویدیویی است. در هر خط یک مورد اضافه کنید."
+
+#: includes/modules/video-sitemap/sitemap-xsl.php:110
+#, php-format
+msgid "This Video Sitemap is generated by <a href=\"%s\" target=\"_blank\">Rank Math WordPress SEO Plugin</a>. It is what search engines like Google use to find and understand the video content on your website."
+msgstr "این نقشه سایت ویدیویی توسط افزونه <a href=\"%s\" target=\"_blank\">Rank Math SEO</a> ایجاد شده است. این همان چیزی است که موتورهای جستجو مانند گوگل برای یافتن و درک محتوای ویدیویی در وب‌سایت شما استفاده می‌کنند."
+
+#: includes/modules/video-sitemap/sitemap-xsl.php:123
+#, php-format
+msgid "Learn more about <a href=\"%s\" target=\"_blank\">Video Sitemap</a>."
+msgstr "درباره <a href=\"%s\" target=\"_blank\">نقشه سایت ویدیو</a> بیشتر بدانید."
+
+#: includes/modules/video-sitemap/sitemap-xsl.php:155
+msgid "Tags"
+msgstr "برچسب‌ها"
+
+#: includes/modules/video-sitemap/sitemap-xsl.php:156
+msgid "Last Mod."
+msgstr "آخرین مد."
+
+#: includes/modules/woocommerce/class-admin.php:57
+msgid "Select Brand"
+msgstr "انتخاب برند"
+
+#: includes/modules/woocommerce/class-admin.php:58
+msgid "Select Product Brand Taxonomy to use in Schema.org & OpenGraph markup."
+msgstr "انتخاب طبقه بندی برند محصول برای استفاده در نشانه گذاری Schema.org و OpenGraph."
+
+#: includes/modules/woocommerce/class-admin.php:67
+msgid "Brand"
+msgstr "برند"
+
+#: includes/modules/woocommerce/class-admin.php:68
+msgid "Brand value to use in Schema.org & OpenGraph markup."
+msgstr "مقدار برند برای استفاده در نشانه گذاری Schema.org و OpenGraph."
+
+#: includes/modules/woocommerce/class-admin.php:77
+msgid "Global Identifier"
+msgstr "شناسه سراسری"
+
+#: includes/modules/woocommerce/class-admin.php:78
+msgid "Global Identifier key to use in the Product Schema."
+msgstr "کلید شناسایی سراسری برای استفاده در طرح محصول."
+
+#: includes/modules/woocommerce/class-admin.php:80
+#: includes/modules/woocommerce/class-admin.php:180
+#: includes/modules/woocommerce/class-admin.php:206
+msgid "GTIN"
+msgstr "GTIN"
+
+#: includes/modules/woocommerce/class-admin.php:81
+msgid "GTIN-8"
+msgstr "GTIN-8"
+
+#: includes/modules/woocommerce/class-admin.php:82
+msgid "GTIN-12"
+msgstr "GTIN-12"
+
+#: includes/modules/woocommerce/class-admin.php:83
+msgid "GTIN-13"
+msgstr "GTIN-13"
+
+#: includes/modules/woocommerce/class-admin.php:84
+msgid "GTIN-14"
+msgstr "GTIN-14"
+
+#: includes/modules/woocommerce/class-admin.php:85
+#: includes/modules/woocommerce/class-admin.php:180
+#: includes/modules/woocommerce/class-admin.php:206
+msgid "ISBN"
+msgstr "شابک (ISBN)"
+
+#: includes/modules/woocommerce/class-admin.php:86
+#: includes/modules/woocommerce/class-admin.php:180
+#: includes/modules/woocommerce/class-admin.php:206
+msgid "MPN"
+msgstr "MPN"
+
+#: includes/modules/woocommerce/class-admin.php:96
+msgid "Show Global Identifier"
+msgstr "نمایش شناسایی سراسری"
+
+#: includes/modules/woocommerce/class-admin.php:97
+msgid "Display the Global Identified on Product Page along with other product details."
+msgstr "نمایش سراسری شناسایی شده در صفحه محصول به همراه سایر جزئیات محصول."
+
+#: includes/modules/woocommerce/class-admin.php:106
+msgid "Global Identifier label"
+msgstr "برچسب شناسه سراسری"
+
+#: includes/modules/woocommerce/class-admin.php:107
+msgid "Global Identifier label to show on Product Page."
+msgstr "برچسب شناسایی سراسری برای نمایش در صفحه محصول."
+
+#: includes/modules/woocommerce/class-admin.php:117
+msgid "Noindex Hidden Products"
+msgstr "حالت نو ایندکس محصولات پنهان"
+
+#: includes/modules/woocommerce/class-admin.php:118
+msgid "Set Product Pages to noindex when WooCommerce Catalog visibility is set to hidden."
+msgstr "صفحات محصول را برای زمانیکه وضعیت مشاهدۀ کاتالوگ ووکامرس به‌صورت پنهان تنظیم شده است، بر روی نو ایندکس تنظیم کنید."
+
+#: includes/modules/woocommerce/class-admin.php:189
+#: includes/modules/woocommerce/class-admin.php:217
+#, php-format
+msgid "%s added by Rank Math SEO). This field overrides WooCommerce GTIN data used in the Product Schema."
+msgstr "%s توسط Rank Math SEO اضافه شده است). این فیلد داده‌های WooCommerce GTIN مورد استفاده در طرح محصول را لغو می‌کند."
+
+#: includes/modules/woocommerce/class-migrate-gtin.php:136
+#, php-format
+msgid "GTIN value has been successfully migrated to the WooCommerce GTIN field for %d product."
+msgid_plural "GTIN values have been successfully migrated to the WooCommerce GTIN field for %d products."
+msgstr[0] "مقادیر GTIN با موفقیت به فیلد WooCommerce GTIN برای %d محصول منتقل شده است."
+msgstr[1] "مقادیر GTIN با موفقیت به فیلد WooCommerce GTIN برای %d محصول منتقل شده است."
+
+#: includes/modules/woocommerce/class-woocommerce-pro.php:478
+msgid "GTIN Migration Tool for WooCommerce"
+msgstr "ابزار مهاجرت GTIN برای WooCommerce"
+
+#: includes/modules/woocommerce/class-woocommerce-pro.php:479
+msgid "Migrate GTIN values from the plugin into the native WooCommerce GTIN field."
+msgstr "مقادیر GTIN را از افزونه به فیلد اصلی WooCommerce GTIN منتقل کنید."
+
+#: includes/modules/woocommerce/class-woocommerce-pro.php:480
+msgid "Migrate"
+msgstr "مهاجرت"
+
+#: includes/modules/woocommerce/class-woocommerce-pro.php:494
+msgid "No products found to migrate."
+msgstr "هیچ محصولی برای مهاجرت یافت نشد."
+
+#: includes/modules/woocommerce/class-woocommerce-pro.php:500
+#: includes/updates/update-3.0.72.php:33
+msgid "The GTIN values from the plugin are being transferred to the built-in WooCommerce GTIN field. This process runs in the background, and you'll receive a confirmation message once all product data has been successfully migrated. You can close this page."
+msgstr "مقادیر GTIN از افزونه در حال انتقال به قسمت داخلی WooCommerce GTIN هستند. این فرآیند در پس‌زمینه اجرا می‌شود و پس از انتقال موفقیت‌آمیز تمام داده‌های محصول، یک پیام تأیید دریافت خواهید کرد. می توانید این صفحه را ببندید."
+
+#: includes/plugin-update/class-plugin-update.php:158
+msgid "Rank Math PRO is installed but it is not connected to your account, so you are missing out on important SEO features."
+msgstr "Rank Math PRO نصب شده است اما به حساب شما متصل نیست، بنابراین ویژگی‌های مهم سئو را از دست می‌دهید."
+
+#: includes/plugin-update/class-plugin-update.php:161
+#, php-format
+msgid "%1$sConnect now%2$s. It only takes 20 seconds!"
+msgstr "%1$sاتصال%2$s. فقط 20 ثانیه طول می‌کشد!"
+
+#: includes/plugin-update/class-plugin-update.php:195
+msgid "Enable updates"
+msgstr "فعال‌سازی به‌روزرسانی‌ها"
+
+#: includes/plugin-update/class-plugin-update.php:269
+msgid "Automatic updates are not available."
+msgstr "به‌روز رسانی خودکار در دسترس نیست."
+
+#: includes/plugin-update/class-plugin-update.php:388
+#: includes/plugin-update/class-plugin-update.php:405
+msgid "This update will install a beta version of Rank Math SEO PRO."
+msgstr "این به‌روز رسانی یک نسخۀ بتا از Rank Math SEO PRO را نصب می‌کند."
+
+#: includes/plugin-update/class-plugin-update.php:489
+msgid "Cannot Update"
+msgstr "نمی‌توان به‌روز کرد"
+
+#: includes/plugin-update/class-plugin-update.php:554
+msgid "Rank Math SEO PRO For WordPress"
+msgstr "افزونه سئوی رنک مث پرو برای وردپرس"
+
+#: includes/plugin-update/class-plugin-update.php:556
+msgid "SEO is the most consistent source of traffic for any website"
+msgstr "سئو مهم‌ترین و مؤثرترین منبع جذب ترافیک برای هر وبسایتی است"
+
+#: includes/plugin-update/class-plugin-update.php:558
+#, php-format
+msgid "We created %1$sRank Math, a WordPress SEO plugin%2$s, to help every website owner get access to the SEO tools they need to improve their SEO and attract more traffic to their website."
+msgstr "ما %1$sرنک مث، افزونه سئوی وردپرس%2$s را ساختیم، تا به همۀ مدیران وبسایت‌ها کمک کنیم تا به ابزار سئوی حرفه‌ای که برای بهبود سئو و افزایش ترافیک وبسایتشان نیاز دارند دسترسی داشته باشند."
+
+#: includes/plugin-update/class-plugin-update.php:797
+msgid "Please update the free version before updating Rank Math SEO PRO."
+msgstr "لطفاً قبل از اینکه \"رنک مث پرو\" را به‌روزرسانی کنید، ابتدا \"رنک مث رایگان\" را به آخرین نسخه به‌روزرسانی نمائید."
+
+#: includes/plugin-update/class-plugin-update.php:800
+#, php-format
+msgid "It seems that you don't have an active subscription for %1$s. Please see %2$sdetails and pricing%3$s."
+msgstr "به نظر می‌رسد که شما هیچ اشتراک فعالی را برای %1$s در حساب کاربری خود ندارید. لطفاً %2$sجزئیات و قیمت%3$s را ببینید."
+
+#: includes/plugin-update/class-plugin-update.php:807
+#, php-format
+msgid "Please %1$s connect Rank Math SEO PRO %2$s for automatic updates."
+msgstr "لطفاً %1$s رنک مث پرو را به به‌روز رسانی خودکار %2$s متصل کنید."
+
+#: includes/plugin-update/class-plugin-update.php:952
+msgid "Rank Math PRO"
+msgstr "رنک مث پرو"
+
+#: includes/views/csv-import-export-panel.php:21
+msgid "Import SEO meta data for posts, terms, and users from a CSV file."
+msgstr "متادیتاهای سئو را برای پست‌ها، مقررات و کاربران از یک فایل CSV درون‌ریزی کنید."
+
+#: includes/views/csv-import-export-panel.php:45
+msgid "Do not overwrite existing data"
+msgstr "بر روی داده‌های موجود جایگزین نکنید"
+
+#: includes/views/csv-import-export-panel.php:46
+msgid "Check this to import meta fields only if their current meta value is empty."
+msgstr "برای درون‌ریزی متافیلدها این گزینه را فقط زمانی تیک بزنید که مقدار متای فعلی خالی باشد."
+
+#: includes/views/csv-import-export-panel.php:50
+#, php-format
+msgid "%s It is recommended to save a database backup before using this option because importing malformed CSV can result in loss of data."
+msgstr "%s توصیه می‌شود قبل از استفاده از این گزینه، یک نسخه پشتیبان از پایگاه داده سایت خود ذخیره کنید زیرا اگر درون‌ریزی CSV با مشکل مواجه شود منجر به از دست رفتن داده‌ها می‌شود."
+
+#: includes/views/csv-import-export-panel.php:50
+msgid "Warning:"
+msgstr "اخطار:"
+
+#: includes/views/csv-import-export-panel.php:78
+msgid "Post types:"
+msgstr "پست‌تایپ‌ها:"
+
+#: includes/views/csv-import-export-panel.php:89
+msgid "Taxonomies:"
+msgstr "طبقه‌بندی‌ها:"
+
+#: includes/views/csv-import-export-panel.php:100
+msgid "User Roles:"
+msgstr "نقش‌های کاربری:"
+
+#: includes/views/csv-import-export-panel.php:115
+msgid "Include read-only columns (SEO score and link counts)"
+msgstr "ستون‌های فقط-خواندنی را شامل کنید (نمره سئو و تعداد لینک‌ها)"
+
+#: includes/views/csv-import-export-panel.php:118
+msgid "Choose the object types to export."
+msgstr "انواع شیءها را برای برون‌بری انتخاب کنید."
+
+#: includes/views/csv-import-export-panel.php:120
+msgid "Use advanced options"
+msgstr "استفاده از گزینه‌های پیشرفته"
+
+#: includes/views/csv-import-redirections-panel.php:17
+msgid "Redirections CSV"
+msgstr "CSV ریدایرکت‌ها"
+
+#: includes/views/csv-import-redirections-panel.php:20
+msgid "Add or edit redirections by importing and exporting a CSV file."
+msgstr "با درون‌ریزی یا برون‌بری یک فایل CSV، ریدایرکت‌ها را اضافه کنید یا آن‌ها را ویرایش کنید."
+
+#: includes/views/csv-import-redirections-panel.php:27
+msgid "Import Redirections"
+msgstr "درون‌ریزی ریدایرکت‌ها"
+
+#: includes/views/csv-import-redirections-panel.php:31
+msgid "Export Redirections"
+msgstr "برون‌بری ریدایرکت‌ها"
+
+#: includes/views/csv-import-redirections-panel.php:44
+msgid "Do not update current redirections"
+msgstr "ریدایرکت‌های فعلی را به‌روزرسانی نکنید"
+
+#: includes/views/csv-import-redirections-panel.php:45
+msgid "Check this to only create non-existing redirections."
+msgstr "این گزینه را فقط برای ایجاد ریدایرکت‌های ناموجود تیک بزنید."
+
+#: includes/views/csv-import-redirections-panel.php:65
+msgid "Export current redirections as a CSV file."
+msgstr "ریدایرکت‌های فعلی را در یک فایل CSV برون‌بری کنید."
+
+#: plugin-core/upgrade/Puc/v4p14/Plugin/Ui.php:54
+msgid "View details"
+msgstr "جزئیات بیشتر"
+
+#: plugin-core/upgrade/Puc/v4p14/Plugin/Ui.php:77
+#, php-format
+msgid "More information about %s"
+msgstr "اطلاعات بیشتر درباره %s"
+
+#: plugin-core/upgrade/Puc/v4p14/Plugin/Ui.php:223
+#, php-format
+msgctxt "the plugin title"
+msgid "افزونه %s به‌روز است."
+msgstr "افزونه %s به‌روز است."
+
+#: plugin-core/upgrade/Puc/v4p14/Plugin/Ui.php:225
+#, php-format
+msgctxt "the plugin title"
+msgid "The %s plugin is up to date."
+msgstr "افزونه %s آپدیت است."
+
+#: plugin-core/upgrade/Puc/v4p14/Plugin/Ui.php:230
+#, php-format
+msgctxt "the plugin title"
+msgid "یک نسخه جدید برای افزونه %s از طریق تم فور در دسترس است!"
+msgstr "یک نسخه جدید برای افزونه %s از طریق تم فور در دسترس است!"
+
+#: plugin-core/upgrade/Puc/v4p14/Plugin/Ui.php:232
+#, php-format
+msgctxt "the plugin title"
+msgid "A new version of the %s plugin is available."
+msgstr "یک نسخه جدید برای افزونه %s در دسترس است."
+
+#: plugin-core/upgrade/Puc/v4p14/Plugin/Ui.php:237
+#, php-format
+msgctxt "the plugin title"
+msgid "بررسی به‌روز رسانی برای %s. در تم فور نامشخص بود!"
+msgstr "بررسی به‌روز رسانی برای %s. در تم فور نامشخص بود!"
+
+#: plugin-core/upgrade/Puc/v4p14/Plugin/Ui.php:239
+#, php-format
+msgctxt "the plugin title"
+msgid "Could not determine if updates are available for %s."
+msgstr "نمی‌توان تعیین کرد که آیا به‌روز رسانی برای %s موجود است یا خیر."
+
+#: plugin-core/upgrade/Puc/v4p14/Plugin/Ui.php:247
+#, php-format
+msgid "Unknown update checker status \"%s\""
+msgstr "وضعیت به‌روز رسانی \"%s\" ناشناخته است"
+
+#: plugin-core/upgrade/Puc/v4p14/Vcs/PluginUpdateChecker.php:101
+msgid "There is no changelog available."
+msgstr "گزارش تغییرات در دسترس نیست."
+
+#: rank-math-pro.php:113
+msgid "Please update Rank Math Free to the latest version first before using Rank Math PRO."
+msgstr "لطفاً قبل از استفاده از Rank Math Pro ابتدا افزونه Rank Math Free را به آخرین نسخه به‌روز کنید."
+
+#: rank-math-pro.php:136
+msgid "Rank Math free version is required to run Rank Math PRO. Both plugins are now disabled."
+msgstr "نسخۀ رایگان Rank Math برای اجرای Rank Math PRO مورد نیاز است. هر دو افزونه اکنون غیرفعال هستند."
+
+#: rank-math-pro.php:142
+msgid "Rank Math free version is required to run Rank Math PRO, but it could not be installed automatically. Please install and activate the free version first."
+msgstr "نسخۀ رایگان Rank Math برای اجرای Rank Math PRO مورد نیاز است، اما به طور خودکار نصب نمی‌شود. لطفاً ابتدا نسخۀ رایگان را نصب و فعال کنید."
+
+#: rank-math-pro.php:148
+msgid "Rank Math free version is required to run Rank Math PRO, but it could not be activated automatically. Please install and activate the free version first."
+msgstr "نسخۀ رایگان Rank Math برای اجرای Rank Math PRO مورد نیاز است، اما نمی‌تواند به طور خودکار فعال شود. لطفاً ابتدا نسخه رایگان را نصب و فعال کنید."

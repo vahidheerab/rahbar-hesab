@@ -1,0 +1,3019 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Perfmatters\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-01-30 12:19+0330\n"
+"PO-Revision-Date: 2026-01-30 12:20+0330\n"
+"Last-Translator: \n"
+"Language-Team: فارسی\n"
+"Language: fa_IR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 2.2\n"
+"X-Poedit-Basepath: ..\n"
+"Plural-Forms: nplurals=2; plural=(n==0 || n==1);\n"
+"X-Poedit-Flags-xgettext: --add-comments=translators:\n"
+"X-Poedit-WPHeader: perfmatters.php\n"
+"X-Poedit-SourceCharset: UTF-8\n"
+"X-Poedit-KeywordsList: __;_e;_n:1,2;_x:1,2c;_ex:1,2c;_nx:4c,1,2;esc_attr__;"
+"esc_attr_e;esc_attr_x:1,2c;esc_html__;esc_html_e;esc_html_x:1,2c;_n_noop:1,2;"
+"_nx_noop:3c,1,2;__ngettext_noop:1,2\n"
+"X-Loco-Version: 2.8.0; wp-6.9; php-8.1.10\n"
+"X-Poedit-SearchPath-0: .\n"
+"X-Poedit-SearchPathExcluded-0: *.js\n"
+
+#. translators: the plugin name.
+#: EDD_SL_Plugin_Updater.php:289
+#, php-format
+msgid "There is a new version of %1$s available."
+msgstr "این نسخه جدید %1$s دردسترس است."
+
+#: EDD_SL_Plugin_Updater.php:295
+msgid "Contact your network administrator to install the update."
+msgstr "با مدیر شبکه خود تماس برای آپدیت تماس بگیرید."
+
+#. translators: 1. opening anchor tag, do not translate 2. the new plugin version 3. closing anchor tag, do not translate.
+#: EDD_SL_Plugin_Updater.php:300
+#, php-format
+msgid "%1$sView version %2$s details%3$s."
+msgstr "%1$sمشاهده جزئیات%2$s نسخه%3$s."
+
+#: EDD_SL_Plugin_Updater.php:308
+#, php-format
+msgid "%1$sView version %2$s details%3$s or %4$supdate now%5$s."
+msgstr "%1$s مشاهده جزئیات %2$s نسخه%3$s یا%4$s اکنون بروز رسانی نمایید%5$s."
+
+#: EDD_SL_Plugin_Updater.php:319
+msgid "Update now."
+msgstr "بروزرسانی نمایید."
+
+#: EDD_SL_Plugin_Updater.php:554
+msgid "You do not have permission to install plugin updates"
+msgstr "برای نصب بروزرسانی افزونه مجوز ندارید"
+
+#: EDD_SL_Plugin_Updater.php:554
+msgid "Error"
+msgstr "خطا"
+
+#: inc/CLI.php:32
+msgid "Unlimited site license required."
+msgstr "مجوز سایت نامحدود مورد نیاز است."
+
+#: inc/CLI.php:37
+msgid "License activated."
+msgstr "لایسنس فعال شد."
+
+#: inc/CLI.php:40
+msgid "License could not be activated."
+msgstr "لایسنس فعال نشد."
+
+#: inc/CLI.php:54
+msgid "License deactivated."
+msgstr "مجوز غیرفعال شد."
+
+#: inc/CLI.php:57
+msgid "License could not be deactivated."
+msgstr "مجوز غیرفعال نشد."
+
+#: inc/CLI.php:77
+msgid "License removed."
+msgstr "لایسنس حذف شده."
+
+#: inc/CLI.php:80
+msgid "License could not be removed."
+msgstr "مجوز حذف نشد."
+
+#: inc/CLI.php:101
+msgid "Used CSS cleared for all network sites."
+msgstr "CSS استفاده شده برای همه سایت های شبکه پاک شد."
+
+#: inc/CLI.php:105 inc/classes/CSS.php:883 inc/classes/CSS.php:923
+msgid "Used CSS cleared."
+msgstr "CSS استفاده شده پاک شد."
+
+#: inc/CLI.php:126
+msgid "Minified CSS cleared for all network sites."
+msgstr "CSS فشرده‌سازی‌شده برای همه سایت‌های شبکه‌ای پاک‌سازی شد."
+
+#: inc/CLI.php:130 inc/classes/CSS.php:935
+msgid "Minified CSS cleared."
+msgstr "CSS فشرده شده پاک شد."
+
+#: inc/CLI.php:151
+msgid "Minified JS cleared for all network sites."
+msgstr "جاوا اسکریپت فشرده‌سازی شده برای همه سایت‌های شبکه."
+
+#: inc/CLI.php:155 inc/classes/JS.php:379
+msgid "Minified JS cleared."
+msgstr "Minified JS پاک شد."
+
+#: inc/CLI.php:176
+msgid "Local Fonts cleared for all network sites."
+msgstr "فونت‌های محلی برای همه سایت‌های شبکه پاک‌سازی شده‌اند."
+
+#: inc/CLI.php:180 inc/classes/Fonts.php:223
+msgid "Local fonts cleared."
+msgstr "فونت محلی پاک شد."
+
+#: inc/CLI.php:199 inc/classes/PMCS/PMCS.php:305 inc/classes/PMCS/Snippet.php:66
+#: inc/classes/PMCS/Snippet.php:243
+msgid "File not found."
+msgstr "فایل یافت نشد."
+
+#: inc/CLI.php:206
+msgid "Please use a valid .json file."
+msgstr "لطفاً از یک فایل ‎.json‎ معتبر استفاده کنید."
+
+#: inc/CLI.php:219
+msgid "Settings imported."
+msgstr "تنظیمات درون‌ریزی شد."
+
+#: inc/CLI.php:238 inc/CLI.php:274
+msgid "Option not found."
+msgstr "گزینه‌ای یافت نشد."
+
+#: inc/CLI.php:255
+msgid "Option enabled."
+msgstr "گزینه فعال شد."
+
+#: inc/CLI.php:290
+msgid "Option disabled."
+msgstr "گزینه غیرفعال شد."
+
+#: inc/admin.php:37 inc/admin.php:101 inc/classes/PMCS/Conditions.php:213
+#: inc/classes/PMCS/Conditions.php:296
+msgid "General"
+msgstr "عمومی"
+
+#: inc/admin.php:38 inc/admin.php:109
+msgid "JavaScript"
+msgstr "جاوا اسکریپت"
+
+#: inc/admin.php:39 inc/admin.php:117
+msgid "CSS"
+msgstr "سی اس اس"
+
+#: inc/admin.php:40 inc/admin.php:124
+msgid "Preloading"
+msgstr "پیش بارگذاری"
+
+#: inc/admin.php:41 inc/admin.php:134 inc/classes/Meta.php:144
+msgid "Lazy Loading"
+msgstr "لیزی لود"
+
+#: inc/admin.php:42 inc/admin.php:144
+msgid "Fonts"
+msgstr "فونت‌ها"
+
+#: inc/admin.php:43 inc/admin.php:150
+msgid "CDN"
+msgstr "CDN"
+
+#: inc/admin.php:44
+msgid "Analytics"
+msgstr "آنالیتیکس"
+
+#: inc/admin.php:47 inc/code.php:5 inc/code.php:28 inc/pmcs.php:2 inc/pmcs.php:141
+msgid "Code"
+msgstr "کد"
+
+#: inc/admin.php:54 inc/admin.php:173
+msgid "Tools"
+msgstr "ابزارها"
+
+#: inc/admin.php:55 inc/admin.php:180
+msgid "Database"
+msgstr "دیتابیس"
+
+#: inc/admin.php:60
+msgid "Network"
+msgstr "شبکه"
+
+#: inc/admin.php:65 inc/license.php:58
+msgid "License"
+msgstr "کد لایسنس"
+
+#: inc/admin.php:69 inc/support.php:2 perfmatters.php:196
+msgid "Support"
+msgstr "پشتیبانی"
+
+#: inc/admin.php:78
+#, php-format
+msgid "Get 25% off our social sharing plugin."
+msgstr "25٪ تخفیف افزونه اشتراک گذاری اجتماعی ما را دریافت کنید."
+
+#: inc/admin.php:89
+msgid "Version"
+msgstr "نسخه"
+
+#: inc/admin.php:156
+msgid "Google Analytics"
+msgstr "گوگل آنالیتیکس"
+
+#: inc/admin.php:187 inc/code.php:21 inc/script_manager.php:417
+msgid "Save Changes"
+msgstr "ذخیره‌ی تغییرات"
+
+#: inc/classes/Ajax.php:32
+msgid "Settings saved."
+msgstr "تنظیمات ذخیره شده است."
+
+#: inc/classes/Ajax.php:48
+msgid "Successfully restored default options."
+msgstr "گزینه های پیش فرض با موفقیت بازیابی شد."
+
+#: inc/classes/Ajax.php:64
+msgid "Settings exported."
+msgstr "تنظیمات صادر شد."
+
+#: inc/classes/Ajax.php:81 inc/classes/PMCS/Ajax.php:82
+msgid "No import file given."
+msgstr "فایل وارداتی داده نشده است."
+
+#: inc/classes/Ajax.php:90 inc/classes/PMCS/Ajax.php:91
+msgid "Please upload a valid .json file."
+msgstr "لطفاً یک فایل .json معتبر آپلود کنید."
+
+#: inc/classes/Ajax.php:106
+msgid "Successfully imported Perfmatters settings."
+msgstr "تنظیمات Perfmatters با موفقیت وارد شد."
+
+#: inc/classes/Ajax.php:126 inc/classes/PMCS/Snippet.php:11
+msgid "Permission denied."
+msgstr "اجازه رد شد."
+
+#: inc/classes/Ajax.php:133 inc/classes/PMCS/Snippet.php:16
+msgid "Nonce is invalid."
+msgstr "Nonce نامعتبر است."
+
+#: inc/classes/CSS.php:849 inc/classes/CSS.php:863 inc/classes/Meta.php:85
+#: inc/settings.php:923 inc/settings.php:932
+msgid "Clear Used CSS"
+msgstr "پاکسازی CSSهای استفاده شده"
+
+#: inc/classes/CSS.php:849 inc/classes/PMCS/ListTable.php:281
+msgid "All"
+msgstr "همه"
+
+#: inc/classes/CSS.php:863
+msgid "Current"
+msgstr "فعلی"
+
+#: inc/classes/DatabaseOptimizer.php:71
+msgid "Database optimization is running in the background."
+msgstr "بهینه سازی دیتابیس در پس زمینه در حال اجرا است."
+
+#: inc/classes/DatabaseOptimizer.php:89
+msgid "Database optimization completed. The following items were removed:"
+msgstr "بهینه سازی دیتابیس تکمیل شد. موارد زیر حذف شد:"
+
+#: inc/classes/DatabaseOptimizer.php:100
+msgid "Database optimization completed. No optimizations found."
+msgstr "بهینه سازی دیتابیس تکمیل شد. هیچ بهینه سازی یافت نشد."
+
+#: inc/classes/DatabaseOptimizer.php:127
+msgid "Once Weekly"
+msgstr "هفته‌ای یک بار"
+
+#: inc/classes/DatabaseOptimizer.php:134
+msgid "Once Monthly"
+msgstr "یک بار در ماه"
+
+#: inc/classes/DatabaseOptimizer.php:177
+msgid "Revisions"
+msgstr "بازبینی‌ها"
+
+#: inc/classes/DatabaseOptimizer.php:178
+msgid "Auto Drafts"
+msgstr "پیش نویس خودکار"
+
+#: inc/classes/DatabaseOptimizer.php:179 inc/settings.php:2041
+msgid "Trashed Posts"
+msgstr "نوشته‌های داخل زباله دان"
+
+#: inc/classes/DatabaseOptimizer.php:180 inc/settings.php:2056
+msgid "Spam Comments"
+msgstr "دیدگاه‌های اسپم"
+
+#: inc/classes/DatabaseOptimizer.php:181 inc/settings.php:2071
+msgid "Trashed Comments"
+msgstr "دیدگاه‌های زباله‌دان"
+
+#: inc/classes/DatabaseOptimizer.php:182
+msgid "Expired transients"
+msgstr "داده‌های گذرای منقضی شده"
+
+#: inc/classes/DatabaseOptimizer.php:183
+msgid "Transients"
+msgstr "داده‌های گذرا"
+
+#: inc/classes/DatabaseOptimizer.php:184 inc/settings.php:2116
+msgid "Tables"
+msgstr "جداول"
+
+#: inc/classes/DatabaseOptimizer.php:197
+msgid "There is already an existing database optimization process running."
+msgstr "در حال حاضر یک فرآیند بهینه سازی دیتابیس موجود در حال اجرا است."
+
+#: inc/classes/DatabaseOptimizer.php:220
+msgid "No items selected for optimization."
+msgstr "هیچ موردی برای بهینه سازی انتخاب نشده است."
+
+#: inc/classes/DatabaseOptimizer.php:225
+msgid "Database optimization process started."
+msgstr "فرآیند بهینه سازی دیتابیس آغاز شد."
+
+#: inc/classes/DatabaseOptimizer.php:240
+msgid "Database optimization process cancelled."
+msgstr "فرآیند بهینه سازی پایگاه داده لغو شد."
+
+#: inc/classes/DatabaseOptimizer.php:255
+msgid "Revisions Found"
+msgstr "بازبینی‌ها پیدا شد"
+
+#: inc/classes/DatabaseOptimizer.php:258
+msgid "Auto-Drafts Found"
+msgstr "پیش‌نویس خودکار یافت شد"
+
+#: inc/classes/DatabaseOptimizer.php:261
+msgid "Trashed Posts Found"
+msgstr "نوشته های سطل زباله پیدا شد"
+
+#: inc/classes/DatabaseOptimizer.php:264
+msgid "Spam Comments Found"
+msgstr "دیدگاه اسپم یافت شد"
+
+#: inc/classes/DatabaseOptimizer.php:267
+msgid "Trashed Comments Found"
+msgstr "دیدگاه زباله دان یافت شد"
+
+#: inc/classes/DatabaseOptimizer.php:271
+msgid "Expired Transients Found"
+msgstr "موارد گذرا منقضی شده یافت شد"
+
+#: inc/classes/DatabaseOptimizer.php:274
+msgid "Transients Found"
+msgstr "گذرا پیدا شد"
+
+#: inc/classes/DatabaseOptimizer.php:277
+msgid "Unoptimized Tables Found"
+msgstr "جداول بهینه نشده پیدا شد"
+
+#: inc/classes/DatabaseOptimizer.php:280
+msgid "Database scan completed."
+msgstr "اسکن دیتابیس تکمیل شد."
+
+#: inc/classes/LazyLoad.php:178
+msgid "video"
+msgstr "ویدیو"
+
+#: inc/classes/Meta.php:124
+msgid "Defer JavaScript"
+msgstr "جاوا اسکریپت را به تعویق بیندازید"
+
+#: inc/classes/Meta.php:128 inc/settings.php:627
+msgid "Delay JavaScript"
+msgstr "تاخیر در جاوا اسکریپت"
+
+#: inc/classes/Meta.php:132 inc/settings.php:762
+msgid "Minify JavaScript"
+msgstr "جاوا اسکریپت را کوچک کنید"
+
+#: inc/classes/Meta.php:136
+msgid "Unused CSS"
+msgstr "CSS استفاده نشده"
+
+#: inc/classes/Meta.php:140 inc/settings.php:944
+msgid "Minify CSS"
+msgstr "فشرده سازی CSS"
+
+#: inc/classes/Meta.php:152
+msgid "Instant Page"
+msgstr "صفحه فوری"
+
+#: inc/classes/Meta.php:168
+msgid "No meta options selected."
+msgstr "هیچ گزینه متا انتخاب نشده است."
+
+#: inc/classes/Meta.php:189
+msgid "Meta options purged."
+msgstr "گزینه های متا پاک شد."
+
+#: inc/classes/Meta.php:194
+msgid "Meta options not purged."
+msgstr "گزینه های متا پاک نشده اند."
+
+#: inc/classes/Minify.php:152
+msgid "Clear Minified JS/CSS"
+msgstr "JS/CSS Minified را پاک کنید"
+
+#: inc/classes/Minify.php:172
+msgid "Minified JS/CSS cleared."
+msgstr "Minified JS/CSS پاک شد."
+
+#: inc/classes/PMCS/Ajax.php:28
+msgid "Snippet activated."
+msgstr "قطع کد فعال شده."
+
+#: inc/classes/PMCS/Ajax.php:44
+msgid "Snippet deactivated."
+msgstr "قطعه کد غیرفعال شده."
+
+#: inc/classes/PMCS/Ajax.php:60
+msgid "No valid snippets found."
+msgstr "هیچ قطعه کد معتبری یافت نشد."
+
+#: inc/classes/PMCS/Ajax.php:65
+msgid "Snippets exported."
+msgstr "قطعه‌های کد برون بری شده."
+
+#: inc/classes/PMCS/Ajax.php:145
+msgid "No snippets were imported."
+msgstr "هیچ قطعه کدی وارد نشده است."
+
+#: inc/classes/PMCS/Ajax.php:155
+#, php-format
+msgid "Successfully imported %d Perfmatters code snippet."
+msgid_plural "Successfully imported %d Perfmatters code snippets."
+msgstr[0] "قطعه کد %d Perfmatters با موفقیت وارد شد."
+msgstr[1] "تنظیمات Perfmatters با موفقیت وارد شد."
+
+#: inc/classes/PMCS/Conditions.php:215
+msgid "Front Page"
+msgstr "صفحه فونت"
+
+#: inc/classes/PMCS/Conditions.php:216
+msgid "Blog"
+msgstr "بلاگ"
+
+#: inc/classes/PMCS/Conditions.php:217
+msgid "All Singular"
+msgstr "همه مفرد"
+
+#: inc/classes/PMCS/Conditions.php:218
+msgid "All Archives"
+msgstr "تمامی بایگانی‌ها"
+
+#: inc/classes/PMCS/Conditions.php:219
+msgid "Author Archives"
+msgstr "آرشیو نویسندگان"
+
+#: inc/classes/PMCS/Conditions.php:220
+msgid "Date Archives"
+msgstr "بایگانی‌های تاریخ"
+
+#: inc/classes/PMCS/Conditions.php:221
+msgid "Search Results"
+msgstr "جستجوی نتایج"
+
+#: inc/classes/PMCS/Conditions.php:222
+msgid "No Search Results"
+msgstr "بدون نتیجه جستجو"
+
+#: inc/classes/PMCS/Conditions.php:223 inc/functions_script_manager.php:584
+#: inc/functions_script_manager.php:750 inc/settings.php:451
+msgid "404 Template"
+msgstr "الگوی 404"
+
+#: inc/classes/PMCS/Conditions.php:224
+msgid "Paginated Results"
+msgstr "نتایج صفحه بندی شده"
+
+#: inc/classes/PMCS/Conditions.php:248
+msgid "Archives"
+msgstr "آرشیوها"
+
+#: inc/classes/PMCS/Conditions.php:250 inc/classes/PMCS/Conditions.php:282
+msgid "Archive"
+msgstr "بایگانی"
+
+#: inc/classes/PMCS/Conditions.php:298 inc/functions_script_manager.php:690
+#: inc/functions_script_manager.php:855
+msgid "Logged In"
+msgstr "وارد شده"
+
+#: inc/classes/PMCS/Conditions.php:299 inc/functions_script_manager.php:691
+#: inc/functions_script_manager.php:856
+msgid "Logged Out"
+msgstr "خارج شده"
+
+#: inc/classes/PMCS/Conditions.php:303
+msgid "Roles"
+msgstr "نقش‌ها"
+
+#: inc/classes/PMCS/Conditions.php:334
+msgid "Select an option"
+msgstr "انتخاب یک گزینه"
+
+#: inc/classes/PMCS/Conditions.php:357 inc/settings.php:862 inc/settings.php:2528
+#: inc/settings.php:2605 inc/settings.php:2647
+msgid "Remove"
+msgstr "حذف"
+
+#: inc/classes/PMCS/ListTable.php:41
+msgid "Name"
+msgstr "نام"
+
+#: inc/classes/PMCS/ListTable.php:42 inc/functions_script_manager.php:331
+#: inc/pmcs.php:121
+msgid "Type"
+msgstr "نوع"
+
+#: inc/classes/PMCS/ListTable.php:43 inc/pmcs.php:395
+msgid "Description"
+msgstr "توضیحات"
+
+#: inc/classes/PMCS/ListTable.php:44 inc/pmcs.php:362
+msgid "Tags"
+msgstr "برچسب ها"
+
+#: inc/classes/PMCS/ListTable.php:45 inc/pmcs.php:172
+msgid "Author"
+msgstr "نویسنده‌"
+
+#: inc/classes/PMCS/ListTable.php:46
+msgid "Created"
+msgstr "ایجاد"
+
+#: inc/classes/PMCS/ListTable.php:47 inc/pmcs.php:180
+msgid "Modified"
+msgstr "ویرایش شده"
+
+#: inc/classes/PMCS/ListTable.php:48 inc/pmcs.php:160 inc/settings.php:2543
+msgid "Priority"
+msgstr "اولویت"
+
+#: inc/classes/PMCS/ListTable.php:98
+msgid "Edit"
+msgstr "ويرايش"
+
+#: inc/classes/PMCS/ListTable.php:99 inc/classes/PMCS/ListTable.php:302
+msgid "Export"
+msgstr "برون بری"
+
+#: inc/classes/PMCS/ListTable.php:100 inc/classes/PMCS/ListTable.php:303
+msgid "Delete"
+msgstr "پاک کردن"
+
+#: inc/classes/PMCS/ListTable.php:284
+msgid "Active"
+msgstr "فعال"
+
+#: inc/classes/PMCS/ListTable.php:287
+msgid "Inactive"
+msgstr "غیر فعال"
+
+#: inc/classes/PMCS/ListTable.php:300
+msgid "Activate"
+msgstr "‌فعال‌"
+
+#: inc/classes/PMCS/ListTable.php:301
+msgid "Deactivate"
+msgstr "غیرفعال کردن"
+
+#: inc/classes/PMCS/ListTable.php:319
+msgid "All Types"
+msgstr "همه نوع‌ها"
+
+#: inc/classes/PMCS/ListTable.php:328
+msgid "Filter"
+msgstr "نمایش"
+
+#: inc/classes/PMCS/ListTable.php:340
+msgid "Screen Options"
+msgstr "گزینه‌های صفحه"
+
+#: inc/classes/PMCS/PMCS.php:94
+msgid ""
+"This will permanently delete the code snippet. Are you sure you want to proceed?"
+msgstr ""
+"این کار قطعه کد را برای همیشه حذف می‌کند. آیا مطمئن هستید که می‌خواهید ادامه دهید؟"
+
+#: inc/classes/PMCS/PMCS.php:95 inc/code.php:103
+msgid "Copy"
+msgstr "رونوشت"
+
+#: inc/classes/PMCS/PMCS.php:96
+msgid "Copied"
+msgstr "کپی شده"
+
+#: inc/classes/PMCS/PMCS.php:141
+msgid "Code Snippets per page"
+msgstr "قطعه کد در هر صفحه"
+
+#: inc/classes/PMCS/PMCS.php:291
+msgid "Safe mode is enabled in wp-config.php."
+msgstr "حالت ایمن در wp-config.php فعال شده است."
+
+#: inc/classes/PMCS/PMCS.php:294 inc/code.php:86
+msgid "Safe mode is enabled."
+msgstr "حالت ایمن فعال است."
+
+#: inc/classes/PMCS/PMCS.php:294
+msgid "Disable"
+msgstr "غیرفعال"
+
+#: inc/classes/PMCS/PMCS.php:301 inc/classes/PMCS/Snippet.php:149
+msgid "Snippet saved."
+msgstr "قطعه کد ذخیره شد."
+
+#: inc/classes/PMCS/PMCS.php:302
+msgid "Snippet deleted successfully."
+msgstr "قطعه کد با موفقیت حذف شد."
+
+#: inc/classes/PMCS/PMCS.php:303
+msgid "Snippet activated successfully."
+msgstr "قطعه کد با موفقیت فعال شد."
+
+#: inc/classes/PMCS/PMCS.php:304
+msgid "Snippet deactivated successfully."
+msgstr "قطعه کد با موفقیت غیرفعال شد."
+
+#: inc/classes/PMCS/PMCS.php:306
+msgid "Safe mode disabled."
+msgstr "حالت ایمن غیرفعال است."
+
+#: inc/classes/PMCS/PMCS.php:1107
+#, php-format
+msgid "%s ago"
+msgstr "%s قبل"
+
+#: inc/classes/PMCS/PMCS.php:1209
+msgid "Code Snippets"
+msgstr "قطعه‌های کد"
+
+#: inc/classes/PMCS/PhpValidator.php:202
+msgid "Parse error: syntax error, unexpected end of snippet."
+msgstr "خطای تجزیه: خطای نحوی، پایان غیرمنتظره قطعه کد."
+
+#. translators: %s: PHP function name
+#: inc/classes/PMCS/PhpValidator.php:216
+#, php-format
+msgid "Cannot redeclare function %s."
+msgstr "تابع %s قابل تعریف مجدد نیست."
+
+#. translators: %s: PHP class name
+#: inc/classes/PMCS/PhpValidator.php:220
+#, php-format
+msgid "Cannot redeclare class %s."
+msgstr "نمی‌توان کلاس %s را دوباره تعریف کرد."
+
+#. translators: %s: PHP interface name
+#: inc/classes/PMCS/PhpValidator.php:224
+#, php-format
+msgid "Cannot redeclare interface %s."
+msgstr "نمی‌توان رابط %s را دوباره تعریف کرد."
+
+#. translators: %s: PHP identifier name
+#: inc/classes/PMCS/PhpValidator.php:228
+#, php-format
+msgid "Cannot redeclare %s."
+msgstr "%s قابل تعریف مجدد نیست."
+
+#: inc/classes/PMCS/PhpValidator.php:269
+msgid "Parse error: syntax error, unexpected end of snippet"
+msgstr "خطای تجزیه: خطای نحوی، پایان غیرمنتظره قطعه کد"
+
+#: inc/classes/PMCS/Snippet.php:21
+msgid "No snippet name given."
+msgstr "نام قطعه داده نشده است."
+
+#: inc/classes/PMCS/Snippet.php:55
+msgid "File already exists."
+msgstr "فایل از قبل وجود دارد."
+
+#: inc/classes/PMCS/Snippet.php:96
+msgid "Please remove <?php from the beginning of the code."
+msgstr "لطفا <?php را از ابتدای کد حذف کنید."
+
+#: inc/classes/PMCS/Snippet.php:126
+msgid "Please remove &lt;script&gt;&lt;/script&gt; tags from the code."
+msgstr "لطفا تگ‌های &lt;script&gt;&lt;/script&gt; را از کد حذف کنید."
+
+#: inc/classes/PMCS/Snippet.php:133
+msgid "Please remove &lt;style&gt;&lt;/style&gt; tags from the code."
+msgstr "لطفا تگ‌های &lt;style&gt;&lt;/style&gt; را از کد حذف کنید."
+
+#: inc/code.php:11 inc/code.php:34 inc/pmcs.php:442
+msgid "Snippets"
+msgstr "قطعه کدها"
+
+#: inc/code.php:12 inc/code.php:35 inc/pmcs.php:443
+msgid "Global Scripts"
+msgstr "اسکریپت‌های سراسری"
+
+#: inc/code.php:13 inc/code.php:36 inc/pmcs.php:444 inc/script_manager.php:171
+#: inc/script_manager.php:287 inc/settings.php:1904 inc/settings.php:2527
+#: inc/settings.php:2603 inc/settings.php:2646 perfmatters.php:209
+msgid "Settings"
+msgstr "پیکربندی"
+
+#: inc/code.php:50
+msgid "Export Snippets"
+msgstr "برون‌بری قطعه کدها"
+
+#: inc/code.php:52
+msgid "Export All Snippets"
+msgstr "برون‌بری همه قطعه کدها"
+
+#: inc/code.php:53
+msgid ""
+"Export your Perfmatters code snippets for this site as a .json file. This lets "
+"you easily import the configuration into another site."
+msgstr ""
+"قطعه کدهای Perfmatters خود را برای این سایت به صورت یک فایل .json خروجی بگیرید. "
+"این به شما امکان می‌دهد پیکربندی را به راحتی به سایت دیگری وارد کنید."
+
+#: inc/code.php:59
+msgid "Import Snippets"
+msgstr "درون ریزی قطعه کدها"
+
+#: inc/code.php:64
+msgid "Import Code Snippets"
+msgstr "درون‌ریزی قطعه کدها"
+
+#: inc/code.php:65
+msgid "Import Perfmatters code snippets from an exported .json file."
+msgstr "قطعه کدهای Perfmatters را از یک فایل .json اکسپورت شده وارد کنید."
+
+#: inc/code.php:71
+msgid "Safe Mode"
+msgstr "حالت ایمن"
+
+#: inc/code.php:78 inc/code.php:82
+msgid "Enable Safe Mode"
+msgstr "فعال‌سازی حالت ایمن"
+
+#: inc/code.php:85
+msgid "Disable Safe Mode"
+msgstr "غیرفعال کردن حالت ایمن"
+
+#: inc/code.php:90
+msgid "Safe mode enabled via PMCS_SAFE_MODE constant."
+msgstr "حالت ایمن از طریق ثابت PMCS_SAFE_MODE فعال می‌شود."
+
+#: inc/code.php:93
+msgid ""
+"Enable safe mode to prevent all code snippets from running regardless of active "
+"status. This can also be done using your recovery URL or by defining our "
+"PMCS_SAFE_MODE constant."
+msgstr ""
+"حالت ایمن را فعال کنید تا از اجرای همه قطعه کدهای اضافی صرف نظر از وضعیت فعال "
+"بودن، جلوگیری شود. این کار را می‌توان با استفاده از URL بازیابی یا با تعریف ثابت "
+"PMCS_SAFE_MODE نیز انجام داد."
+
+#: inc/code.php:99
+msgid "Recovery URL"
+msgstr "آدرس بازیابی"
+
+#: inc/code.php:102
+msgid "Create a snippet first."
+msgstr "ابتدا یک قطعه کد ایجاد کنید."
+
+#: inc/code.php:106
+msgid ""
+"This URL can be used to enable safe mode in the event of an unrecoverable snippet "
+"error."
+msgstr ""
+"این URL می‌تواند برای فعال کردن حالت ایمن در صورت بروز خطای قطعه کد غیرقابل "
+"بازیابی استفاده شود."
+
+#: inc/functions.php:104
+#, php-format
+msgid "No feed available, please visit the <a href='%s'>homepage</a>!"
+msgstr "فیدی دردسترس نیست، لطفا صفحه <a href='%s'>خانه</a>را مشاهده کنین!"
+
+#: inc/functions.php:175
+msgid "Sorry, you do not have permission to make REST API requests."
+msgstr "متأسفیم، شما اجازه درخواست REST API را ندارید."
+
+#: inc/functions.php:311 inc/functions.php:404 inc/functions.php:409
+msgid "Comments are disabled."
+msgstr "دیدگاه غیرفعال است."
+
+#: inc/functions.php:620 inc/functions.php:640 inc/functions.php:1292
+#: inc/functions_script_manager.php:1541 inc/functions_script_manager.php:1549
+msgid "Perfmatters Warning"
+msgstr "اخطار افزونه"
+
+#: inc/functions.php:621
+msgid ""
+"WP_POST_REVISIONS is already enabled somewhere else on your site. We suggest only "
+"enabling this feature in one place."
+msgstr ""
+"WP_POST_REVISIONS در جایی از سایت شما فعال است. پیشنهاد میکنیم تنها در یک محل این "
+"ویژگی فعال باشد."
+
+#: inc/functions.php:641
+msgid ""
+"AUTOSAVE_INTERVAL is already enabled somewhere else on your site. We suggest only "
+"enabling this feature in one place."
+msgstr ""
+"AUTOSAVE_INTERVAL جای دیگری فعال است. پیشنهاد می کنیم فقط در یک جا فعال باشد."
+
+#: inc/functions.php:1084 inc/settings.php:471
+msgid "This has been disabled."
+msgstr "غیرفعال شده است."
+
+#: inc/functions.php:1293
+msgid "Local Analytics is enabled but no Tracking ID is set."
+msgstr "آنالیتیکس محلی فعال است اما شناسه رهگیری تنظیم نشده است."
+
+#: inc/functions_network.php:22
+msgid "Network Access"
+msgstr "دسترسی شبکه"
+
+#: inc/functions_network.php:27
+msgid "Choose who has access to manage Perfmatters plugin settings."
+msgstr "انتخاب کنید چه کسی به مدیریت تنظیمات افزونه دسترسی داشته باشد."
+
+#: inc/functions_network.php:33
+msgid "Network Default"
+msgstr "پیشفرض شبکه"
+
+#: inc/functions_network.php:38
+msgid "Choose a subsite that you want to pull default settings from."
+msgstr "سایت فرعی را انتخاب کنید که می‌خواهید تنظیمات پیش‌فرض را از آن انجام دهید."
+
+#: inc/functions_network.php:45 inc/settings.php:1911
+msgid "Clean Uninstall"
+msgstr "پاکسازی حذف"
+
+#: inc/functions_network.php:52 inc/settings.php:1918
+msgid ""
+"When enabled, this will cause all Perfmatters options data to be removed from "
+"your database when the plugin is uninstalled."
+msgstr ""
+"هنگامی که فعال باشد، این باعث می‌شود که تمام داده‌های گزینه‌های Perfmatters از "
+"دیتابیس شما حذف شوند، وقتی افزونه حذف شود."
+
+#: inc/functions_network.php:66
+msgid "Site Admins (Default)"
+msgstr "مدیران سایت (پیشفرض)"
+
+#: inc/functions_network.php:67
+msgid "Super Admins Only"
+msgstr "فقط سوپر ادمین"
+
+#: inc/functions_network.php:83
+msgid "None"
+msgstr "هیچ"
+
+#: inc/functions_script_manager.php:49 inc/functions_script_manager.php:61
+#: inc/functions_script_manager.php:103 inc/script_manager.php:169
+#: inc/script_manager.php:215 inc/settings.php:1834
+msgid "Script Manager"
+msgstr "مدیریت اسکریپت"
+
+#: inc/functions_script_manager.php:64
+msgid "Close Script Manager"
+msgstr "مدیر اسکریپت را ببندید"
+
+#: inc/functions_script_manager.php:135
+msgid "Save"
+msgstr "ذخیره"
+
+#: inc/functions_script_manager.php:136
+msgid "Saving"
+msgstr "در حال ذخیره"
+
+#: inc/functions_script_manager.php:137 inc/functions_script_manager.php:1252
+msgid "Settings saved successfully!"
+msgstr "تنظیمات با موفقیت ذخیره شد!"
+
+#: inc/functions_script_manager.php:138
+msgid "Settings failed to update."
+msgstr "تنظیمات به روز نشد."
+
+#: inc/functions_script_manager.php:139
+msgid "No disabled location selected."
+msgstr "هیچ مکان غیرفعالی انتخاب نشده است."
+
+#: inc/functions_script_manager.php:140
+msgid "No options were changed."
+msgstr "هیچ گزینه ای تغییر نکرد."
+
+#: inc/functions_script_manager.php:329
+msgid "Status"
+msgstr "وضعیت"
+
+#: inc/functions_script_manager.php:330
+msgid "Script"
+msgstr "اسکریپت"
+
+#: inc/functions_script_manager.php:332
+msgid "Size"
+msgstr "اندازه"
+
+#: inc/functions_script_manager.php:358
+msgid ""
+"MU Mode is currently enabled, the above settings will apply to the entire plugin."
+msgstr "حالت MU در حال حاضر فعال است، تنظیمات فوق برای کل افزونه اعمال می شود."
+
+#: inc/functions_script_manager.php:361
+msgid "The above settings will apply to all assets in this group."
+msgstr "تنظیمات فوق برای همه دارایی های این گروه اعمال می شود."
+
+#: inc/functions_script_manager.php:435
+msgid "Depends on"
+msgstr "بستگی دارد به"
+
+#: inc/functions_script_manager.php:448
+msgid "Required by"
+msgstr "مورد نیاز توسط"
+
+#: inc/functions_script_manager.php:521 inc/script_manager.php:332
+msgid "MU Mode"
+msgstr "حالت MU"
+
+#: inc/functions_script_manager.php:527
+msgid "ON"
+msgstr "روشن"
+
+#: inc/functions_script_manager.php:528
+msgid "OFF"
+msgstr "خاموش"
+
+#: inc/functions_script_manager.php:552 inc/settings.php:1184 inc/settings.php:2183
+msgid "Disabled"
+msgstr "غیرفعال"
+
+#: inc/functions_script_manager.php:566 inc/pmcs.php:100
+msgid "Everywhere"
+msgstr "همه جا"
+
+#: inc/functions_script_manager.php:599 inc/functions_script_manager.php:764
+msgid "Current URL"
+msgstr "URL کنونی"
+
+#: inc/functions_script_manager.php:687 inc/functions_script_manager.php:852
+#: inc/pmcs.php:331
+msgid "Users"
+msgstr "کاربران"
+
+#: inc/functions_script_manager.php:689 inc/functions_script_manager.php:701
+#: inc/functions_script_manager.php:854 inc/functions_script_manager.php:866
+#: inc/settings.php:318 inc/settings.php:337 inc/settings.php:356
+#: inc/settings.php:376 inc/settings.php:404 inc/settings.php:450
+#: inc/settings.php:651 inc/settings.php:840 inc/settings.php:860
+#: inc/settings.php:1080 inc/settings.php:1181 inc/settings.php:1203
+#: inc/settings.php:1279 inc/settings.php:1463 inc/settings.php:1558
+#: inc/settings.php:1756 inc/settings.php:1775 inc/settings.php:2680
+msgid "Default"
+msgstr "پیش فرض"
+
+#: inc/functions_script_manager.php:699 inc/functions_script_manager.php:864
+msgid "Devices"
+msgstr "دستگاه‌ها"
+
+#: inc/functions_script_manager.php:702 inc/functions_script_manager.php:867
+#: inc/settings.php:2535 inc/settings.php:2613
+msgid "Desktop"
+msgstr "دسکتاپ"
+
+#: inc/functions_script_manager.php:703 inc/functions_script_manager.php:868
+#: inc/settings.php:2536 inc/settings.php:2614
+msgid "Mobile"
+msgstr "موبایل"
+
+#: inc/functions_script_manager.php:711 inc/functions_script_manager.php:876
+msgid "Regex"
+msgstr "عبارات Regex"
+
+#: inc/functions_script_manager.php:729
+msgid "Exceptions"
+msgstr "استثناها"
+
+#: inc/functions_script_manager.php:1542 inc/script_manager.php:357
+msgid "MU plugin version mismatch."
+msgstr "عدم تطابق نسخه افزونه MU."
+
+#: inc/functions_script_manager.php:1542 inc/functions_script_manager.php:1550
+#: inc/pmcs.php:199 inc/pmcs.php:261 inc/script_manager.php:194
+#: inc/script_manager.php:328 inc/script_manager.php:340 inc/settings.php:2865
+msgid "View Documentation"
+msgstr "مشاهده مستندات"
+
+#: inc/functions_script_manager.php:1550 inc/script_manager.php:366
+msgid "MU plugin file not found."
+msgstr "فایل افزونه MU یافت نشد."
+
+#: inc/license.php:72
+msgid "License Key"
+msgstr "کد لایسنس"
+
+#: inc/license.php:79
+msgid "Save License"
+msgstr "ذخیره لایسنس"
+
+#: inc/license.php:83
+msgid "Remove License"
+msgstr "حذف لایسنس"
+
+#: inc/license.php:86
+msgid "Save or remove your license key."
+msgstr "لایسنس خود را ذخیره یا حذف کنید."
+
+#: inc/license.php:112 inc/license.php:121
+msgid "Activate License"
+msgstr "فعال کردن لایسنس"
+
+#: inc/license.php:116
+msgid "Deactivate License"
+msgstr "غیرفعال کردن لایسنس"
+
+#: inc/license.php:118
+msgid "License is activated."
+msgstr "لایسنس فعال شده است."
+
+#: inc/license.php:122
+msgid "License is not activated."
+msgstr "لایسنس فعال نشده است."
+
+#: inc/license.php:125
+msgid ""
+"Unlimited License needed for use in a multisite environment. Please contact "
+"support to upgrade."
+msgstr ""
+"لایسنس نامحدود برای استفاده در مولتی سایت مورد نیاز است. لطفا برای ارتقاء با "
+"پشتیبانی تماس بگیرید."
+
+#: inc/license.php:134
+msgid "License Status"
+msgstr "وضعیت لایسنس"
+
+#: inc/license.php:139
+msgid "Renew Your License for Updates + Support!"
+msgstr "لایسنس خود را برای پشتیبانی و بروزرسانی تمدید کنید!"
+
+#: inc/license.php:148
+msgid "Licenses Used"
+msgstr "لایسنس های استفاده شده"
+
+#: inc/license.php:156
+msgid "Expiration Date"
+msgstr "تاریخ انقضاء"
+
+#: inc/license.php:157
+msgid "Lifetime"
+msgstr "مادام العمر"
+
+#: inc/network.php:46 inc/network.php:85
+msgid "Default settings applied!"
+msgstr "تنظیمات پیشفرض اعمال شد!"
+
+#: inc/network.php:50
+msgid "Select a site that is not already the Network Default."
+msgstr "سایتی را انتخاب کنید که قبلاً پیش فرض شبکه نیست."
+
+#: inc/network.php:55 inc/network.php:95
+msgid "Network Default not set."
+msgstr "پیشفرض شبکه تنظیم نشده است."
+
+#: inc/network.php:60
+msgid "Error: Blog Not Found."
+msgstr "خطا: بلاگ یافت نشد."
+
+#: inc/network.php:90
+msgid "No available sites found."
+msgstr "سایت دردسترسی یافت نشد."
+
+#: inc/network.php:101
+msgid "Options saved."
+msgstr "تنظیمات ذخیره شد."
+
+#: inc/network.php:104
+msgid "Network Setup"
+msgstr "راه اندازی شبکه"
+
+#: inc/network.php:114 inc/network.php:129
+msgid "Apply Default Settings"
+msgstr "اعمال تنظیمات پیشفرض"
+
+#: inc/network.php:117
+msgid ""
+"Select a site from the dropdown and click to apply the settings from your network "
+"default (above)."
+msgstr ""
+"یک سایت را از منوی کشویی انتخاب کنید و برای اعمال تنظیمات از پیش فرض شبکه خود (در "
+"بالا) کلیک کنید."
+
+#: inc/network.php:122
+msgid "Select a Site"
+msgstr "انتخاب یک سایت"
+
+#: inc/network.php:133
+msgid ""
+"Apply the settings from your network default to all sites. Depending on the "
+"amount, this may take a while."
+msgstr ""
+"تنظیمات را از شبکه پیش‌فرض خود در همه سایت‌ها اعمال کنید. بسته به مقدار، ممکن است "
+"مدتی طول بکشد."
+
+#: inc/network.php:135
+msgid "Apply Default Settings to All Sites"
+msgstr "تنظیمات پیشفرض را به همه سایت ها اعمال کنید"
+
+#: inc/network.php:135
+msgid ""
+"Are you sure? This will permanently overwrite all Perfmatters options for all "
+"subsites."
+msgstr ""
+"مطمئنی؟ با این کار همه گزینه های Perfmatters برای همه زیر سایت ها به طور دائم "
+"بازنویسی می شود."
+
+#: inc/pmcs.php:38
+msgid "All Snippets"
+msgstr "همه قطعه کدها"
+
+#: inc/pmcs.php:40 inc/pmcs.php:86
+msgid "Example Snippet"
+msgstr "مثال قطعه کد"
+
+#: inc/pmcs.php:68
+msgid "Loading snippet"
+msgstr "لود قطعه کد"
+
+#: inc/pmcs.php:72
+msgid "Snippet Error"
+msgstr "خطای قطعه کد"
+
+#: inc/pmcs.php:91 inc/settings.php:2539 inc/settings.php:2617
+msgid "Location"
+msgstr "منطقه"
+
+#: inc/pmcs.php:101
+msgid "Frontend Only"
+msgstr "فقط فرانت اند"
+
+#: inc/pmcs.php:102
+msgid "Admin Only"
+msgstr "فقط مدیر"
+
+#: inc/pmcs.php:105
+msgid "Frontend Header"
+msgstr "هدر فرانت اند"
+
+#: inc/pmcs.php:106
+msgid "Frontend Footer"
+msgstr "فوتر فرانت اند"
+
+#: inc/pmcs.php:107
+msgid "Admin Header"
+msgstr "هدر مدیر"
+
+#: inc/pmcs.php:108
+msgid "Admin Footer"
+msgstr "فوتر مدیر"
+
+#: inc/pmcs.php:111
+msgid "Frontend Body"
+msgstr "محتوای فرانت اند"
+
+#: inc/pmcs.php:112
+msgid "Before Content"
+msgstr "قبل از محتوا"
+
+#: inc/pmcs.php:113
+msgid "After Content"
+msgstr "پس ‌از محتوا"
+
+#: inc/pmcs.php:198
+msgid "Optimizations"
+msgstr "بهینه سازی"
+
+#: inc/pmcs.php:201
+msgid ""
+"Apply various Perfmatters optimizations to your code snippet to boost performance."
+msgstr ""
+"برای افزایش کارایی، بهینه‌سازی‌های مختلف Perfmatters را روی قطعه کد خود اعمال کنید."
+
+#: inc/pmcs.php:211 inc/settings.php:1548
+msgid "Print Method"
+msgstr "روش چاپ"
+
+#: inc/pmcs.php:222 inc/pmcs.php:235
+msgid "Load Behavior"
+msgstr "رفتار لود"
+
+#: inc/pmcs.php:247 inc/settings.php:757 inc/settings.php:939
+msgid "Minify"
+msgstr "فشرده‌سازی"
+
+#: inc/pmcs.php:260
+msgid "Conditions"
+msgstr "شروط"
+
+#: inc/pmcs.php:276
+msgid "Include"
+msgstr "مشمول"
+
+#: inc/pmcs.php:295 inc/pmcs.php:322 inc/pmcs.php:352
+msgid "Add Condition"
+msgstr "اضافه کردن شرط"
+
+#: inc/pmcs.php:303
+msgid "Exclude"
+msgstr "مستثنی کردن"
+
+#: inc/pmcs.php:367
+msgid "Enter or Search for Tags"
+msgstr "برچسب‌ها را وارد یا جستجو کنید"
+
+#: inc/pmcs.php:408
+msgid "Save Snippet"
+msgstr "ذخیره قطعه"
+
+#: inc/pmcs.php:414
+msgid "Export Snippet"
+msgstr "برون‌بری قطعه کدها"
+
+#: inc/pmcs.php:417
+msgid "Delete Snippet"
+msgstr "حذف قطعه"
+
+#: inc/pmcs.php:451
+msgid "New Snippet"
+msgstr "قطعه کد جدید"
+
+#: inc/pmcs.php:468
+msgid "Search Snippets"
+msgstr "جستجوی قطعات"
+
+#: inc/script_manager.php:170 inc/script_manager_global.php:7
+msgid "Global View"
+msgstr "نمای کلی"
+
+#: inc/script_manager.php:193
+msgid ""
+"We recommend testing Script Manager changes on a staging/dev site first, as you "
+"could break your site's appearance."
+msgstr ""
+"توصیه می‌کنیم ابتدا تغییرات Script Manager را روی یک سایت staging/dev آزمایش کنید، "
+"زیرا می‌توانید ظاهر سایت خود را خراب کنید."
+
+#: inc/script_manager.php:200
+msgid "You are in Testing Mode. Changes will only be visible to logged-in admins."
+msgstr ""
+"شما در حالت تست هستید. تغییرات فقط برای مدیرانی که وارد سیستم شده اند قابل مشاهده "
+"خواهند بود."
+
+#: inc/script_manager.php:216
+msgid "Manage scripts loading on the current page."
+msgstr "لود اسکریپت‌ها در صفحه فعلی را مدیریت کنید."
+
+#: inc/script_manager.php:241
+msgid "Total size"
+msgstr "اندازه کل"
+
+#: inc/script_manager.php:270
+msgid "The Script Manager does not support AMP pages."
+msgstr "مدیر اسکریپت از صفحات AMP پشتیبانی نمی کند."
+
+#: inc/script_manager.php:273
+msgid "Loading Scripts"
+msgstr "لود اسکریپت‌ها"
+
+#: inc/script_manager.php:288
+msgid "View and manage all of your Script Manager settings."
+msgstr "همه تنظیمات مدیریت اسکریپت خود را مشاهده و مدیریت کنید."
+
+#: inc/script_manager.php:299
+msgid "Display Archives"
+msgstr "نمایش آرشیوها"
+
+#: inc/script_manager.php:306
+msgid ""
+"Add WordPress archives to your Script Manager selection options. Archive posts "
+"will no longer be grouped with their post type."
+msgstr ""
+"آرشیوهای وردپرس را به گزینه های انتخاب مدیر اسکریپت خود اضافه کنید. پست های آرشیو "
+"دیگر با نوع پست خود گروه بندی نمی شوند."
+
+#: inc/script_manager.php:310
+msgid "Display Dependencies"
+msgstr "نمایش وابستگی ها"
+
+#: inc/script_manager.php:317
+msgid "Show dependencies for each script."
+msgstr "نمایش وابستگی برای هر اسکریپت."
+
+#: inc/script_manager.php:321
+msgid "Testing Mode"
+msgstr "حالت تست"
+
+#: inc/script_manager.php:328
+msgid "Restrict your Script Manager configuration to logged-in admins only."
+msgstr "پیکربندی مدیر اسکریپت خود را فقط به مدیران وارد شده محدود کنید."
+
+#: inc/script_manager.php:340
+msgid ""
+"Must-use (MU) mode requires elevated permissions and a file to be copied into the "
+"mu-plugins directory. This gives you more control and the ability to disable "
+"plugin queries, inline CSS, etc."
+msgstr ""
+"حالت Must-use (MU) به مجوزهای بالا و کپی شدن یک فایل در فهرست mu-plugins نیاز "
+"دارد. این به شما کنترل بیشتر و توانایی غیرفعال کردن پرس و جوهای افزونه، CSS درون "
+"خطی و غیره را می دهد."
+
+#: inc/script_manager.php:342
+msgid "Warning"
+msgstr "هشدار"
+
+#: inc/script_manager.php:342
+msgid ""
+"Any previous plugin-level disables will now disable the entire plugin. Please "
+"review your existing Script Manager configuration before enabling this option."
+msgstr ""
+"هرگونه غیرفعال کردن قبلی در سطح افزونه اکنون کل افزونه را غیرفعال می کند. لطفاً "
+"قبل از فعال کردن این گزینه، پیکربندی مدیریت اسکریپت موجود خود را بررسی کنید."
+
+#: inc/script_manager.php:361
+msgid "MU plugin installed."
+msgstr "افزونه MU نصب شده است."
+
+#: inc/script_manager.php:376
+msgid "Hide Disclaimer"
+msgstr "پنهان کردن سلب مسئولیت"
+
+#: inc/script_manager.php:383
+msgid "Hide the disclaimer message box across all Script Manager views."
+msgstr "کادر پیام سلب مسئولیت را در همه نماهای مدیر اسکریپت پنهان کنید."
+
+#: inc/script_manager.php:387 inc/script_manager.php:391
+msgid "Reset Script Manager"
+msgstr "بازنشانی مدیر اسکریپت"
+
+#: inc/script_manager.php:394
+msgid "Remove and reset all of your existing Script Manager settings."
+msgstr "تمام تنظیمات مدیریت اسکریپت موجود خود را حذف و بازنشانی کنید."
+
+#: inc/script_manager.php:436
+msgid ""
+"Are you sure? This will remove and reset all of your existing Script Manager "
+"settings and cannot be undone!"
+msgstr ""
+"مطمئنی؟ این همه تنظیمات مدیریت اسکریپت موجود شما را حذف و بازنشانی می‌کند و قابل "
+"بازگشت نیست!"
+
+#: inc/script_manager_global.php:8
+msgid ""
+"This is a visual representation of the Script Manager configuration across your "
+"entire site."
+msgstr "این یک نمایش بصری از پیکربندی مدیر اسکریپت در کل سایت شما است."
+
+#: inc/script_manager_global.php:41
+msgid "Handle"
+msgstr "رسیدگی"
+
+#: inc/script_manager_global.php:42
+msgid "Setting"
+msgstr "تنظیمات"
+
+#: inc/script_manager_global.php:130
+msgid "You don't have any scripts disabled yet."
+msgstr "شما هنوز هیچ اسکریپتی غیرفعال ندارید."
+
+#: inc/settings.php:14
+msgid "Core"
+msgstr "هسته"
+
+#: inc/settings.php:19
+msgid "Disable Emojis"
+msgstr "غیرفعال کردن ایموجی"
+
+#: inc/settings.php:25
+msgid "Removes WordPress Emojis JavaScript file (wp-emoji-release.min.js)."
+msgstr "فایل جاوا اسکریپت Emojis وردپرس (wp-emoji-release.min.js) را حذف می کند."
+
+#: inc/settings.php:32
+msgid "Disable Dashicons"
+msgstr "غیرفعال کردن Dashicons"
+
+#: inc/settings.php:38
+msgid "Disables dashicons on the front end when not logged in."
+msgstr "وقتی وارد سیستم نشده‌اید،dashicons فرانت را غیرفعال می‌کند."
+
+#: inc/settings.php:45
+msgid "Disable Embeds"
+msgstr "غرفعال کردن Embeds"
+
+#: inc/settings.php:51
+msgid "Removes WordPress Embed JavaScript file (wp-embed.min.js)."
+msgstr "فایل جاوا اسکریپت جاسازی وردپرس (wp-embed.min.js) را حذف می کند."
+
+#: inc/settings.php:58
+msgid "Disable XML-RPC"
+msgstr "غیرفعال کردن XML-RPC"
+
+#: inc/settings.php:64
+msgid "Disables WordPress XML-RPC functionality."
+msgstr "عملکرد XML-RPC وردپرس را غیرفعال می کند."
+
+#: inc/settings.php:71
+msgid "Remove jQuery Migrate"
+msgstr "حذف مهاجرت jQuery"
+
+#: inc/settings.php:77
+msgid "Removes jQuery Migrate JavaScript file (jquery-migrate.min.js)."
+msgstr "فایل جاوا اسکریپت jQuery Migrate (jquery-migrate.min.js) را حذف می کند."
+
+#: inc/settings.php:84
+msgid "Hide WP Version"
+msgstr "مخفی کردن نسخه وردپرس"
+
+#: inc/settings.php:90
+msgid "Removes WordPress version meta tag."
+msgstr "متا تگ نسخه وردپرس را حذف می کند."
+
+#: inc/settings.php:97
+msgid "Remove RSD Link"
+msgstr "حذف پیوند RSD"
+
+#: inc/settings.php:103
+msgid "Remove RSD (Real Simple Discovery) link tag."
+msgstr "برچسب پیوند RSD (Real Simple Discovery) را حذف کنید."
+
+#: inc/settings.php:110
+msgid "Remove Shortlink"
+msgstr "حذف شورت لینک"
+
+#: inc/settings.php:116
+msgid "Remove Shortlink link tag."
+msgstr "برچسب پیوند کوتاه را حذف کنید."
+
+#: inc/settings.php:123
+msgid "Disable RSS Feeds"
+msgstr "غیرفعال کردن RSS"
+
+#: inc/settings.php:129
+msgid "Disable WordPress generated RSS feeds and 301 redirect URL to parent."
+msgstr ""
+"فیدهای RSS تولید شده وردپرس را غیرفعال کنید و URL 301 را به والد هدایت کنید."
+
+#: inc/settings.php:136
+msgid "Remove RSS Feed Links"
+msgstr "حذف لینک‌های RSS"
+
+#: inc/settings.php:142
+msgid "Disable WordPress generated RSS feed link tags."
+msgstr "برچسب های پیوند RSS ایجاد شده توسط وردپرس را غیرفعال کنید."
+
+#: inc/settings.php:149
+msgid "Disable Self Pingbacks"
+msgstr "غیرفعال کردن Pingbacks"
+
+#: inc/settings.php:155
+msgid ""
+"Disable Self Pingbacks (generated when linking to an article on your own blog)."
+msgstr ""
+"Pingbacks خود را غیرفعال کنید (در هنگام پیوند دادن به مقاله در وبلاگ خودتان ایجاد "
+"می شود)."
+
+#: inc/settings.php:162
+msgid "Disable REST API"
+msgstr "غیرفعال کردن REST API"
+
+#: inc/settings.php:170
+msgid "Default (Enabled)"
+msgstr "پیشفرض (فعال)"
+
+#: inc/settings.php:171
+msgid "Disable for Non-Admins"
+msgstr "غیرفعال برای غیر مدیران"
+
+#: inc/settings.php:172
+msgid "Disable When Logged Out"
+msgstr "غیرفعال هنگامی که خارج از حساب هستید"
+
+#: inc/settings.php:174
+msgid ""
+"Disables REST API requests and displays an error message if the requester doesn't "
+"have permission."
+msgstr ""
+"درخواست‌های REST API را غیرفعال می‌کند و اگر درخواست‌کننده مجوز نداشته باشد، یک پیام "
+"خطا نمایش می‌دهد."
+
+#: inc/settings.php:181
+msgid "Remove REST API Links"
+msgstr "حذف لینک‌های REST API"
+
+#: inc/settings.php:187
+msgid ""
+"Removes REST API link tag from the front end and the REST API header link from "
+"page requests."
+msgstr ""
+"برچسب پیوند REST API را از قسمت جلویی و پیوند سرصفحه REST API را از درخواست‌های "
+"صفحه حذف می‌کند."
+
+#: inc/settings.php:194
+msgid "Disable Google Maps"
+msgstr "غیرفعال کردن نقشه گوگل"
+
+#: inc/settings.php:201
+msgid "Removes any instances of Google Maps being loaded across your entire site."
+msgstr "هر نمونه ای از Google Maps را که در کل سایت شما لود می شود حذف می کند."
+
+#: inc/settings.php:208
+msgid "Exclude Post IDs"
+msgstr "صرف نظر از شناسه نوشته"
+
+#: inc/settings.php:217
+msgid ""
+"Prevent Google Maps from being disabled on specific post IDs. Format: comma "
+"separated"
+msgstr ""
+"از غیرفعال شدن Google Maps در شناسه‌های نوشته خاص جلوگیری کنید. فرمت: با ویرگول "
+"جدا شده است"
+
+#: inc/settings.php:224
+msgid "Disable Password Strength Meter"
+msgstr "غرفعال کردن سنجش قدرت رمزعبور"
+
+#: inc/settings.php:230
+msgid ""
+"Removes WordPress and WooCommerce Password Strength Meter scripts from non "
+"essential pages."
+msgstr ""
+"اسکریپت‌های سنجش قدرت کلمه عبور وردپرس و ووکامرس را از صفحات غیر ضروری حذف می کند."
+
+#: inc/settings.php:237
+msgid "Disable Comments"
+msgstr "غیرفعال کردن دیدگاه"
+
+#: inc/settings.php:243
+msgid "Disables WordPress comments across your entire site."
+msgstr "نظرات وردپرس را در کل سایت خود غیرفعال کنید."
+
+#: inc/settings.php:252
+msgid "Remove Comment URLs"
+msgstr "حذف لینک دیدگاه‌ها"
+
+#: inc/settings.php:258
+msgid "Removes the WordPress comment author link and website field from blog posts."
+msgstr "لینک نویسنده نظر وردپرس و فیلد وب سایت را از پست های وبلاگ حذف می کند."
+
+#: inc/settings.php:266
+msgid "Add Blank Favicon"
+msgstr "افزودن فاوآیکون خالی"
+
+#: inc/settings.php:272
+msgid ""
+"Adds a blank favicon to your WordPress header, which will prevent a missing "
+"favicon or 404 error. If you already have a favicon on your site, you should "
+"leave this off. "
+msgstr ""
+"یک فاوآیکون خالی به هدر وردپرس شما اضافه می کند که از خطای فاوآیکون از دست رفته "
+"یا 404 جلوگیری می کند. اگر قبلاً یک فاوآیکون در سایت خود دارید، بیخیال این مورد "
+"شوید. "
+
+#: inc/settings.php:279
+msgid "Remove Global Styles"
+msgstr "حذف استایل سراسری"
+
+#: inc/settings.php:285
+msgid "Remove the inline global styles related to WordPress core blocks."
+msgstr "استایل‌های سراسری درون‌خطی مربوط به بلوک‌های اصلی وردپرس را حذف کنید."
+
+#: inc/settings.php:295
+msgid "Separate Block Styles"
+msgstr "استایل‌های بلاک جداگانه"
+
+#: inc/settings.php:301
+msgid ""
+"Load core block styles only when they are rendered instead of in a global "
+"stylesheet."
+msgstr ""
+"سبک‌های بلوک هسته را تنها زمانی بارگیری کنید که به‌جای یک شیوه نامه جهانی ارائه "
+"شوند."
+
+#: inc/settings.php:310
+msgid "Block Style Behavior"
+msgstr "رفتار سبک بلوک"
+
+#: inc/settings.php:318
+msgid "Separate Styles Inline"
+msgstr "استایل‌های جداگانه درون‌خطی"
+
+#: inc/settings.php:319
+msgid "Load Global Stylesheet"
+msgstr "بارگذاری استایل‌شیت سراسری"
+
+#: inc/settings.php:321
+msgid "Choose how WordPress core block styles are loaded."
+msgstr "نحوه بارگذاری استایل‌های بلوک‌های اصلی وردپرس را انتخاب کنید."
+
+#: inc/settings.php:329
+msgid "Disable Heartbeat"
+msgstr "غیرفعال کردن Heartbeat"
+
+#: inc/settings.php:338
+msgid "Disable Everywhere"
+msgstr "غیرفعال کردن همه جا"
+
+#: inc/settings.php:339
+msgid "Only Allow When Editing Posts/Pages"
+msgstr "فقط مجاز هنگام ویرایش نوشته/برگه"
+
+#: inc/settings.php:341
+msgid ""
+"Disable WordPress Heartbeat everywhere or in certain areas (used for auto saving "
+"and revision tracking)."
+msgstr ""
+"ضربان قلب وردپرس (Heartbeat) را در همه جا یا در مناطق خاصی غیرفعال کنید (برای "
+"ذخیره خودکار و ردیابی بازبینی استفاده می شود)."
+
+#: inc/settings.php:348
+msgid "Heartbeat Frequency"
+msgstr "فرکانس Heartbeat"
+
+#: inc/settings.php:356 inc/settings.php:357 inc/settings.php:358
+#: inc/settings.php:359
+#, php-format
+msgid "%s Seconds"
+msgstr "%s ثانیه"
+
+#: inc/settings.php:361
+msgid "Controls how often the WordPress Heartbeat API is allowed to run."
+msgstr "تعداد دفعات مجاز اجرای API ضربان قلب وردپرس را کنترل می کند."
+
+#: inc/settings.php:368
+msgid "Limit Post Revisions"
+msgstr "محدودکردن پیش‌نویس نوشته"
+
+#: inc/settings.php:377
+msgid "Disable Post Revisions"
+msgstr "بازبینی نوشته را غیرفعال کنید"
+
+#: inc/settings.php:389
+msgid "Limits the maximum amount of revisions that are allowed for posts and pages."
+msgstr "حداکثر بازبینی مجاز برای نوشته‌ها و برگه ها را محدود می کند."
+
+#: inc/settings.php:396
+msgid "Autosave Interval"
+msgstr "مدت زمان چرخه ذخیره خودکار"
+
+#: inc/settings.php:404
+msgid "Minute"
+msgstr "دقیقه"
+
+#: inc/settings.php:405
+msgid "Disable Autosave Interval"
+msgstr "مدت زمان چرخه ذخیره خودکار را غیرفعال کنید"
+
+#: inc/settings.php:406 inc/settings.php:407 inc/settings.php:408
+#: inc/settings.php:409 inc/settings.php:410 inc/settings.php:411
+#: inc/settings.php:412 inc/settings.php:413 inc/settings.php:414
+msgid "Minutes"
+msgstr "دقیقه"
+
+#: inc/settings.php:416
+msgid "Controls how often WordPress will auto save posts and pages while editing."
+msgstr "میزان دفعات ذخیره خودکار نوشته‌ها و برگه ها را حین ویرایش کنترل می کند."
+
+#: inc/settings.php:421
+msgid "Login URL"
+msgstr "آدرس URL ورود"
+
+#: inc/settings.php:426
+msgid "Custom Login URL"
+msgstr "آدرس URL دلخواه ورود"
+
+#: inc/settings.php:435
+msgid ""
+"When set, this will change your WordPress login URL (slug) to the provided string "
+"and will block wp-admin and wp-login endpoints from being directly accessed."
+msgstr ""
+"هنگامی که تنظیم شود، URL ورود به وردپرس شما (نامک) را به رشته ارائه شده تغییر می "
+"دهد و دسترسی مستقیم به نقاط پایانی wp-admin و wp-login را مسدود می کند."
+
+#: inc/settings.php:442
+msgid "Disabled Behavior"
+msgstr "غیرفعال کردن رفتار"
+
+#: inc/settings.php:450 inc/settings.php:463
+msgid "Message"
+msgstr "پیام"
+
+#: inc/settings.php:452
+msgid "Home URL"
+msgstr "URL خانه"
+
+#: inc/settings.php:453
+msgid "Local Redirect"
+msgstr "تغییر مسیر محلی"
+
+#: inc/settings.php:456
+msgid "Change what happens when an original login endpoint is visited."
+msgstr ""
+"وقتی از یک نقطه پایانی ورود اصلی بازدید می‌شود، اتفاقی که می‌افتد را تغییر دهید."
+
+#: inc/settings.php:472
+msgid "Change the disabled message that is displayed."
+msgstr "پیام غیرفعال نمایش داده شده را تغییر دهید."
+
+#: inc/settings.php:479
+msgid "Redirect Slug"
+msgstr "تغییر مسیر Slug"
+
+#: inc/settings.php:487
+msgid "404"
+msgstr "404"
+
+#: inc/settings.php:488
+msgid "Change the slug that is used for the local redirect."
+msgstr "Slug که برای تغییر مسیر محلی استفاده می شود را تغییر دهید."
+
+#: inc/settings.php:500
+msgid "Disable Scripts"
+msgstr "غیرفعال کردن اسکریپت"
+
+#: inc/settings.php:506
+msgid ""
+"Disables WooCommerce scripts and styles except on product, cart, and checkout "
+"pages."
+msgstr ""
+"اسکریپت‌ها و سبک‌های ووکامرس را غیرفعال می‌کند، به جز در صفحات محصول، سبد خرید و "
+"پرداخت."
+
+#: inc/settings.php:513
+msgid "Disable Cart Fragmentation"
+msgstr "غیرفعال کردن Cart Fragmentation"
+
+#: inc/settings.php:519
+msgid ""
+"Disables WooCommerce cart fragmentation script when there are no items in the "
+"cart."
+msgstr ""
+"اسکریپت تکه تکه کردن سبد خرید WooCommerce را زمانی که هیچ موردی در سبد خرید وجود "
+"ندارد غیرفعال می کند."
+
+#: inc/settings.php:526
+msgid "Disable Status Meta Box"
+msgstr "غیرفعال کردن وضعیت متاباکس"
+
+#: inc/settings.php:532
+msgid "Disables WooCommerce status meta box from the WP Admin Dashboard."
+msgstr "باکس متا وضعیت ووکامرس را از پیشخوان مدیریت غیرفعال می کند."
+
+#: inc/settings.php:539
+msgid "Disable Widgets"
+msgstr "غیرفعال کردن ابزارک‌ها"
+
+#: inc/settings.php:545
+msgid "Disables all WooCommerce widgets."
+msgstr "غیرفعال کردن همه ابزارک های ووکامرس."
+
+#: inc/settings.php:555
+msgid "Defer"
+msgstr "به تعویق انداختن"
+
+#: inc/settings.php:560
+msgid "Defer Javascript"
+msgstr "تعویق جاوا اسکریپت"
+
+#: inc/settings.php:567
+msgid "Add the defer attribute to your JavaScript files."
+msgstr "افزودن ویژگی defer به فایل‌های جاوا اسکریپت."
+
+#: inc/settings.php:575
+msgid "Include Inline Scripts"
+msgstr "شامل اسکریپت های درون خطی"
+
+#: inc/settings.php:582
+msgid "Include inline scripts in deferral."
+msgstr "اسکریپت های درون خطی را در تعویق قرار دهید."
+
+#: inc/settings.php:590
+msgid "Include jQuery"
+msgstr "شامل jQuery"
+
+#: inc/settings.php:597
+msgid ""
+"Many plugins and themes require jQuery. We recommend either testing jQuery "
+"deferral separately or leaving this option turned off."
+msgstr ""
+"بسیاری از افزونه ها و قالب ها به jQuery نیاز دارند. توصیه می کنیم یا به طور "
+"جداگانه تعویق jQuery را آزمایش کنید یا این گزینه را خاموش بگذارید."
+
+#: inc/settings.php:598
+msgid ""
+"Allow jQuery core to be deferred. We recommend testing this separately or leaving "
+"it off."
+msgstr ""
+"اجازه دهید هسته jQuery به تعویق بیفتد. توصیه می کنیم این را جداگانه آزمایش کنید "
+"یا آن را کنار بگذارید."
+
+#: inc/settings.php:606
+msgid "Excluded from Deferral"
+msgstr "مستثنی از تعویق"
+
+#: inc/settings.php:616
+msgid ""
+"Exclude specific JavaScript files from deferral. Exclude a file by adding the "
+"source URL (example.js). Format: one per line"
+msgstr ""
+"فایل‌های خاص جاوا اسکریپت را از تعویق حذف کنید. با افزودن URL منبع (example.js) یک "
+"فایل را حذف کنید. فرمت: یکی در هر خط"
+
+#: inc/settings.php:622 inc/settings.php:860
+msgid "Delay"
+msgstr "تاخیر"
+
+#: inc/settings.php:634
+msgid "Delay JavaScript from loading until user interaction."
+msgstr "جاوا اسکریپت را از لود تا زمان تعامل با کاربر به تاخیر بیندازید."
+
+#: inc/settings.php:642
+msgid "Delay Behavior"
+msgstr "رفتار تاخیری"
+
+#: inc/settings.php:651
+msgid "Only Delay Specified Scripts"
+msgstr "فقط به تاخیر انداختن اسکریپت‌های مشخص شده"
+
+#: inc/settings.php:652
+msgid "Delay All Scripts"
+msgstr "تاخیر همه اسکریپت‌ها"
+
+#: inc/settings.php:654
+msgid "Choose the method used to delay scripts."
+msgstr "روش مورد استفاده برای به تاخیر انداختن اسکریپت‌ها را انتخاب کنید."
+
+#: inc/settings.php:662
+msgid "Delayed Scripts"
+msgstr "اسکریپت های تاخیری"
+
+#: inc/settings.php:672
+msgid ""
+"Delay specific JavaScript files by adding the source URL (example.js), or delay "
+"an inline script by adding a unique string from that script. Format: one per line"
+msgstr ""
+"با افزودن URL منبع (example.js)، فایل‌های جاوا اسکریپت خاص را به تاخیر بیندازید، "
+"یا با افزودن یک رشته منحصر به فرد از آن اسکریپت، یک اسکریپت درون خطی را به تاخیر "
+"بیندازید. فرمت: یکی در هر خط"
+
+#: inc/settings.php:680
+msgid "Quick Exclusions"
+msgstr "حذف سریع"
+
+#: inc/settings.php:687
+msgid ""
+"Exclude scripts for popular plugins and themes based on our predefined lists of "
+"common exclusions."
+msgstr ""
+"اسکریپت‌ها را برای پلاگین‌ها و تم‌های پرطرفدار بر اساس فهرست‌های از پیش تعریف‌شده ما "
+"از موارد استثنا حذف کنید."
+
+#: inc/settings.php:695
+msgid "Excluded from Delay"
+msgstr "صرف نظر از تاخیر"
+
+#: inc/settings.php:705
+msgid ""
+"Exclude specific JavaScript files from delay by adding the source URL (example."
+"js), or exclude an inline script by adding a unique string from that script. "
+"Format: one per line"
+msgstr ""
+"با افزودن URL منبع (example.js)، فایل‌های جاوا اسکریپت خاص را از تأخیر حذف کنید، "
+"یا با افزودن یک رشته منحصر به فرد از آن اسکریپت، یک اسکریپت درون خطی را حذف کنید. "
+"فرمت: یکی در هر خط"
+
+#: inc/settings.php:713
+msgid "Delay Timeout"
+msgstr "تاخیر Timeout"
+
+#: inc/settings.php:720
+msgid ""
+"Load delayed scripts after a set amount of time if no user interaction has been "
+"detected."
+msgstr ""
+"اسکریپت های تاخیری را پس از مدت زمان مشخصی لود کنید اگر هیچ تعاملی با کاربر "
+"شناسایی نشد."
+
+#: inc/settings.php:728
+msgid "Disable Click Delay"
+msgstr "تاخیر کلیک را غیرفعال کنید"
+
+#: inc/settings.php:735
+msgid ""
+"Prevents the first click from being delayed until JavaScript has finished "
+"loading. This can be helpful if you are excluding scripts for interactive "
+"elements manually."
+msgstr ""
+"از تأخیر اولین کلیک تا پایان بارگیری جاوا اسکریپت جلوگیری می کند. اگر اسکریپت ها "
+"را برای عناصر تعاملی به صورت دستی حذف کنید، می تواند مفید باشد."
+
+#: inc/settings.php:743
+msgid "Enable FastClick"
+msgstr "فعال‌سازی کلیک سریع"
+
+#: inc/settings.php:750
+msgid "Load the FastClick library locally to fix the double-click issue on iOS."
+msgstr ""
+"برای رفع مشکل دوبار کلیک کردن در iOS، کتابخانه FastClick را به صورت محلی بارگیری "
+"کنید."
+
+#: inc/settings.php:751
+msgid ""
+"Using FastClick is not recommended for most modern mobile browsers and enabling "
+"it can sometimes cause problems."
+msgstr ""
+"استفاده از FastClick برای اکثر مرورگرهای مدرن موبایل توصیه نمی‌شود و فعال کردن آن "
+"گاهی اوقات می‌تواند مشکلاتی ایجاد کند."
+
+#: inc/settings.php:769
+msgid "Remove unnecessary characters and optimize JavaScript files."
+msgstr "کاراکترهای غیر ضروری را حذف کنید و فایل‌های جاوا اسکریپت را بهینه کنید."
+
+#: inc/settings.php:777 inc/settings.php:959
+msgid "Excluded from Minification"
+msgstr "حذف از فشرده سازی"
+
+#: inc/settings.php:787
+msgid ""
+"Exclude specific JavaScript files from minification by adding the source URL "
+"(example.js). Format: one per line"
+msgstr ""
+"با افزودن URL منبع (example.js) فایل‌های جاوا اسکریپت خاص را از کوچک‌سازی حذف کنید. "
+"قالب: یک در هر خط"
+
+#: inc/settings.php:795 inc/settings.php:804
+msgid "Clear Minified JS"
+msgstr "پاک کردن Minified JS"
+
+#: inc/settings.php:806
+msgid "Remove all existing minified JavaScript files that have been generated."
+msgstr "تمام فایل‌های جاوا اسکریپت کوچک شده موجود را که تولید شده اند حذف کنید."
+
+#: inc/settings.php:811
+msgid "Unused"
+msgstr "استفاده نشده"
+
+#: inc/settings.php:816
+msgid "Remove Unused CSS"
+msgstr "حذف CSS بدون استفاده"
+
+#: inc/settings.php:823
+msgid ""
+"Remove unused CSS from your stylesheets and print out used CSS inline in the "
+"header."
+msgstr ""
+"CSS استفاده نشده را از استایل خود حذف کنید و CSS استفاده شده را به صورت درون خطی "
+"در هدر چاپ کنید."
+
+#: inc/settings.php:831
+msgid "Used CSS Method"
+msgstr "از روش CSS استفاده شده است"
+
+#: inc/settings.php:840 inc/settings.php:1559
+msgid "Inline"
+msgstr "داخلی"
+
+#: inc/settings.php:841 inc/settings.php:1558
+msgid "File"
+msgstr "فایل"
+
+#: inc/settings.php:843
+msgid "Choose how the used CSS will be included."
+msgstr "نحوه گنجاندن CSS مورد استفاده را انتخاب کنید."
+
+#: inc/settings.php:851
+msgid "Stylesheet Behavior"
+msgstr "رفتار استایل"
+
+#: inc/settings.php:861
+msgid "Async"
+msgstr "همگام"
+
+#: inc/settings.php:864
+msgid "Choose how the original stylesheets (unused CSS) will be included."
+msgstr "نحوه گنجاندن استایل های اصلی (CSS استفاده نشده) را انتخاب کنید."
+
+#: inc/settings.php:872
+msgid "Excluded Stylesheets"
+msgstr "صرف نظر استایل ها"
+
+#: inc/settings.php:881
+msgid ""
+"Exclude specific stylesheets from unused CSS removal by adding a unique portion "
+"of the source URL (example.css). Format: one per line"
+msgstr ""
+"با افزودن یک بخش منحصر به فرد از URL منبع (example.css) استایل های خاصی را از حذف "
+"CSS استفاده نشده حذف کنید. فرمت: یکی در هر خط"
+
+#: inc/settings.php:889
+msgid "Excluded Selectors"
+msgstr "صرف نظر Selectors"
+
+#: inc/settings.php:898
+msgid ""
+"Exclude specific CSS selectors from being removed by adding the element ID, class "
+"name, etc. (#id, .class). Format: one per line"
+msgstr ""
+"صرف نظر از selectors معین CSS از حذف شدن توسط افزودن شناسه عنصر، نام کلاس، و ...و "
+"(#id, .class). فرمت: یکی در هر خط"
+
+#: inc/settings.php:906 inc/settings.php:1598 inc/settings.php:1666
+msgid "CDN URL"
+msgstr "آدرس CDN"
+
+#: inc/settings.php:914
+msgid "Provide your CDN URL if you are using a CDN rewrite outside of Perfmatters."
+msgstr ""
+"اگر از بازنویسی CDN خارج از Perfmatters استفاده می کنید، URL CDN خود را ارائه "
+"دهید."
+
+#: inc/settings.php:934
+msgid "Remove all existing used CSS files that have been generated."
+msgstr "تمام فایل‌های CSS استفاده‌شده‌ی موجود که تولید شده‌اند را حذف کنید."
+
+#: inc/settings.php:951
+msgid "Remove unnecessary characters and optimize CSS files."
+msgstr "کاراکترهای غیر ضروری را حذف کنید و فایل‌های CSS را بهینه کنید."
+
+#: inc/settings.php:969
+msgid ""
+"Exclude specific CSS files from minification by adding the source URL (example."
+"css). Format: one per line"
+msgstr ""
+"با افزودن URL منبع (example.css) فایل‌های خاص CSS را از کوچک‌سازی حذف کنید. قالب: "
+"یک در هر خط"
+
+#: inc/settings.php:977 inc/settings.php:986
+msgid "Clear Minified CSS"
+msgstr "پاک سازی CSS فشرده شده"
+
+#: inc/settings.php:988
+msgid "Remove all existing minified CSS files that have been generated."
+msgstr "تمام فایل‌های CSS کوچک‌سازی شده‌ای که تولید شده‌اند را حذف کنید."
+
+#: inc/settings.php:998
+msgid "Add Header Code"
+msgstr "افزودن کد در هدر"
+
+#: inc/settings.php:1007
+msgid ""
+"Code added here will be printed in the head section on every page of your website."
+msgstr "کد اضافه شده در اینجا در قسمت head در هر صفحه وب سایت شما چاپ می شود."
+
+#: inc/settings.php:1016
+msgid "Add Body Code"
+msgstr "افزودن کد در بادی"
+
+#: inc/settings.php:1025
+msgid ""
+"Code added here will be printed below the opening body tag on every page of your "
+"website."
+msgstr ""
+"کد اضافه شده در اینجا در زیر تگ body باز در هر صفحه از وب سایت شما چاپ می شود."
+
+#: inc/settings.php:1033
+msgid "Add Footer Code"
+msgstr "افزودن کد در فوتر"
+
+#: inc/settings.php:1042
+msgid ""
+"Code added here will be printed above the closing body tag on every page of your "
+"website."
+msgstr ""
+"کد اضافه شده در اینجا در بالای برچسب body بسته شدن در هر صفحه از وب سایت شما چاپ "
+"می شود."
+
+#: inc/settings.php:1055
+msgid "Enable Instant Page"
+msgstr "فعال‌سازی صفحه فوری"
+
+#: inc/settings.php:1062
+msgid ""
+"Automatically prefetch URLs in the background after a user hovers over a link. "
+"This results in almost instantaneous load times and improves the user experience."
+msgstr ""
+"پس از اینکه کاربر ماوس را روی لینک قرار می‌دهد، به‌طور خودکار URL‌ها را در پس‌زمینه "
+"واکشی می‌کند. این منجر به زمان بارگذاری تقریباً آنی می شود و تجربه کاربر را بهبود "
+"می بخشد."
+
+#: inc/settings.php:1071
+msgid "Preload Critical Images"
+msgstr "تصاویر مهم را از پیش بارگذاری کنید"
+
+#: inc/settings.php:1087
+msgid ""
+"Automatically preload leading images to help improve Largest Contentful Paint "
+"(LCP)."
+msgstr ""
+"برای کمک به بهبود بزرگترین رنگ محتوای (LCP) به طور خودکار تصاویر پیشرو را از قبل "
+"بارگذاری کنید."
+
+#: inc/settings.php:1094
+msgid "Preload"
+msgstr "پیش بارگذاری"
+
+#: inc/settings.php:1101
+msgid ""
+"Preload allows you to specify resources (such as fonts or CSS) needed right away "
+"during a page load. This helps fix render-blocking resource warnings. Format: "
+"https://example.com/font.woff2"
+msgstr ""
+"پیش بارگذاری به شما امکان می دهد منابع (مانند فونت‌ها یا CSS) را بلافاصله در طول "
+"بارگذاری صفحه مشخص کنید. این به رفع هشدارهای منبع مسدودکننده رندر(render-blocking "
+"resource) کمک می کند. فرمت: https://example.com/font.woff2"
+
+#: inc/settings.php:1108
+msgid "Cloudflare Early Hints"
+msgstr "نکات اولیه کلودفلر"
+
+#: inc/settings.php:1115
+msgid "Send early hint link headers for existing Perfmatters preloads."
+msgstr "ارسال سربرگ‌های لینک راهنمایی اولیه برای پیش‌بارگذاری‌های موجود Perfmatters."
+
+#: inc/settings.php:1123
+msgid "Early Hint Types"
+msgstr "انواع نکات اولیه"
+
+#: inc/settings.php:1130
+msgid "Choose which file types get early hint link headers."
+msgstr "انتخاب کنید کدام نوع فایل‌ها، سربرگ‌های لینکِ هشدار اولیه را دریافت کنند."
+
+#: inc/settings.php:1138
+msgid "Fetch Priority"
+msgstr "اولویت واکشی"
+
+#: inc/settings.php:1145
+msgid ""
+"Add the fetchpriority HTML attribute to a resource to proritize it higher or "
+"lower. This can help improve Largest Contentful Paint (LCP)."
+msgstr ""
+"ویژگی fetchpriority HTML را به یک منبع اضافه کنید تا آن را بیشتر یا کمتر کنید. "
+"این می تواند به بهبود Largest Contentful Paint (LCP) کمک کند."
+
+#: inc/settings.php:1152
+msgid "Disable Core Fetch"
+msgstr "Core Fetch را غیرفعال کنید"
+
+#: inc/settings.php:1159
+msgid "Disable the fetch priority attribute added by WordPress core."
+msgstr "ویژگی واکشی اولویت اضافه شده توسط هسته وردپرس را غیرفعال کنید."
+
+#: inc/settings.php:1167
+msgid "Speculative Loading"
+msgstr "بارگذاری حدسی"
+
+#: inc/settings.php:1172
+msgid "Mode"
+msgstr "حالت"
+
+#: inc/settings.php:1181 inc/settings.php:1203 inc/settings.php:2545
+msgid "Auto"
+msgstr "خودکار"
+
+#: inc/settings.php:1182
+msgid "Prefetch"
+msgstr "پیش واکشی"
+
+#: inc/settings.php:1183
+msgid "Prerender"
+msgstr "پیش رندر"
+
+#: inc/settings.php:1186
+msgid "Change the mode used for speculative loading."
+msgstr "حالت مورد استفاده برای بارگذاری احتمالی را تغییر دهید."
+
+#: inc/settings.php:1194
+msgid "Eagerness"
+msgstr "شتاب (Eagerness)"
+
+#: inc/settings.php:1204
+msgid "Conservative"
+msgstr "محافظه‌کار"
+
+#: inc/settings.php:1205
+msgid "Moderate"
+msgstr "متوسط"
+
+#: inc/settings.php:1206
+msgid "Eager"
+msgstr "مشتاق (Eager)"
+
+#: inc/settings.php:1208
+msgid "Change how agressive speculative loading will behave."
+msgstr "نحوه‌ی رفتار بارگذاری تهاجمیِ مبتنی بر حدس و گمان را تغییر دهید."
+
+#: inc/settings.php:1215
+msgid "Connection"
+msgstr "اتصال"
+
+#: inc/settings.php:1220
+msgid "Preconnect"
+msgstr "پیش اتصال"
+
+#: inc/settings.php:1227
+msgid ""
+"Preconnect allows the browser to set up early connections before an HTTP request, "
+"eliminating roundtrip latency and saving time for users. Format: https://example."
+"com"
+msgstr ""
+"پیش اتصال به مرورگر اجازه می‌دهد تا قبل از درخواست HTTP، اتصالات اولیه را "
+"راه‌اندازی کند و تأخیر رفت و برگشت را از بین ببرد و در زمان کاربران صرفه‌جویی کند. "
+"فرمت: https://example.com"
+
+#: inc/settings.php:1234
+msgid "DNS Prefetch"
+msgstr "پیش واکشی DNS"
+
+#: inc/settings.php:1244
+msgid ""
+"Resolve domain names before a user clicks. Format: //example.com (one per line)"
+msgstr "قبل از کلیک کاربر، نام دامنه را حل کنید. فرمت: //example.com (یکی در هر خط)"
+
+#: inc/settings.php:1255
+msgid "Images"
+msgstr "تصاویر"
+
+#: inc/settings.php:1262
+msgid "Enable lazy loading on images."
+msgstr "فعال کردن لیزی لود تصاویر."
+
+#: inc/settings.php:1270
+msgid "Exclude Leading Images"
+msgstr "صرف نظر از تصاویر پیشرو"
+
+#: inc/settings.php:1286
+msgid "Exclude a certain number of images starting from the top of the page."
+msgstr "تعداد معینی از تصاویر را که از بالای صفحه شروع می شود صرف نظر کنید."
+
+#: inc/settings.php:1294
+msgid "iFrames and Videos"
+msgstr "آیفریم و ویدئوها"
+
+#: inc/settings.php:1301
+msgid "Enable lazy loading on iframes and videos."
+msgstr "فعال کردن لیزی لود در آیفریم ها و ویدئوها."
+
+#: inc/settings.php:1309
+msgid "YouTube Preview Thumbnails"
+msgstr "تصویر بندانگشتی پیشنمایش یوتیوب"
+
+#: inc/settings.php:1316
+msgid ""
+"Swap out YouTube iFrames with preview thumbnails. The original iFrame is loaded "
+"when the thumbnail is clicked."
+msgstr ""
+"آیفریم یوتیوب را با تصاویر کوچک پیش‌نمایش تعویض کنید. هنگامی که روی تصویر کوچک "
+"کلیک می شود، آیفریم اصلی لود می شود."
+
+#: inc/settings.php:1324
+msgid "Exclude from Lazy Loading"
+msgstr "صرف نظر کردن از لیزی لود"
+
+#: inc/settings.php:1334
+msgid ""
+"Exclude specific elements from lazy loading. Exclude an element by adding the "
+"source URL (example.png) or by adding any unique portion of its attribute string "
+"(class=\"example\"). Format: one per line"
+msgstr ""
+"عناصر خاص را از لیزی لود حذف کنید. یک عنصر را با افزودن URL منبع (example.png) یا "
+"با افزودن هر بخش منحصربه‌فردی از رشته ویژگی آن (class=\"example\") حذف کنید. فرمت: "
+"یکی در هر خط"
+
+#: inc/settings.php:1341
+msgid "Exclude by Parent Selector"
+msgstr "حذف توسط انتخابگر والدین"
+
+#: inc/settings.php:1351
+msgid ""
+"Exclude specific images from lazy loading by adding any unique portion of an "
+"attribute string (class=\"example\") from a parent container. Format: one per line"
+msgstr ""
+"با افزودن هر بخش منحصر به فردی از یک رشته مشخصه (class=\"example\") از یک ظرف "
+"والد، تصاویر خاصی را از بارگیری تنبل حذف کنید. قالب: یک در هر خط"
+
+#: inc/settings.php:1359
+msgid "Threshold"
+msgstr "آستانه"
+
+#: inc/settings.php:1369
+msgid ""
+"Extend the lazy loading threshold allowing images to load before they are visible "
+"in the viewport. (px or %)"
+msgstr ""
+"آستانه لیزی لود را گسترش دهید تا به تصاویر اجازه بارگیری قبل از قابل مشاهده شدن "
+"در پنجره نمایش داده شود. (px یا %)"
+
+#: inc/settings.php:1376
+msgid "DOM Monitoring"
+msgstr "نظارت DOM"
+
+#: inc/settings.php:1383
+msgid "Watch for changes in the DOM and dynamically lazy load newly added elements."
+msgstr "مراقب تغییرات در DOM و بارگذاری پویا تنبل عناصر جدید اضافه شده باشید."
+
+#: inc/settings.php:1390
+msgid "Add Missing Image Dimensions"
+msgstr "اضافه کردن ابعاد تصویر از دست رفته"
+
+#: inc/settings.php:1397
+msgid "Add missing width and height attributes to images."
+msgstr "ویژگی‌های عرض و ارتفاع از دست رفته را به تصاویر اضافه کنید."
+
+#: inc/settings.php:1404
+msgid "Fade In"
+msgstr "محوشدن"
+
+#: inc/settings.php:1411
+msgid "Add fade in effect when images are loaded in."
+msgstr "هنگامی که تصاویر بارگذاری می شوند، جلوه محو شدن را اضافه کنید."
+
+#: inc/settings.php:1416
+msgid "CSS Background Images"
+msgstr "تصاویر پس زمینه CSS"
+
+#: inc/settings.php:1421
+msgid "Background Images"
+msgstr "تصاویر پس زمینه"
+
+#: inc/settings.php:1428
+msgid "Allow lazy loading of background images coming from (CSS) stylesheets."
+msgstr "لیزی لود تصاویر پس‌زمینه که از شیوه نامه‌های (CSS) می‌آیند را مجاز کنید."
+
+#: inc/settings.php:1436
+msgid "Background Selectors"
+msgstr "انتخابگرهای پس زمینه"
+
+#: inc/settings.php:1446
+msgid ""
+"Lazy load a CSS background image by adding a unique selector (ID or class) found "
+"on the element that the background image has been applied to. Format: one per line"
+msgstr ""
+"لیزی لود یک تصویر پس‌زمینه CSS را با افزودن یک انتخابگر منحصر به فرد (ID یا کلاس) "
+"که روی عنصری که تصویر پس‌زمینه روی آن اعمال شده است، لود می‌کند. فرمت: یکی در هر خط"
+
+#: inc/settings.php:1454
+msgid "Exclude Leading"
+msgstr "حذف پیشرو"
+
+#: inc/settings.php:1470
+msgid ""
+"Exclude a certain number of background image containers from being lazy loaded "
+"starting from the first match."
+msgstr ""
+"تعداد مشخصی از کانتینرهای تصویر پس‌زمینه را از بارگذاری تنبل با شروع از اولین مورد "
+"منطبق، مستثنی کنید."
+
+#: inc/settings.php:1476
+msgid "Lazy Elements"
+msgstr "لیزی لود برای المان‌ها"
+
+#: inc/settings.php:1481
+msgid "Elements"
+msgstr "المان‌ها"
+
+#: inc/settings.php:1488
+msgid "Allow lazy loading of elements in the DOM."
+msgstr "اجازه دهید برای لیزی لود المان‌ها در DOM سایت."
+
+#: inc/settings.php:1496
+msgid "Element Selectors"
+msgstr "انتخابگرهای المان"
+
+#: inc/settings.php:1506
+msgid ""
+"Lazy load specific elements and their descendants by adding any unique portion of "
+"an attribute string (class=\"example\") from a parent container. Format: one per "
+"line"
+msgstr ""
+"لیزی لود المان خاص و چایلدها آن‌ها را با افزودن هر بخش منحصر به فردی از یک رشته "
+"مشخصه (class=\"example\") از یک ظرف والد بارگذاری می کند. قالب: یک در هر خط"
+
+#: inc/settings.php:1518
+msgid "Local Google Fonts"
+msgstr "فونت گوگل محلی"
+
+#: inc/settings.php:1526
+msgid "Host Google Font files locally on your server or CDN."
+msgstr "فونت های گوگل را در هاست یا CDN خود میزبانی کنید."
+
+#: inc/settings.php:1533
+msgid "Display Swap"
+msgstr "مبادله نمایش"
+
+#: inc/settings.php:1541
+msgid "Add the font-display swap property to your Google Fonts."
+msgstr "به فونت گوگل font-display swap اضافه کنید."
+
+#: inc/settings.php:1561
+msgid "Choose how the local font stylesheet will be included."
+msgstr "نحوه گنجاندن شیوه نامه فونت محلی را انتخاب کنید."
+
+#: inc/settings.php:1568
+msgid "Limit Subsets"
+msgstr "محدود کردن زیر مجموعه‌ها"
+
+#: inc/settings.php:1576
+msgid "Limit subsets that are downloaded and included in the stylesheet."
+msgstr "زیرمجموعه هایی را که دانلود و در شیوه نامه گنجانده شده اند محدود کنید."
+
+#: inc/settings.php:1583
+msgid "Allowed Subsets"
+msgstr "زیر مجموعه‌های مجاز"
+
+#: inc/settings.php:1591
+msgid "Choose which subsets to download locally."
+msgstr "انتخاب کنید کدام زیرمجموعه به صورت محلی دانلود شود."
+
+#: inc/settings.php:1608
+msgid ""
+"Use your CDN URL when referencing Google Font files inside a parent stylesheet. "
+"Example: https://cdn.example.com"
+msgstr ""
+"هنگام ارجاع به فایل‌های فونت Google در یک شیوه نامه والد، از URL CDN خود استفاده "
+"کنید. مثال: https://cdn.example.com"
+
+#: inc/settings.php:1615 inc/settings.php:1624
+msgid "Clear Local Fonts"
+msgstr "پاکسازی فونت های محلی"
+
+#: inc/settings.php:1626
+msgid "Remove all existing local Google Font files and stylesheets."
+msgstr "همه فونت های گوگل و استایل های محلی را حذف کنید."
+
+#: inc/settings.php:1633
+msgid "Disable Google Fonts"
+msgstr "غیرفعال کردن فونت گوگل"
+
+#: inc/settings.php:1641
+msgid "Removes any instances of Google Fonts being loaded across your entire site."
+msgstr "هر نمونه از فونت های گوگل را که در کل سایت شما لود می شود ، حذف می کند."
+
+#: inc/settings.php:1652
+msgid "Enable CDN Rewrite"
+msgstr "فعالسازی بازنویسی CDN"
+
+#: inc/settings.php:1659
+msgid ""
+"Enables rewriting of your site URLs with your CDN URLs which can be configured "
+"below."
+msgstr ""
+"بازنویسی URL های سایت شما را با URL های CDN شما فعال می کند که می توانند در زیر "
+"پیکربندی شوند."
+
+#: inc/settings.php:1675
+msgid ""
+"Enter your CDN URL without the trailing backslash. Example: https://cdn.example."
+"com"
+msgstr "URL CDN خود را بدون بک اسلش آخر وارد کنید. مثال: https://cdn.example.com"
+
+#: inc/settings.php:1682
+msgid "Included Directories"
+msgstr "شامل دایرکتوری‌ها"
+
+#: inc/settings.php:1691
+msgid ""
+"Enter any directories you would like to be included in CDN rewriting, separated "
+"by commas (,). Default: wp-content,wp-includes"
+msgstr ""
+"دایرکتوری‌هایی را که می خواهید در بازنویسی CDN گنجانده شود را وارد کنید، با کاما "
+"(،) از هم جدا شوند. پیش فرض: wp-content, wp-includes"
+
+#: inc/settings.php:1698
+msgid "CDN Exclusions"
+msgstr "استثناهای CDN"
+
+#: inc/settings.php:1707
+msgid ""
+"Enter any directories or file extensions you would like to be excluded from CDN "
+"rewriting, separated by commas (,). Default: .php"
+msgstr ""
+"دایرکتوری‌ها یا پسوندهای فایلی را که می خواهید از بازنویسی CDN حذف شوند را وارد "
+"کنید، با کاما (،) از هم جدا شوند. پیش فرض: .php"
+
+#: inc/settings.php:1718
+msgid "Enable Local Analytics"
+msgstr "فعالسازی آنالیتیکس محلی"
+
+#: inc/settings.php:1725
+msgid "Enable syncing of the Google Analytics script to your own server."
+msgstr "همگام سازی اسکریپت Google Analytics را با سرور خود فعال کنید."
+
+#: inc/settings.php:1732
+msgid "Tracking ID"
+msgstr "شناسه رهگیری"
+
+#: inc/settings.php:1740
+msgid "Input your Google Analytics tracking or measurement ID."
+msgstr "شناسه ردیابی یا اندازه گیری Google Analytics خود را وارد کنید."
+
+#: inc/settings.php:1747
+msgid "Tracking Code Position"
+msgstr "موقعیت کد رهگیری"
+
+#: inc/settings.php:1756
+msgid "Header"
+msgstr "هدر"
+
+#: inc/settings.php:1757
+msgid "Footer"
+msgstr "فوتر"
+
+#: inc/settings.php:1759
+msgid ""
+"Load your analytics script in the header (default) or footer of your site. "
+"Default: Header"
+msgstr ""
+"اسکریپت تجزیه و تحلیل خود را در هدر (پیش فرض) یا پاورقی سایت خود لود کنید. پیش "
+"فرض: سرصفحه"
+
+#: inc/settings.php:1766
+msgid "Script Type"
+msgstr "نوع اسکریپت"
+
+#: inc/settings.php:1779
+msgid ""
+"Choose which script method you would like to use. Default Google Analytics 4 is "
+"larger and includes all features, while Minimal is smaller and only includes "
+"basic reporting features."
+msgstr ""
+"روش اسکریپت مورد نظر خود را انتخاب کنید. پیش‌فرض Google Analytics 4 بزرگ‌تر است و "
+"همه ویژگی‌ها را شامل می‌شود، در حالی که Minimal کوچک‌تر است و فقط شامل ویژگی‌های "
+"گزارش‌دهی اولیه است."
+
+#: inc/settings.php:1786
+msgid "Track Logged In Admins"
+msgstr "پیگیری مدیران لاگین شده"
+
+#: inc/settings.php:1793
+msgid "Include logged-in WordPress admins in your Google Analytics reports."
+msgstr "مدیران وردپرس وارد شده را در گزارش های Google Analytics خود بگنجانید."
+
+#: inc/settings.php:1800
+msgid "Use MonsterInsights"
+msgstr "استفاده از MonsterInsights"
+
+#: inc/settings.php:1808
+msgid ""
+"Allows MonsterInsights to manage your Google Analytics while still using the "
+"locally hosted gtag.js file generated by Perfmatters."
+msgstr ""
+"به MonsterInsights اجازه می‌دهد تا Google Analytics شما را مدیریت کند در حالی که "
+"هنوز از فایل gtag.js میزبانی شده محلی تولید شده توسط Perfmatters استفاده می‌کند."
+
+#: inc/settings.php:1815
+msgid "Enable AMP Support"
+msgstr "فعال‌سازی پشتیبانی از AMP"
+
+#: inc/settings.php:1822
+msgid ""
+"Enable support for analytics tracking on AMP sites. This is not a local script, "
+"but a native AMP script."
+msgstr ""
+"پشتیبانی از ردیابی تجزیه و تحلیل را در سایت های AMP فعال کنید. این یک اسکریپت "
+"محلی نیست، بلکه یک اسکریپت AMP بومی است."
+
+#: inc/settings.php:1829
+msgid "Plugin"
+msgstr "افزونه"
+
+#: inc/settings.php:1841
+msgid ""
+"Enables the Perfmatters Script Manager, which gives you the ability to disable "
+"CSS and JS files on a page by page basis."
+msgstr ""
+"مدیریت اسکریپت Perfmatters را فعال می کند، که به شما امکان می دهد فایل‌های CSS و "
+"JS را صفحه به صفحه غیرفعال کنید."
+
+#: inc/settings.php:1848
+msgid "Show Advanced Options"
+msgstr "نمایش تنظیم‌های پیشرفته"
+
+#: inc/settings.php:1855
+msgid "Show advanced options in the Perfmatters UI."
+msgstr "نمایش گزینه های پیشرفته در Perfmatters UI."
+
+#: inc/settings.php:1856
+msgid ""
+"Advanced options should only be used if you know exactly what you are doing, as "
+"they can break certain plugin functionality if used improperly."
+msgstr ""
+"گزینه های پیشرفته فقط در صورتی باید مورد استفاده قرار گیرند که دقیقاً بدانید در "
+"حال انجام چه کاری هستید، زیرا در صورت استفاده نادرست می توانند عملکرد خاصی از "
+"افزونه را خراب کنند."
+
+#: inc/settings.php:1863
+msgid "Disable for Logged In Users"
+msgstr "غیرفعال کردن برای کاربران وارد شده"
+
+#: inc/settings.php:1870
+msgid "Disable optimizations for logged in users."
+msgstr "غیرفعال کردن بهینه سازی برای کاربرانی که وارد سیستم شده اند."
+
+#: inc/settings.php:1877
+msgid "Hide Admin Bar Menu"
+msgstr "پنهان کردن منوی نوار مدیریت"
+
+#: inc/settings.php:1884
+msgid "Hide the Perfmatters menu in the admin bar."
+msgstr "منوی Perfmatters را در نوار مدیریت مخفی کنید."
+
+#: inc/settings.php:1891
+msgid "Accessibility Mode"
+msgstr "حالت دسترسی"
+
+#: inc/settings.php:1899
+msgid ""
+"Disable the use of visual UI elements in the plugin settings such as checkbox "
+"toggles and hovering tooltips."
+msgstr ""
+"غیرفعال کردن استفاده از عناصر رابط کاربری بصری در تنظیمات افزونه مانند "
+"جابه‌جایی‌های چک باکس و راهنمای ابزار شناور."
+
+#: inc/settings.php:1926 inc/settings.php:1934
+msgid "Restore Default Options"
+msgstr "بازیابی گزینه های پیش فرض"
+
+#: inc/settings.php:1935
+msgid ""
+"Are you sure? This will remove all existing plugin options and restore them to "
+"their default states."
+msgstr ""
+"مطمئنی؟ با این کار تمام گزینه های افزونه موجود حذف می شود و آنها به حالت پیش فرض "
+"خود باز می گردند."
+
+#: inc/settings.php:1937
+msgid "Restore all plugin options to their default settings."
+msgstr "تمام گزینه های افزونه را به تنظیمات پیش فرض خود بازگردانید."
+
+#: inc/settings.php:1944 inc/settings.php:1952 inc/settings.php:2737
+msgid "Purge Meta Options"
+msgstr "پاک سازی آپشن‌های متا"
+
+#: inc/settings.php:1953
+msgid ""
+"Are you sure? This will delete all existing Perfmatters meta options for all "
+"posts from the database."
+msgstr ""
+"مطمئنی؟ با این کار تمام گزینه های متا Perfmatters موجود برای همه نوشته‌ها از "
+"دیتابیس حذف می شود."
+
+#: inc/settings.php:1954
+msgid "Permanently delete all existing Perfmatters meta options from your database."
+msgstr "تمام گزینه های متا Perfmatters موجود را برای همیشه از دیتابیس خود حذف کنید."
+
+#: inc/settings.php:1961
+msgid "Export Settings"
+msgstr "برون بری تنظیمات"
+
+#: inc/settings.php:1969
+msgid "Export Plugin Settings"
+msgstr "برون بری تنظیمات افزونه"
+
+#: inc/settings.php:1971
+msgid ""
+"Export your Perfmatters settings for this site as a .json file. This lets you "
+"easily import the configuration into another site."
+msgstr ""
+"تنظیمات Perfmatters خود را برای این سایت به عنوان فایل json. برون بری کنید. این "
+"به شما امکان می دهد پیکربندی را به راحتی به سایت دیگری وارد کنید."
+
+#: inc/settings.php:1978
+msgid "Import Settings"
+msgstr "درون ریزی تنظیمات"
+
+#: inc/settings.php:1983
+msgid "Import Perfmatters settings from an exported .json file."
+msgstr "تنظیمات Perfmatters را از یک فایل json. درون ریزی کنید."
+
+#: inc/settings.php:1993
+msgid "Scan Database"
+msgstr "اسکن دیتابیس"
+
+#: inc/settings.php:2001
+msgid "Scan Now"
+msgstr "شروع اسکن"
+
+#: inc/settings.php:2004
+msgid "Scan the database to calculate items available for optimization."
+msgstr "دیتابیس را اسکن کنید تا موارد موجود برای بهینه سازی را محاسبه کنید."
+
+#: inc/settings.php:2011
+msgid "Post Revisions"
+msgstr "ذخیره خودکار نوشته‌ها"
+
+#: inc/settings.php:2019
+msgid ""
+"Include post revisions in your database optimization. This also includes "
+"revisions for pages and custom post types."
+msgstr ""
+"ویرایش‌های نوشته را در بهینه سازی دیتابیس خود بگنجانید. این همچنین شامل "
+"بازبینی‌هایی برای صفحات و انواع نوشته های سفارشی می‌شود."
+
+#: inc/settings.php:2026
+msgid "Post Auto-Drafts"
+msgstr "پیش‌نویس خودکار نوشته"
+
+#: inc/settings.php:2034
+msgid ""
+"Include post auto-drafts in your database optimization. This also includes auto-"
+"drafts for pages and custom post types."
+msgstr ""
+"پیش نویس‌های خودکار پست را در بهینه سازی دیتابیس خود بگنجانید. این همچنین شامل "
+"پیش‌نویس‌های خودکار برای صفحات و انواع پست سفارشی می‌شود."
+
+#: inc/settings.php:2049
+msgid ""
+"Include trashed posts in your database optimization. This also includes trashed "
+"pages and custom post types."
+msgstr ""
+"نوشته های سطل زباله را در بهینه سازی دیتابیس خود بگنجانید. این شامل صفحات حذف شده "
+"و انواع پست سفارشی نیز می شود."
+
+#: inc/settings.php:2064
+msgid "Include spam comments in your database optimization."
+msgstr "نظرات اسپم را در بهینه سازی دیتابیس خود بگنجانید."
+
+#: inc/settings.php:2079
+msgid "Include trashed comments in your database optimization."
+msgstr "نظرات سطل زباله را در بهینه سازی دیتابیس خود بگنجانید."
+
+#: inc/settings.php:2086
+msgid "Expired Transients"
+msgstr "موارد گذرا منقضی شده"
+
+#: inc/settings.php:2094
+msgid "Include expired transients in your database optimization."
+msgstr "گذراهای منقضی شده را در بهینه سازی دیتابیس خود بگنجانید."
+
+#: inc/settings.php:2101
+msgid "All Transients"
+msgstr "همه گذرا"
+
+#: inc/settings.php:2109
+msgid "Include all transients in your database optimization."
+msgstr "تمام گذراها را در بهینه سازی دیتابیس خود بگنجانید."
+
+#: inc/settings.php:2124
+msgid "Include tables in your database optimization."
+msgstr "جداول را در بهینه سازی دیتابیس خود بگنجانید."
+
+#: inc/settings.php:2133
+msgid "Optimize Database"
+msgstr "بهینه سازی دیتابیس"
+
+#: inc/settings.php:2141
+msgid "Optimize Now"
+msgstr "شروع بهینه سازی"
+
+#: inc/settings.php:2144
+msgid ""
+"This will make permanent changes that cannot be reverted! Are you sure you want "
+"to proceed with optimization?"
+msgstr ""
+"این تغییرات دائمی را ایجاد می کند که قابل بازگرداندن نیست! آیا مطمئن هستید که می "
+"خواهید به بهینه سازی ادامه دهید؟"
+
+#: inc/settings.php:2145
+msgid ""
+"Run a one-time optimization of your WordPress database based on the selected "
+"options above. This process runs in the background."
+msgstr ""
+"یک بهینه سازی یکباره دیتابیس وردپرس خود را بر اساس گزینه های انتخاب شده در بالا "
+"اجرا کنید. این فرآیند در پس زمینه اجرا می شود."
+
+#: inc/settings.php:2154
+msgid "Cancel Optimization"
+msgstr "لغو بهینه سازی"
+
+#: inc/settings.php:2162
+msgid "Cancel Current Optimization"
+msgstr "لغو بهینه سازی فعلی"
+
+#: inc/settings.php:2165
+msgid "Cancel the current database optimization process."
+msgstr "فرآیند بهینه سازی پایگاه داده فعلی را لغو کنید."
+
+#: inc/settings.php:2173
+msgid "Scheduled Optimization"
+msgstr "بهینه سازی زمانبندی شده"
+
+#: inc/settings.php:2184
+msgid "Daily"
+msgstr "روزانه"
+
+#: inc/settings.php:2185
+msgid "Weekly"
+msgstr "هفتگی"
+
+#: inc/settings.php:2186
+msgid "Monthly"
+msgstr "ماهانه"
+
+#: inc/settings.php:2188
+msgid ""
+"Schedule a routine optimization of your WordPress database based on the selected "
+"options above. This process runs in the background and starts immediately after "
+"saving."
+msgstr ""
+"یک بهینه سازی معمول دیتابیس وردپرس خود را بر اساس گزینه های انتخاب شده در بالا "
+"برنامه ریزی کنید. این فرآیند در پس زمینه اجرا می شود و بلافاصله پس از ذخیره شروع "
+"می شود."
+
+#: inc/settings.php:2380
+msgid "Plugins"
+msgstr "افزونه‌‌ها"
+
+#: inc/settings.php:2385
+msgid "Themes"
+msgstr "قالب‌ها"
+
+#: inc/settings.php:2493
+msgid "Add New"
+msgstr "افزودن"
+
+#: inc/settings.php:2521
+msgid "Select Type"
+msgstr "انتخاب نوع"
+
+#: inc/settings.php:2534 inc/settings.php:2612
+msgid "All Devices"
+msgstr "همه دستگاه ها"
+
+#: inc/settings.php:2546
+msgid "High"
+msgstr "زیاد"
+
+#: inc/settings.php:2547
+msgid "Low"
+msgstr "پایین"
+
+#: inc/settings.php:2597
+msgid "Select Priority"
+msgstr "اولویت را انتخاب کنید"
+
+#: inc/settings.php:2750
+msgid "Import Plugin Settings"
+msgstr "درون ریزی تنظیمات افزونه"
+
+#: inc/settings.php:2843
+#, php-format
+msgid "Click %s to view documentation."
+msgstr "برای مشاهده مستندات %s کلیک کنید."
+
+#: inc/support.php:6 inc/support.php:9
+msgid "Documentation"
+msgstr "مستندات"
+
+#: inc/support.php:8
+msgid ""
+"Need help? Check out our in-depth documentation. Every feature has a step-by-step "
+"walkthrough."
+msgstr ""
+"کمک خواستن؟ مستندات عمیق ما را بررسی کنید. هر ویژگی دارای یک قدم به قدم است."
+
+#: inc/support.php:15 inc/support.php:18
+msgid "Contact Us"
+msgstr "تماس با ما"
+
+#: inc/support.php:17
+msgid ""
+"If you have questions or problems, please send us a message. We’ll get back to "
+"you as soon as possible."
+msgstr ""
+"اگر سوال یا مشکلی دارید، لطفا به ما پیام دهید. ما در اسرع وقت با شما تماس خواهیم "
+"گرفت."
+
+#: inc/support.php:24
+msgid "Frequently Asked Questions"
+msgstr "سوالات متداول"
+
+#: inc/support.php:28
+msgid "How do I license activate the plugin?"
+msgstr "چگونه لایسنس را در افزونه فعال کنم؟"
+
+#: inc/support.php:29
+msgid "How do I update the plugin?"
+msgstr "چگونه افزونه را بروزرسانی کنم؟"
+
+#: inc/support.php:30
+msgid "How do I upgrade my license?"
+msgstr "چگونه می توانم لایسنس خود را ارتقاء دهم؟"
+
+#: inc/support.php:31
+msgid "Where can I view the changelog?"
+msgstr "کجا می تونم لیست تغییرات را مشاهده کنم؟"
+
+#: inc/support.php:32
+msgid "Where can I sign up for the affiliate program?"
+msgstr "کجا در برنامه بازاریابی ثبت نام کنم؟"
+
+#: inc/support.php:35
+msgid "How do I disable scripts on a per post/page basis?"
+msgstr "چگونه هر اسکریپت را در برگه یا نوشته غیرفعال کنم؟"
+
+#: inc/support.php:36
+msgid "How do I delay JavaScript?"
+msgstr "چگونه جاوااسکریپت را به صورت تاخیری پیاده سازی کنم؟"
+
+#: inc/support.php:37
+msgid "How do I remove unused CSS?"
+msgstr "چگونه استایل CSS بلا استفاده را حذف کنم؟"
+
+#: inc/support.php:38
+msgid "How do I lazy load images and videos?"
+msgstr "چگونه تصاویر و ویدئوها را به صورت لیزی لود پیاده سازی کنم؟"
+
+#: inc/support.php:39
+msgid "How do I host Google Analytics locally?"
+msgstr "چگونه گوگل آنالیتیکس را در هاست خود بارگذاری کنم؟"
+
+#: perfmatters.php:153
+msgid "Action failed."
+msgstr "اقدام ناموفق بود."
+
+#: perfmatters.php:222
+msgid "Enter valid license key for automatic updates."
+msgstr "کلید مجوز معتبر را برای به روز رسانی خودکار وارد کنید."
+
+#: plugin-core/upgrade/Puc/v4p14/Plugin/Ui.php:54
+msgid "View details"
+msgstr "مشاهده جزئیات"
+
+#: plugin-core/upgrade/Puc/v4p14/Plugin/Ui.php:77
+#, php-format
+msgid "More information about %s"
+msgstr "اطلاعات بیشتر در مورد %s"
+
+#: plugin-core/upgrade/Puc/v4p14/Plugin/Ui.php:223
+#, php-format
+msgctxt "the plugin title"
+msgid "افزونه %s به‌روز است."
+msgstr "افزونه %s به‌روز است."
+
+#: plugin-core/upgrade/Puc/v4p14/Plugin/Ui.php:225
+#, php-format
+msgctxt "the plugin title"
+msgid "The %s plugin is up to date."
+msgstr "افزونه %s به روز است."
+
+#: plugin-core/upgrade/Puc/v4p14/Plugin/Ui.php:230
+#, php-format
+msgctxt "the plugin title"
+msgid "یک نسخه جدید برای افزونه %s از طریق تم فور در دسترس است!"
+msgstr "یک نسخه جدید برای افزونه %s از طریق تم فور در دسترس است!"
+
+#: plugin-core/upgrade/Puc/v4p14/Plugin/Ui.php:232
+#, php-format
+msgctxt "the plugin title"
+msgid "A new version of the %s plugin is available."
+msgstr "نسخه جدیدی از افزونه %s در دسترس است."
+
+#: plugin-core/upgrade/Puc/v4p14/Plugin/Ui.php:237
+#, php-format
+msgctxt "the plugin title"
+msgid "بررسی به‌روز رسانی برای %s. در تم فور نامشخص بود!"
+msgstr "بررسی به‌روز رسانی برای %s. در تم فور نامشخص بود!"
+
+#: plugin-core/upgrade/Puc/v4p14/Plugin/Ui.php:239
+#, php-format
+msgctxt "the plugin title"
+msgid "Could not determine if updates are available for %s."
+msgstr "نمی توان تعیین کرد که آیا به روز رسانی برای %s موجود است یا خیر."
+
+#: plugin-core/upgrade/Puc/v4p14/Plugin/Ui.php:247
+#, php-format
+msgid "Unknown update checker status \"%s\""
+msgstr "وضعیت جستجوگر به‌روزرسانی ناشناخته \"%s\""
+
+#: plugin-core/upgrade/Puc/v4p14/Vcs/PluginUpdateChecker.php:101
+msgid "There is no changelog available."
+msgstr "هیچ گزارش تغییری در دسترس نیست."
+
+#: vendor/deliciousbrains/wp-background-processing/classes/wp-background-process.php:777
+msgid "Every Minute"
+msgstr "هر دقیقه"
+
+#: vendor/deliciousbrains/wp-background-processing/classes/wp-background-process.php:779
+#, php-format
+msgid "Every %d Minutes"
+msgstr "هر %d دقیقه"
+
+#. Plugin Name of the plugin/theme
+msgid "Perfmatters"
+msgstr "پرفومترز"
+
+#. Plugin URI of the plugin/theme
+msgid "https://perfmatters.io/"
+msgstr "https://perfmatters.io/"
+
+#. Description of the plugin/theme
+msgid ""
+"Perfmatters is a lightweight performance plugin developed to speed up your "
+"WordPress site."
+msgstr "افزونه ای برای افزایش سرعت و عملکرد سایت وردپرس با حجم کم می باشد."
+
+#. Author of the plugin/theme
+msgid "forgemedia"
+msgstr "forgemedia"
+
+#. Author URI of the plugin/theme
+msgid "https://forgemedia.io/"
+msgstr "https://forgemedia.io/"

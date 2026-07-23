@@ -1,0 +1,198 @@
+.tutor-wrap{
+    margin-top: 30px;
+}
+.auth-holder .auth-drop ul li a{
+    padding: 5px 10px !important;
+}
+
+.auth-drop li a::before{
+    content: "\e96a";
+    font-family: "tutor" !important;
+    speak: none;
+    font-style: normal;
+    font-weight: normal;
+    font-variant: normal;
+    text-transform: none;
+    line-height: inherit;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    margin-left: 10px;
+    vertical-align: middle;
+    color: #a5a5a5;
+    font-size: 22px;
+    margin-right: 5px;
+}
+
+.auth-drop .tutor-dashboard-menu-my-profile  a::before{
+    content: "\e9a5" !important;
+}
+.auth-drop .tutor-dashboard-menu-enrolled-courses  a::before{
+    content: "\e9ef" !important;
+}
+.auth-drop .tutor-dashboard-menu-wishlist  a::before{
+    content: "\e98f" !important;
+}
+
+.auth-drop .tutor-dashboard-menu-reviews  a::before{
+    content: "\e9e5" !important;
+}
+.auth-drop .tutor-dashboard-menu-my-quiz-attempts  a::before{
+    content: "\e9ce" !important;
+}
+.auth-drop .tutor-dashboard-menu-purchase_history  a::before{
+    content: "\e951" !important;
+}
+.auth-drop .tutor-dashboard-menu-question-answer  a::before{
+    content: "\e9cd" !important;
+}
+.auth-drop .tutor-dashboard-menu-settings  a::before{
+    content: "\e9da" !important;
+}
+.auth-drop .tutor-dashboard-menu-logout  a::before{
+    content: "\e962" !important;
+}
+
+.auth-drop .tutor-dashboard-menu-my-courses  a::before{
+    content: "\e9a2" !important;
+}
+.auth-drop .tutor-dashboard-menu-announcements  a::before{
+    content: "\e9c4" !important;
+}
+.auth-drop .tutor-dashboard-menu-withdraw  a::before{
+    content: "\e9f3" !important;
+}
+.auth-drop .tutor-dashboard-menu-quiz-attempts  a::before{
+    content: "\e9cd" !important;
+}
+
+.auth-drop .tutor-dashboard-menu-assignments  a::before{
+    content: "\e943" !important;
+}
+
+.auth-drop .tutor-dashboard-menu-analytics  a::before{
+    content: "\e956" !important;
+}
+
+
+.tutor-course-details-info a{
+    background: #f0f2f7;
+    border-radius: 4px;
+    font-size: 12px;
+    padding: 4px 10px;
+    color: #7f8187;
+}
+.tutor-course-details-info a:hover{
+    color: #7f8187 !important;
+}
+.tutor-iconic-btn.tutor-modal-close-o{
+    right: unset !important;
+    left: 16px;
+}
+
+.tutor-social-share-wrap i{
+    margin-left: 8px;
+}
+
+.tutor-card-footer ul li{
+    margin-bottom: 18px;
+}
+
+.tutor-card-footer ul li span::before{
+    font-size: 18px;
+    background: #F4F6F9;
+    border-radius: 50%;
+    padding: 8px;
+    color: var(--tutor-color-primary) !important;
+}
+
+.tutor-course-details-actions{
+    margin-top: -15px !important;
+}
+
+.tutor-course-details-actions a{
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    padding: 8px 14px !important;
+}
+
+.tutor-video-player{
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.tutor-course-details-widget-list li {
+    padding-right: 16px;
+    padding-left: 0px;
+    position: relative;
+  }
+  .tutor-course-details-widget-list li span::before{
+    content: "\f00c";
+    font-family: 'Font Awesome 5 Pro';
+    font-size: 16px;
+    position: absolute;
+    top: -2px;
+    right: 0;
+    color: var(--tutor-color-primary) !important;
+  }
+
+  .tutor-course-details-widget-title{
+    position: relative;
+    padding-right: 24px;
+  }
+  .tutor-course-details-widget-title::before{
+    position: absolute;
+    right: 0;
+    content: '';
+    background: var(--tutor-color-primary) !important;
+    width: 12px;
+    height: 12px;
+    border-radius: 3px;
+    top: 11px;
+  }
+
+  .content-drip-wrap-flex .content-drip-left{
+    margin-left: 50px;
+    margin-right: 0 !important;
+  }
+
+
+  .tutor-card-body h3.tutor-course-name , .tutor-card-body h3.tutor-course-name a{
+    font-size: 17px !important;
+  }
+  .tutor-card-body .tutor-meta-icon{
+    float: right;
+  }
+  .tutor-card-footer .tutor-course-booking-progress .tutor-fs-7{
+    font-size: 12px !important;
+  }
+  .tutor-card-footer .tutor-course-price{
+    display: flex;
+    flex-direction: column;
+  }
+  .tutor-card-footer .tutor-course-price del{
+    font-size: 14px;
+  }
+  .tutor-card-footer ins{
+    background: unset !important;
+  }
+
+  .tutor-course-thumbnail{
+    border-radius: 10px;
+  }
+
+  .prerequisites-course-title{
+    padding-right: 15px;
+    padding-left: 0 !important;
+  }
+
+
+@media (max-width: 991.98px) {
+    .tutor-course-details-top .tutor-row{
+        flex-direction: column;
+    }
+    .tutor-course-details-actions{
+        margin-top: 20px !important;
+        display: flex;
+        justify-content: center;
+    }
+}

@@ -1,0 +1,409 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2018-06-20 14:31+0430\n"
+"PO-Revision-Date: 2018-06-20 14:52+0430\n"
+"Language-Team: \n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 2.0.2\n"
+"Last-Translator: \n"
+"Language: fa_IR\n"
+
+#: ajax-search-for-woocommerce.php:94
+msgid ""
+"<b>Ajax Search for WooCommerce</b>: You need PHP version at least 5.3 to run "
+"this plugin. You are currently using PHP version "
+msgstr ""
+"جستجوی ایجکس برای ووکامرس : برای فعال شدن این بخش به php ورژن حداقال 5.3 به "
+"بالا نیاز دارید. ورژن شما "
+
+#: ajax-search-for-woocommerce.php:111
+#, php-format
+msgid ""
+"<b>Ajax Search for WooCommerce</b> is enabled but not effective. It requires "
+"%s in order to work."
+msgstr ""
+"جستجوی ایجکس برای ووکامرس فعال شده ولی برای استفاده از آن نیاز به نصب %s "
+"دارید."
+
+#: includes/class-result-details.php:147
+msgid "Category"
+msgstr "دسته بندی"
+
+#: includes/class-result-details.php:149
+msgid "Tag"
+msgstr "برچسب"
+
+#: includes/class-search.php:167
+msgid "No results"
+msgstr "نتیجه ای یافت نشد"
+
+#: includes/class-search.php:263 includes/class-search.php:314
+msgid "in"
+msgstr "در"
+
+#: includes/widget.php:19
+msgid "Ajax (live) search form for WooCommerce"
+msgstr "جستجوی ایجکس (زنده) برای ووکامرس"
+
+#: includes/widget.php:21 includes/admin/admin-menus.php:23
+msgid "Woo Ajax Search"
+msgstr "جستجوی ایجکس ووکامرس"
+
+#: includes/widget.php:26
+msgid "Title"
+msgstr "عنوان"
+
+#: includes/register-scripts.php:28
+msgctxt "For product badge: on sale"
+msgid "sale"
+msgstr "حراج"
+
+#: includes/register-scripts.php:29
+msgctxt "For product badge: featured"
+msgid "featured"
+msgstr "ویژه"
+
+#: includes/tmpl/search-form.php:19
+msgid "Products search"
+msgstr "جستجوی محصولات"
+
+#: includes/tmpl/search-form.php:27
+#: includes/admin/settings/class-settings.php:139
+msgid "Search for products..."
+msgstr "جستجوی محصولات..."
+
+#. Name of the plugin
+#: includes/admin/admin-menus.php:23 includes/admin/views/settings.php:9
+msgid "Ajax Search for WooCommerce"
+msgstr "جستجوی ایجکس برای ووکامرس"
+
+#: includes/admin/settings/class-settings.php:69
+msgid "Basic"
+msgstr "پایه"
+
+#: includes/admin/settings/class-settings.php:73
+msgid "Advanced"
+msgstr "پیشرفته"
+
+#: includes/admin/settings/class-settings.php:77
+msgid "Extra Details"
+msgstr "مشخصات بیشتر"
+
+#: includes/admin/settings/class-settings.php:81
+msgid "Style"
+msgstr "استایل"
+
+#: includes/admin/settings/class-settings.php:101
+msgid "How to use?"
+msgstr "طریقه استفاده؟"
+
+#: includes/admin/settings/class-settings.php:107
+msgid "Suggestions limit"
+msgstr "محدودیت پیشنهاد ها"
+
+#: includes/admin/settings/class-settings.php:110
+msgid "Maximum number of suggestions rows."
+msgstr "بیشترین تعداد ردیف پیشنهاد ها."
+
+#: includes/admin/settings/class-settings.php:115
+msgid "Minimum characters"
+msgstr "حداقل تعداد کاراکتر حروف"
+
+#: includes/admin/settings/class-settings.php:118
+msgid "Minimum number of characters required to trigger autosuggest."
+msgstr "حداقل تعداد حروف لازم برای جستجو"
+
+#: includes/admin/settings/class-settings.php:123
+msgid "Show submit button"
+msgstr "نمایش دکمه جستجو"
+
+#: includes/admin/settings/class-settings.php:130
+msgid "Search submit button text"
+msgstr "متن دکمه جستجو"
+
+#: includes/admin/settings/class-settings.php:132
+msgid "To display a loupe icon leave this field empty."
+msgstr "برای نمایش آیکون این فیلد را خالی بگذارید."
+
+#: includes/admin/settings/class-settings.php:133
+msgid "Search"
+msgstr "جستجو"
+
+#: includes/admin/settings/class-settings.php:137
+msgid "Search input placeholder"
+msgstr "متن نگه دارنده جستجو"
+
+#: includes/admin/settings/class-settings.php:143
+msgid "Show details box"
+msgstr "نمایش جعبه مشخصات"
+
+#: includes/admin/settings/class-settings.php:146
+msgid ""
+"The Details box is an additional container for extended information. The "
+"details are changed dynamically when you hover the mouse over one of the "
+"suggestions."
+msgstr "جعبه مشخصات یک شامل شونده برای نمایش اطلاعات اضافی می باشد."
+
+#: includes/admin/settings/class-settings.php:153
+msgid "Product search"
+msgstr "جستجوی محصول"
+
+#: includes/admin/settings/class-settings.php:158
+msgid "Search in products content"
+msgstr "جستجو در محتوای محصولات"
+
+#: includes/admin/settings/class-settings.php:164
+msgid "Search in products excerpt"
+msgstr "جستجو در توضیحات کوتاه محصولات"
+
+#: includes/admin/settings/class-settings.php:170
+msgid "Search in products SKU"
+msgstr "جستجو در کد محصولات"
+
+#: includes/admin/settings/class-settings.php:176
+msgid "Exclude 'out of stock' products"
+msgstr "به جز محصولات ناموجود"
+
+#: includes/admin/settings/class-settings.php:182
+msgid "Taxonomy search"
+msgstr "جستجوی طبقه بندی"
+
+#: includes/admin/settings/class-settings.php:187
+msgid "Show matching categories"
+msgstr "نمایش دسته بندی های مشابه"
+
+#: includes/admin/settings/class-settings.php:193
+msgid "Show matching tags"
+msgstr "نمایش برچسب های مشابه"
+
+#: includes/admin/settings/class-settings.php:199
+msgid "Suggestions output"
+msgstr "خروجی پیشنهادات"
+
+#: includes/admin/settings/class-settings.php:204
+msgid "Show product image"
+msgstr "نمایش تصویر محصول"
+
+#: includes/admin/settings/class-settings.php:210
+msgid "Show price"
+msgstr "نمایش قیمت"
+
+#: includes/admin/settings/class-settings.php:216
+msgid "Show product description"
+msgstr "نمایش توضیحات محصول"
+
+#: includes/admin/settings/class-settings.php:222
+msgid "Show SKU"
+msgstr "نمایش کد محصول"
+
+#: includes/admin/settings/class-settings.php:242
+msgid "Category and tag details:"
+msgstr "جزئیات برچسب و دسته بندی:"
+
+#: includes/admin/settings/class-settings.php:247
+msgid "Show"
+msgstr "نمایش"
+
+#: includes/admin/settings/class-settings.php:250
+msgid "All Product"
+msgstr "همه محصولات"
+
+#: includes/admin/settings/class-settings.php:251
+msgid "Featured Products"
+msgstr "محصولات شاخص"
+
+#: includes/admin/settings/class-settings.php:252
+msgid "On-sale Products"
+msgstr "محصولات حراج"
+
+#: includes/admin/settings/class-settings.php:258
+#: includes/admin/settings/class-settings.php:270
+msgid "Order by"
+msgstr "مرتب سازی بر اساس"
+
+#: includes/admin/settings/class-settings.php:261
+msgid "Date"
+msgstr "تاریخ"
+
+#: includes/admin/settings/class-settings.php:262
+msgid "Price"
+msgstr "قیمت"
+
+#: includes/admin/settings/class-settings.php:263
+msgid "Random"
+msgstr "تصادفی"
+
+#: includes/admin/settings/class-settings.php:264
+msgid "Sales"
+msgstr "تعداد فروش"
+
+#: includes/admin/settings/class-settings.php:273
+msgid "DESC"
+msgstr "نزولی"
+
+#: includes/admin/settings/class-settings.php:274
+msgid "ASC"
+msgstr "صعودی"
+
+#: includes/admin/settings/class-settings.php:280
+msgid "Other"
+msgstr "سایر"
+
+#: includes/admin/settings/class-settings.php:285
+msgid "Details box position"
+msgstr "موقعیت جعبه جزئیات"
+
+#: includes/admin/settings/class-settings.php:287
+msgid ""
+"If your search form is very close to the right window screen, then select "
+"left."
+msgstr ""
+"اگر فرم جستجوی شما خیلی نزدیک به سمت راست پنجره نمایش هست، پس چپ را انتخاب "
+"کنید."
+
+#: includes/admin/settings/class-settings.php:289
+msgid "Left"
+msgstr "چپ"
+
+#: includes/admin/settings/class-settings.php:290
+msgid "Right"
+msgstr "راست"
+
+#: includes/admin/settings/class-settings.php:298
+msgid "Search form"
+msgstr "فرم جستجو"
+
+#: includes/admin/settings/class-settings.php:303
+msgid "Search input background"
+msgstr "پس زمینه ورود جستجو"
+
+#: includes/admin/settings/class-settings.php:309
+msgid "Search input text"
+msgstr "متن ورودی جستجو"
+
+#: includes/admin/settings/class-settings.php:315
+msgid "Search input border"
+msgstr "حاشیه ورودی جستجو"
+
+#: includes/admin/settings/class-settings.php:321
+msgid "Search submit background"
+msgstr "پس زمینه دکمه جستجو"
+
+#: includes/admin/settings/class-settings.php:327
+msgid "Search submit text"
+msgstr "متن دکمه جستجو"
+
+#: includes/admin/settings/class-settings.php:333
+msgid "Suggestions"
+msgstr "پیشنهادها"
+
+#: includes/admin/settings/class-settings.php:338
+msgid "Suggestion background"
+msgstr "پس زمینه پیشنهاد"
+
+#: includes/admin/settings/class-settings.php:344
+msgid "Suggestion selected"
+msgstr "پیشنهاد انتخاب شده"
+
+#: includes/admin/settings/class-settings.php:350
+msgid "Text color"
+msgstr "رنگ متن"
+
+#: includes/admin/settings/class-settings.php:356
+msgid "Highlight color"
+msgstr "رنگ هایلایت"
+
+#: includes/admin/settings/class-settings.php:362
+msgid "Border color"
+msgstr "رنگ حاشیه"
+
+#: includes/admin/settings/class-settings.php:368
+msgid "Suggestions width"
+msgstr "پهنای پیشنهادها"
+
+#: includes/admin/settings/class-settings.php:371
+msgid ""
+"Overvrite the suggestions container width. Leave this field empty to adjust "
+"the suggestions container width to the search input width."
+msgstr ""
+"روی پهنای پیشفرض بخش پیشنهاد ها اعمال خواهد شد. مقدار با به پیکسل وارد کنید."
+
+#: includes/admin/settings/class-settings.php:376
+msgid "Preloader"
+msgstr "آیکون در حال بارگیری"
+
+#: includes/admin/settings/class-settings.php:381
+msgid "Show preloader"
+msgstr "نمایش آیکون در حال بارگیری"
+
+#: includes/admin/settings/class-settings.php:387
+msgid "Upload preloader image"
+msgstr "آپلود تصویر آیکون بارگیری"
+
+#: includes/admin/views/how-to-use.php:2
+msgid "There are two easy ways to display the search form"
+msgstr "دو روی ساده برای نمایش فرم جستجو وجود دارد"
+
+#: includes/admin/views/how-to-use.php:3
+#, php-format
+msgid "Use a shortcode %s"
+msgstr "استفاده از کد کوتاه %s"
+
+#: includes/admin/views/how-to-use.php:4
+#, php-format
+msgid "Go to the %s and choose \"Woo Ajax Search\""
+msgstr "رفتن به بخش %s و انتخاب ابزارک جستجوی ایجکس ووکامرس"
+
+#: includes/admin/views/how-to-use.php:4
+msgid "Widgets Screen"
+msgstr "بخش ابزارک ها"
+
+#: includes/admin/Promo/FeedbackNotice.php:68
+#, php-format
+msgid ""
+"Hey %s, it's Damian Góra from %s. You have used this free plugin for some "
+"time now, and I hope you like it!"
+msgstr ""
+"سلام %s, من طراح قالب مارکتیکا هستم از %s. امیدوارم از استفاده از این قالب "
+"لذت ببرید!"
+
+#: includes/admin/Promo/FeedbackNotice.php:73
+#, php-format
+msgid ""
+"I have spent countless hours developing it, and it would mean a lot to me if "
+"you %ssupport it with a quick review on WordPress.org.%s"
+msgstr ""
+
+#: includes/admin/Promo/FeedbackNotice.php:79
+#, php-format
+msgid "Review %s"
+msgstr "Review %s"
+
+#: includes/admin/Promo/FeedbackNotice.php:83
+msgid "No thanks"
+msgstr "نه ممنون"
+
+#. Description of the plugin
+msgid ""
+"The plugin allows you to display the WooCommerce AJAX search form anywhere "
+"on the page."
+msgstr ""
+"این افزونه به شما اجازه می دهد تا فرم جستجوی ایجکس را در هر قسمت از وب سایت "
+"خود می خواهید نمایش دهید."
+
+#. URI of the plugin
+msgid "https://wordpress.org/plugins/ajax-search-for-woocommerce/"
+msgstr "https://zhaket.com/product/marketica-marketplace-theme/"
+
+#. Author of the plugin
+msgid "Damian Góra"
+msgstr "وردپرس من"
+
+#. Author URI of the plugin
+msgid "http://damiangora.com"
+msgstr "https://zhaket.com/store/extremedesign"

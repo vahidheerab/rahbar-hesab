@@ -1,0 +1,23 @@
+.rtl #perfmatters-script-manager-tabs button span {
+    margin-left: 20px;
+	margin-right:0px;
+}
+.rtl #perfmatters-script-manager-wrapper * {
+    font-family: inherit;
+}
+.rtl #perfmatters-script-manager .pmsm-group-tag {
+    margin: 0px 0px 0px 8px;
+}
+.rtl #perfmatters-script-manager table thead th {
+    text-align: center;
+}
+.rtl #perfmatters-script-manager table {
+    text-align: right;
+}
+.rtl .pmsm-notice {
+    border-left: 0px solid #4A89DD;
+    border-right: 4px solid #4A89DD;
+}
+.rtl #perfmatters-script-manager #pmsm-disclaimer-close {
+    float: left;
+}

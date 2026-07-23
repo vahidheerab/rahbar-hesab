@@ -1,0 +1,1920 @@
+# Translation of Plugins - Wallet for WooCommerce - Stable (latest release) in Persian
+# This file is distributed under the same license as the Plugins - Wallet for WooCommerce - Stable (latest release) package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2025-12-12 01:47:08+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: GlotPress/4.0.3\n"
+"Language: fa\n"
+"Project-Id-Version: Plugins - Wallet for WooCommerce - Stable (latest release)\n"
+
+#: templates/wc-endpoint-wallet.php:136
+msgid "Balance History"
+msgstr "تاریخچه موجودی"
+
+#: templates/wc-endpoint-wallet.php:91
+msgid "Total Balance"
+msgstr "کل موجودی"
+
+#: templates/wc-endpoint-wallet.php:84
+msgid "Manage your wallet and transactions seamlessly."
+msgstr "کیف پول و تراکنش‌های خود را به صورت یکپارچه مدیریت کنید."
+
+#: templates/transfer.php:42
+msgid "Optional note..."
+msgstr "یادداشت اختیاری..."
+
+#: templates/transfer.php:27
+msgid "Select Recipient"
+msgstr "گیرنده را انتخاب کنید"
+
+#: templates/transfer.php:24
+msgid "Wallet Transfer"
+msgstr "انتقال وجه از طریق کیف پول"
+
+#: templates/topup.php:34
+msgid "Add Funds"
+msgstr "اضافه کردن وجه"
+
+#: templates/topup.php:24
+msgid "Wallet Topup"
+msgstr "شارژ کیف پول"
+
+#: templates/referrals.php:51
+msgid "Earnings"
+msgstr "درآمدها"
+
+#: templates/referrals.php:50
+msgid "Signups"
+msgstr "نام‌نویسی‌ها"
+
+#: templates/referrals.php:49
+msgid "Visitors"
+msgstr "بازدیدکنندگان"
+
+#: templates/referrals.php:45
+msgid "Referral Statistics"
+msgstr "آمار ارجاعات (رفرال)"
+
+#: templates/referrals.php:38
+msgid "Copy URL"
+msgstr "کپی URL"
+
+#: templates/referrals.php:31
+msgid "Your Referral URL"
+msgstr "URL ارجاع شما (لینک رفرال)"
+
+#: includes/class-woo-wallet-ajax.php:457
+msgid "User not found"
+msgstr "کاربر یافت نشد"
+
+#: includes/admin/class-woo-wallet-balance-details.php:562
+msgid "Loading..."
+msgstr "در حال بارگذاری..."
+
+#: includes/class-woo-wallet-settings.php:473
+msgid "Select the location where you want to display mini wallet."
+msgstr "مکانی را که می خواهید کیف پول کوچک را در آن نمایش دهید انتخاب کنید."
+
+#: includes/class-woo-wallet-settings.php:192
+msgid "If checked user will be able to use part of wallet balance at checkout page."
+msgstr "در صورت انتخاب، کاربر می‌تواند از بخشی از موجودی کیف پول در برگه پرداخت استفاده نماید."
+
+#: includes/class-woo-wallet-settings.php:191
+msgid "Partial payment"
+msgstr "پرداخت جزئی"
+
+#: includes/class-woo-wallet-settings.php:159
+msgid "Select the payment gateways you want to allow for wallet top up."
+msgstr "درگاه‌های پرداختی را که می خواهید برای شارژ کیف پول مجاز کنید، انتخاب کنید."
+
+#: includes/class-woo-wallet-settings.php:158
+msgid "Allowed Payment Gateways"
+msgstr "درگاه‌های پرداخت مجاز"
+
+#: includes/class-woo-wallet-settings.php:115
+msgid "If enabled user will be able to add funds into wallet."
+msgstr "اگر فعال باشد، کاربر می‌تواند وجوهی را به کیف پول اضافه کند."
+
+#: includes/class-woo-wallet-settings.php:91
+msgid "General Options"
+msgstr "گزینه‌های عمومی"
+
+#: includes/class-woo-wallet-frontend.php:282
+msgid "Last month"
+msgstr "ماه گذشته"
+
+#: includes/class-woo-wallet-frontend.php:281
+msgid "This month"
+msgstr "این ماه"
+
+#: includes/class-woo-wallet-frontend.php:280
+msgid "Last 30 days"
+msgstr "۳۰ روز گذشته"
+
+#: includes/class-woo-wallet-frontend.php:279
+msgid "Last 7 days"
+msgstr "۷ روز گذشته"
+
+#: includes/class-woo-wallet-frontend.php:278
+msgid "Yesterday"
+msgstr "دیروز"
+
+#: includes/class-woo-wallet-frontend.php:277
+msgid "Today"
+msgstr "امروز"
+
+#: includes/class-woo-wallet-frontend.php:258
+msgid "Sat"
+msgstr "شنبه"
+
+#: includes/class-woo-wallet-frontend.php:257
+msgid "Fri"
+msgstr "جمعه"
+
+#: includes/class-woo-wallet-frontend.php:256
+msgid "Thu"
+msgstr "پنج‌شنبه"
+
+#: includes/class-woo-wallet-frontend.php:255
+msgid "Wed"
+msgstr "چهارشنبه"
+
+#: includes/class-woo-wallet-frontend.php:254
+msgid "Tue"
+msgstr "سه‌شنبه"
+
+#: includes/class-woo-wallet-frontend.php:253
+msgid "Mon"
+msgstr "دوشنبه"
+
+#: includes/class-woo-wallet-frontend.php:252
+msgid "Sun"
+msgstr "‫یکشنبه"
+
+#: includes/class-woo-wallet-frontend.php:250
+msgid "W"
+msgstr "هفته"
+
+#: includes/class-woo-wallet-frontend.php:249
+msgid "Custom"
+msgstr "سفارسی"
+
+#: includes/class-woo-wallet-frontend.php:247
+msgid "Cancel"
+msgstr "انصراف"
+
+#: includes/class-woo-wallet-settings.php:269
+msgid "This option lets you specify which user role you want to exclude from the cashback program."
+msgstr "این گزینه به شما این امکان را می‌دهد که نقش کاربری که می‌خواهید از برنامه بازپرداخت مستثنی کنید، مشخص نمایید."
+
+#: includes/class-woo-wallet-frontend.php:248 build/partial-payment/index.js:1
+msgid "Apply"
+msgstr "اعمال"
+
+#: templates/admin/html-exporter.php:29
+msgid "Wallet balance only?"
+msgstr "فقط موجودی کیف پول؟"
+
+#: includes/actions/class-woo-wallet-action-sell-content.php:338
+msgid "Price"
+msgstr "مبلغ"
+
+#: includes/actions/class-woo-wallet-action-sell-content.php:238
+msgid "Sell this content"
+msgstr "فروش این محتوا"
+
+#: includes/actions/class-woo-wallet-action-sell-content.php:149
+msgid "Available Tags: <code>#price#</code>"
+msgstr "برچسب‌های دردسترس: <code>#price#</code>"
+
+#: includes/actions/class-woo-wallet-action-sell-content.php:142
+msgid "The content will be replaced with this template when viewed by someone who is not logged in on your website."
+msgstr "زمانی که شخصی وارد سایت شما نشده باشد، محتوا با این قالب جایگزین خواهد شد."
+
+#: includes/actions/class-woo-wallet-action-sell-content.php:140
+msgid "Visitors Template"
+msgstr "قالب بازدیدکنندگان"
+
+#: includes/actions/class-woo-wallet-action-sell-content.php:137
+msgid "Available Tags: <code>#price#</code> <code>#balance#</code>"
+msgstr "برچسب‌های دردسترس: <code>#price#</code> <code>#balance#</code>"
+
+#: includes/actions/class-woo-wallet-action-sell-content.php:129
+msgid "The content will be replaced with this template when viewed by a user that has not paid for the content and can not afford to pay."
+msgstr "محتوا در صورت مشاهده توسط کاربری که برای آن پرداخت نکرده و قادر به پرداخت نیست، با این قالب جایگزین خواهد شد."
+
+#: includes/actions/class-woo-wallet-action-sell-content.php:127
+msgid "Insufficient Funds Template"
+msgstr "قالب اعتبار کافی نیست"
+
+#: includes/actions/class-woo-wallet-action-sell-content.php:124
+msgid "Available Tags: <code>#buy_button#</code> <code>#price#</code> <code>#balance#</code>"
+msgstr "برچسب‌های دردسترس:‌ <code>#buy_button#</code> <code>#price#</code> <code>#balance#</code>"
+
+#: includes/actions/class-woo-wallet-action-sell-content.php:116
+msgid "The content will be replaced with this template when viewed by a user that has not paid for the content but can afford to pay."
+msgstr "محتوا در صورت مشاهده توسط کاربری که برای آن پرداخت نکرده ولی توانایی پرداخت دارد، با این قالب جایگزین خواهد شد."
+
+#: includes/actions/class-woo-wallet-action-sell-content.php:114
+msgid "Purchase Template"
+msgstr "خرید قالب"
+
+#: includes/actions/class-woo-wallet-action-sell-content.php:110
+msgid "button button-primary"
+msgstr "دکمه دکمه‌-اصلی"
+
+#: includes/actions/class-woo-wallet-action-sell-content.php:109
+msgid "Enter custom button CSS Classes"
+msgstr "کلاس‌های CSS سفارشی دکمه را وارد کنید"
+
+#: includes/actions/class-woo-wallet-action-sell-content.php:107
+msgid "Button CSS Classes"
+msgstr "کلاس‌های CSS دکمه"
+
+#: includes/actions/class-woo-wallet-action-sell-content.php:103
+msgid "Pay #price#"
+msgstr "پرداخت #price#"
+
+#: includes/actions/class-woo-wallet-action-sell-content.php:102
+msgid "Enter pay button lable. Available Tags<code>#price#</code>"
+msgstr "برچسب دکمه پرداخت را وارد کنید. برچسب های موجود: <code>#price#</code>"
+
+#: includes/actions/class-woo-wallet-action-sell-content.php:100
+msgid "Button Label"
+msgstr "برچسب دکمه"
+
+#: includes/actions/class-woo-wallet-action-sell-content.php:96
+msgid "Sale of #title#"
+msgstr "فروش #title#"
+
+#: includes/actions/class-woo-wallet-action-sell-content.php:95
+msgid "Selling transaction description that will display as transaction note. Available Tags<code>#title#</code> <code>#link_with_title#</code>"
+msgstr "توضیحات تراکنش فروش که به‌عنوان یادداشت تراکنش نمایش داده می‌شود. برچسب های موجود: <code>#title#</code> <code>#link_with_title#</code>"
+
+#: includes/actions/class-woo-wallet-action-sell-content.php:93
+msgid "Selling Description"
+msgstr "توضیحات فروش"
+
+#: includes/actions/class-woo-wallet-action-sell-content.php:89
+msgid "Purchase of #title#"
+msgstr "خرید of #title#"
+
+#: includes/actions/class-woo-wallet-action-sell-content.php:88
+msgid "Purchase transaction description that will display as transaction note. Available Tags<code>#title#</code> <code>#link_with_title#</code>"
+msgstr "توضیحات تراکنش خرید که به‌عنوان یادداشت تراکنش نمایش داده می‌شود. برچسب های موجود: <code>#title#</code> <code>#link_with_title#</code>"
+
+#: includes/actions/class-woo-wallet-action-sell-content.php:86
+msgid "Purchase Description"
+msgstr "توضیحات خرید"
+
+#: includes/actions/class-woo-wallet-action-sell-content.php:77
+msgid "Option to automatically expire purchases after certain number of Hour(s). Use zero to disable.."
+msgstr "گزینه‌ای برای انقضای خودکار خریدها بعد از تعداد مشخصی ساعت. برای غیرفعال کردن، عدد صفر را وارد نمایید.."
+
+#: includes/actions/class-woo-wallet-action-sell-content.php:76
+msgid "Expiration"
+msgstr "انقضا"
+
+#: includes/actions/class-woo-wallet-action-sell-content.php:66
+msgid "Option to pay a percentage of each sale with the content author."
+msgstr "گزینه‌ای برای پرداخت درصدی از هر فروش به نویسنده محتوا."
+
+#: includes/actions/class-woo-wallet-action-sell-content.php:65
+msgid "Profit Share"
+msgstr "اشتراک در سود"
+
+#: includes/actions/class-woo-wallet-action-sell-content.php:60
+msgid "Enter amount which will be from user wallet when purchase paid content."
+msgstr "مبلغی که هنگام خرید محتوای پولی از کیف پول کاربر کسر می‌شود را وارد نمایید."
+
+#: includes/actions/class-woo-wallet-action-sell-content.php:58
+msgid "Default Amount"
+msgstr "مبلغ پیش فرض"
+
+#: includes/actions/class-woo-wallet-action-sell-content.php:53
+msgid "This option lets you to choose post types which you want to sell."
+msgstr "این گزینه به شما امکان می‌دهد نوع پست‌هایی که می‌خواهید بفروشید را انتخاب کنید."
+
+#: includes/actions/class-woo-wallet-action-sell-content.php:48
+msgid "Which post type(s) content do you want to sell?"
+msgstr "محتوای کدام نوع نوشته ها را می‌خواهید بفروشید؟"
+
+#: includes/actions/class-woo-wallet-action-sell-content.php:44
+msgid "Enable sell Content action"
+msgstr "فعال‌سازی گزینه فروش محتوا"
+
+#: includes/actions/class-woo-wallet-action-sell-content.php:21
+msgid "Sell your content using wallet balance. Use shortcode <code>[tw-sell-content]</code> to sell part of a content."
+msgstr "محتوای خود را با موجودی کیف پول بفروشید. از کد کوتاه <code>[tw-sell-content]</code> برای فروش بخشی از محتوا استفاده کنید."
+
+#: includes/actions/class-woo-wallet-action-sell-content.php:20
+msgid "Sell Content"
+msgstr "فروش محتوا"
+
+#: templates/admin/edit-balance.php:65
+msgid "Update balance"
+msgstr "بروزرسانی موجودی"
+
+#: templates/admin/edit-balance.php:55
+msgid "Enter description"
+msgstr "توضیحات خود را وارد کنید"
+
+#. translators: 1: WooCommerce currency symbol.
+#: templates/admin/edit-balance.php:27
+msgid "Amount (%s)"
+msgstr "مبلغ (%s)"
+
+#: templates/admin/edit-balance.php:20
+msgid "Close modal panel"
+msgstr "بستن پنل مودال"
+
+#: templates/admin/edit-balance.php:18
+msgid "Edit balance"
+msgstr "ویرایش موجودی"
+
+#. translators: 1: amount name, 2: username, 3: transaction details url.
+#: includes/class-woo-wallet-admin.php:733
+msgid "%1$s has been credited to %2$s wallet account. <a href=\"%3$s\">View all transactions&rarr;</a>"
+msgstr "%1$s به حساب کیف پول %2$s واریز شد. <a href=\"%3$s\">مشاهده تمام تراکنش‌ها→</a>"
+
+#. translators: 1: amount name, 2: username, 3: transaction details url.
+#: includes/class-woo-wallet-admin.php:707
+msgid "%1$s has been debited from %2$s wallet account. <a href=\"%3$s\">View all transactions&rarr;</a>"
+msgstr "%1$s از حساب کیف پول %2$s کسر شد. <a href=\"%3$s\">مشاهده تمام تراکنش‌ها→</a>"
+
+#. translators: 1: User login.
+#: includes/class-woo-wallet-admin.php:697
+msgid "%s has insufficient balance for debit."
+msgstr "موجودی %s برای برداشت کافی نیست."
+
+#: includes/admin/class-woo-wallet-balance-details.php:461
+msgid "Active"
+msgstr "فعال"
+
+#: includes/admin/class-woo-wallet-balance-details.php:459
+msgid "Locked"
+msgstr "قفل شده"
+
+#: includes/admin/class-woo-wallet-balance-details.php:336
+#: includes/admin/class-woo-wallet-balance-details.php:579
+msgid "Edit Balance"
+msgstr "ویرایش موجودی"
+
+#: includes/admin/class-woo-wallet-balance-details.php:154
+msgid "All"
+msgstr "همه"
+
+#: includes/admin/class-woo-wallet-balance-details.php:44
+msgid "Status"
+msgstr "وضعیت"
+
+#: includes/admin/class-woo-wallet-balance-details.php:42
+msgid "Cashback Earned"
+msgstr "اعتبار بازگشتی کسب شده"
+
+#: includes/admin/class-woo-wallet-balance-details.php:41
+msgid "Total Spent"
+msgstr "مجموع هزینه ها"
+
+#: includes/admin/class-woo-wallet-balance-details.php:40
+msgid "Total Deposits"
+msgstr "کل سپرده ها"
+
+#. translators: 1: Product edit URL
+#: includes/class-woo-wallet-settings.php:131
+msgid "Choose wallet rechargeable product image | <a href=\"%s\" target=\"_blank\">Edit product</a>"
+msgstr "تصویر محصول قابل شارژ کیف پول را انتخاب کنید | <a href=\"%s\" target=\"_blank\">ویرایش محصول</a>"
+
+#. translators: 1: Product edit URL
+#: includes/class-woo-wallet-settings.php:123
+msgid "Enter wallet rechargeable product title | <a href=\"%s\" target=\"_blank\">Edit product</a>"
+msgstr "عنوان محصول قابل شارژ کیف پول را وارد کنید | <a href=\"%s\" target=\"_blank\">ویرایش محصول</a>"
+
+#: includes/class-woo-wallet-admin.php:159
+msgid "Support forum"
+msgstr "انجمن پشتیبانی"
+
+#: includes/class-woo-wallet-admin.php:159
+msgid "Visit community forums"
+msgstr "بازدید از انجمن"
+
+#: includes/class-woo-wallet-admin.php:158
+msgid "API docs"
+msgstr "اسناد API"
+
+#: includes/class-woo-wallet-admin.php:158
+msgid "View TeraWallet API docs"
+msgstr "اسناد TeraWallet API را مشاهده کنید"
+
+#: includes/class-woo-wallet-admin.php:157
+msgid "Premium plugins"
+msgstr "افزونه‌های ویژه"
+
+#: includes/class-woo-wallet-admin.php:157
+msgid "View TeraWallet premium plugins"
+msgstr "افزونه های پریمیوم TeraWallet را مشاهده کنید"
+
+#: includes/class-woo-wallet-ajax.php:257
+msgid "Error processing refund. Please try again."
+msgstr "در پردازش بازپرداخت پول مشکلی پیش آمد. لطفا مجدد تلاش کنید"
+
+#: includes/class-woo-wallet-admin.php:722
+#: includes/class-woo-wallet-admin.php:748
+msgid "There may be some issue with database connection. Please deactivate TeraWallet plugin and activate again."
+msgstr "احتمالاً مشکلی در اتصال به پایگاه داده وجود دارد. لطفاً افزونه TeraWallet را غیرفعال و دوباره فعال کنید."
+
+#: includes/class-woo-wallet-admin.php:364
+msgid "Save changes"
+msgstr "Save changes"
+
+#. Plugin URI of the plugin
+#. Author URI of the plugin
+#: woo-wallet.php
+msgid "https://standalonetech.com/"
+msgstr "https://standalonetech.com/"
+
+#. Author of the plugin
+#: woo-wallet.php
+msgid "StandaloneTech"
+msgstr "StandaloneTech"
+
+#: includes/api/Controllers/Version3/class-wc-rest-wallet-controller.php:138
+msgid "Current page"
+msgstr "برگه فعلی"
+
+#: includes/api/Controllers/Version3/class-wc-rest-wallet-controller.php:131
+msgid "Transactions per page"
+msgstr "تراکنش به ازای هر صفحه"
+
+#: includes/class-woo-wallet-payment-method.php:165
+msgid "Something went wrong with processing payment please try again."
+msgstr "مشکلی در پردازش پرداخت پیش آمد، لطفاً دوباره امتحان کنید."
+
+#: includes/api/Controllers/Version3/class-wc-rest-wallet-controller.php:183
+#: includes/api/Controllers/Version3/class-wc-rest-wallet-controller.php:211
+#: includes/api/Controllers/Version3/class-wc-rest-wallet-controller.php:232
+msgid "Invalid User."
+msgstr "کاربر نامعتبر."
+
+#: includes/api/Controllers/Version3/class-wc-rest-wallet-controller.php:60
+#: includes/api/Controllers/Version3/class-wc-rest-wallet-controller.php:101
+#: includes/api/Controllers/Version3/class-wc-rest-wallet-controller.php:123
+msgid "User email address"
+msgstr "آدرس ایمیل کاربر"
+
+#: includes/marketplace/dokan/class-woo-wallet-dokan.php:175
+msgid "Checking this will enable sellers to change the product cashback option. If unchecked, only admin can change product cashback."
+msgstr "با علامت زدن این گزینه، فروشندگان می توانند گزینه بازگشت نقدی محصول را تغییر دهند. اگر علامت را بردارید، فقط سرپرست می‌تواند بازپرداخت محصول را تغییر دهد."
+
+#: includes/marketplace/dokan/class-woo-wallet-dokan.php:172
+msgid "Allow vendor to update product cashback"
+msgstr "به فروشنده اجازه دهید تا بازگشت به کیف پول محصول را به روز کند."
+
+#: includes/marketplace/dokan/class-woo-wallet-dokan.php:171
+msgid "Cashback Option"
+msgstr "گزینه بازپرداخت"
+
+#: includes/marketplace/dokan/class-woo-wallet-dokan.php:83
+msgid "Auto approve wallet withdraw on request"
+msgstr "تأیید خودکار برداشت کیف پول در صورت درخواست"
+
+#: includes/marketplace/dokan/class-woo-wallet-dokan.php:82
+msgid "Wallet Withdraw"
+msgstr "برداشت کیف پول"
+
+#: includes/admin/class-woo-wallet-balance-details.php:502
+msgid "Balance after deleting transaction logs"
+msgstr "موجودی بعد از حذف گزارش تراکنش‌ها"
+
+#: templates/no-access.php:24
+msgid "Your wallet account is locked please contact site owner for more details."
+msgstr "حساب کیف پول شما قفل شده است، لطفاً برای جزئیات بیشتر با مدیر سایت تماس بگیرید."
+
+#: templates/emails/low-wallet-balance.php:45
+#: templates/emails/plain/low-wallet-balance.php:31
+msgid "Please recharge you wallet now to avoid any disruption."
+msgstr "لطفاً همین حالا کیف پول خود را دوباره شارژ کنید تا از هرگونه اختلال جلوگیری کنید."
+
+#. translators: 1: wallet amount
+#: templates/emails/low-wallet-balance.php:40
+#: templates/emails/plain/low-wallet-balance.php:29
+msgid "Current Balance: %s"
+msgstr "موجودی فعلی: %s"
+
+#. translators: 1: wallet amount
+#: templates/emails/low-wallet-balance.php:33
+#: templates/emails/plain/low-wallet-balance.php:26
+msgid "Your %s wallet balance is low."
+msgstr "موجودی کیف پول %s شما کم است."
+
+#: templates/admin/html-exporter.php:78
+msgid "Generate CSV"
+msgstr "ایجاد CSV"
+
+#: templates/admin/html-exporter.php:67
+msgid "To date"
+msgstr "تا تاریخ"
+
+#: templates/admin/html-exporter.php:59
+msgid "From date"
+msgstr "از تاریخ"
+
+#: templates/admin/html-exporter.php:54
+msgid "Export all users"
+msgstr "برون‌بری همۀ کاربران"
+
+#: templates/admin/html-exporter.php:51
+msgid "Which users should be exported?"
+msgstr "باید کدام کاربران برون‌بری شوند؟"
+
+#: templates/admin/html-exporter.php:40
+msgid "Export all columns"
+msgstr "صدور همه ستون‌ها"
+
+#: templates/admin/html-exporter.php:37
+msgid "Which columns should be exported?"
+msgstr "کدام ستون‌ها باید صادر شود؟"
+
+#: templates/admin/html-exporter.php:22
+msgid "This tool allows you to generate and download a CSV file containing a list of all transactions."
+msgstr "این ابزار به شما امکان می دهد یک فایل CSV حاوی لیستی از تمام تراکنش ها را تولید و دانلود کنید."
+
+#: templates/admin/html-exporter.php:21
+msgid "Export transactions to a CSV file"
+msgstr "تراکنش ها را به یک فایل CSV صادر کنید"
+
+#: templates/admin/html-exporter.php:16
+msgid "Export Transactions"
+msgstr "برون‌بری تراکنش‌ها"
+
+#: includes/export/class-terawallet-csv-exporter.php:99
+msgid "Added by"
+msgstr "اضافه شده توسط"
+
+#: includes/export/class-terawallet-csv-exporter.php:96
+msgid "Currency"
+msgstr "واحد پول"
+
+#: includes/export/class-terawallet-csv-exporter.php:93
+#: includes/export/class-terawallet-csv-exporter.php:104
+msgid "User ID"
+msgstr "شناسهٔ کاربر"
+
+#: includes/emails/class-woo-wallet-email-low-wallet-balance.php:133
+msgid "A minimum balance on which customers will be notified to recharge again the wallet."
+msgstr "حداقل موجودی که در آن به مشتریان برای شارژ مجدد کیف پول اطلاع داده می شود."
+
+#: includes/emails/class-woo-wallet-email-low-wallet-balance.php:130
+msgid "Threshold for low wallet balance"
+msgstr "آستانۀ برای کمترین موجودی کیف پول"
+
+#: includes/emails/class-woo-wallet-email-low-wallet-balance.php:45
+msgid "Please recharge your wallet for continue using."
+msgstr "لطفاً برای ادامۀ استفاده، کیف پول خود را شارژ کنید."
+
+#: includes/emails/class-woo-wallet-email-low-wallet-balance.php:35
+msgid "Your {site_title} wallet balance is low."
+msgstr "موجودی کیف پول شما در سایت {site_title} کم است."
+
+#: includes/emails/class-woo-wallet-email-low-wallet-balance.php:17
+msgid "If the wallet balance reaches the lower limit set by admin for notification then the customer will get the notification for low wallet balance."
+msgstr "اگر موجودی کیف پول به کمترین حد تعیین شده توسط مدیر برای آگاه سازی برسد، مشتری اعلان مربوط به موجودی ناکافی کیف پول را دریافت می کند."
+
+#: includes/emails/class-woo-wallet-email-low-wallet-balance.php:16
+msgid "Low Wallet Balance"
+msgstr "موجودی ناکافی کیف پول"
+
+#: includes/class-woo-wallet-admin.php:497
+#: includes/class-woo-wallet-admin.php:510
+msgid "Export"
+msgstr "برون‌بری"
+
+#: includes/class-woo-wallet-admin.php:189
+#: includes/class-woo-wallet-ajax.php:87
+msgid "Lock"
+msgstr "مسدودسازی"
+
+#: includes/class-woo-wallet-admin.php:187
+#: includes/class-woo-wallet-ajax.php:76
+msgid "Unlock"
+msgstr "رفع مسدودی"
+
+#: includes/class-woo-wallet-admin.php:182
+msgid "Lock / Unlock"
+msgstr "مسدودسازی/رفع مسدودی"
+
+#: includes/class-woo-wallet-admin.php:171
+msgid "Wallet Management"
+msgstr "مدیریت کیف پول"
+
+#: includes/admin/class-woo-wallet-transaction-details.php:47
+msgid "Created By"
+msgstr "ایجاد شده توسط"
+
+#: includes/actions/class-woo-wallet-action-referrals.php:95
+msgid "Enter the minimum order amount for referral credit."
+msgstr "حداقل مبلغ سفارش را برای اعتبار ارجاع (رفرال) وارد کنید."
+
+#: includes/actions/class-woo-wallet-action-referrals.php:93
+msgid "Minimum Order Amount"
+msgstr "حداقل مبلغ سفارش"
+
+#. translators: user display name and email
+#: includes/class-woo-wallet-admin.php:565
+msgid "Adjust Balance: %1$s (%2$s)"
+msgstr "تنظیم موجودی: %1$s (%2$s)"
+
+#: includes/class-woo-wallet-frontend.php:241
+msgid "No matching records found"
+msgstr "هیچ رکوردی منطبقی یافت نشد"
+
+#. translators: max length
+#: includes/class-woo-wallet-frontend.php:231
+msgid "(filtered from %1s total entries)"
+msgstr "(فیلتر شده از مجموع %1s مورد)"
+
+#. translators: %s: wallet top-up
+#: includes/class-woo-wallet-admin.php:250
+msgid "%s wallet top-up this month"
+msgstr "%s کیف پول برتر این ماه"
+
+#: includes/actions/class-woo-wallet-action-referrals.php:88
+msgid "Enter amount which will be credited to the user wallet for referring a user."
+msgstr "مبلغ مورد نیاز برای مراجعه به کاربر را به کیف پول کاربر وارد کنید."
+
+#: includes/class-woo-wallet-frontend.php:246
+msgid "yyyy-mm-dd"
+msgstr "yyyy-mm-dd"
+
+#: includes/class-woo-wallet-admin.php:288
+msgid "Display wallet icon and amount instead of menu navigation label?"
+msgstr "آیا بجای برچسب پیمایش، آیکن و میزان اعتبار نمایش داده شود؟"
+
+#: includes/admin/class-woo-wallet-balance-details.php:549
+msgid "You are about to delete transaction records from database for selected users."
+msgstr "شما در حال حذف سوابق معامله از پایگاه داده برای کاربران انتخاب شده هستید."
+
+#: includes/admin/class-woo-wallet-balance-details.php:521
+msgid "Delete Log"
+msgstr "حذف گزارشات"
+
+#: includes/admin/class-woo-wallet-balance-details.php:37
+msgid "cb"
+msgstr "cb"
+
+#: templates/referrals.php:73
+msgid "Copied!"
+msgstr "کپی شده!"
+
+#: templates/referrals.php:37
+msgid "Copy to clipboard"
+msgstr "کپی به کلیپ بورد"
+
+#: includes/admin/class-woo-wallet-transaction-details.php:83
+msgid "No transactions found."
+msgstr "تراکنشی پیدا نشد."
+
+#: includes/admin/class-woo-wallet-balance-details.php:206
+msgid "No role"
+msgstr "بدون نقش"
+
+#. translators: 1: User role name, 2: Number of users.
+#: includes/admin/class-woo-wallet-balance-details.php:191
+#: includes/admin/class-woo-wallet-balance-details.php:209
+msgid "%1$s <span class=\"count\">(%2$s)</span>"
+msgstr "%1$s <span class=\"count\">(%2$s)</span>"
+
+#. translators: %s: Number of users.
+#: includes/admin/class-woo-wallet-balance-details.php:166
+msgctxt "users"
+msgid "All <span class=\"count\">(%s)</span>"
+msgid_plural "All <span class=\"count\">(%s)</span>"
+msgstr[0] "همه <span class=\"count\">(%s)</span>"
+
+#: includes/admin/class-woo-wallet-balance-details.php:59
+msgid "No users found."
+msgstr "کاربری پیدا نشد."
+
+#. translators: Max transfer amount
+#: includes/class-woo-wallet-frontend.php:482
+msgid "Minimum transfer amount is %s"
+msgstr "حداقل مبلغ انتقال %s است"
+
+#: includes/class-woo-wallet-settings.php:212
+msgid "Enter minimum transfer amount"
+msgstr "حداقل مبلغ جهت انتقال را وارد کنید"
+
+#: includes/class-woo-wallet-settings.php:211
+msgid "Minimum transfer amount"
+msgstr "حداقل مبلغ انتقال"
+
+#. Plugin Name of the plugin
+#: woo-wallet.php includes/class-woo-wallet-actions.php:117
+#: includes/class-woo-wallet-admin.php:116
+#: includes/class-woo-wallet-admin.php:320
+#: includes/class-woo-wallet-admin.php:344
+#: includes/class-woo-wallet-admin.php:966
+#: includes/class-woo-wallet-admin.php:973
+#: includes/class-woo-wallet-admin.php:1140
+#: includes/class-woo-wallet-extensions.php:63
+#: includes/class-woo-wallet-settings.php:64
+msgid "TeraWallet"
+msgstr "کیف پول"
+
+#: includes/actions/class-woo-wallet-action-referrals.php:136
+msgid "Usernames as referral ID"
+msgstr "نام‌های کاربری به‌عنوان شناسه ارجاع"
+
+#: includes/actions/class-woo-wallet-action-referrals.php:135
+msgid "Numeric referral ID"
+msgstr "شناسه ارجاع عددی"
+
+#: includes/actions/class-woo-wallet-action-referrals.php:130
+msgid "Referral Format"
+msgstr "ساختار ارجاع"
+
+#: includes/actions/class-woo-wallet-action-referrals.php:124
+msgid "Referral Links"
+msgstr "پیوندهای ارجاع"
+
+#: includes/actions/class-woo-wallet-action-referrals.php:120
+msgid "Balance credited for referring a new member"
+msgstr "اختصاص اعتبار برای ثبت نام ارجاع (رفرال) شما در سایت"
+
+#: includes/actions/class-woo-wallet-action-referrals.php:76
+msgid "Balance credited for referring a visitor"
+msgstr "اختصاص اعتبار بخاطر بازدید ارجاع (رفرال) شما از سایت"
+
+#: includes/actions/class-woo-wallet-action-referrals.php:65
+#: includes/actions/class-woo-wallet-action-referrals.php:109
+msgid "Per Month"
+msgstr "در ماه"
+
+#: includes/actions/class-woo-wallet-action-referrals.php:64
+#: includes/actions/class-woo-wallet-action-referrals.php:108
+msgid "Per Week"
+msgstr "در هفته"
+
+#: includes/actions/class-woo-wallet-action-referrals.php:63
+#: includes/actions/class-woo-wallet-action-referrals.php:107
+msgid "Per Day"
+msgstr "در روز"
+
+#: includes/actions/class-woo-wallet-action-referrals.php:62
+#: includes/actions/class-woo-wallet-action-referrals.php:106
+msgid "No Limit"
+msgstr "بدون محدودیت"
+
+#: includes/actions/class-woo-wallet-action-referrals.php:57
+#: includes/actions/class-woo-wallet-action-referrals.php:101
+msgid "Limit"
+msgstr "محدودیت"
+
+#: includes/actions/class-woo-wallet-action-referrals.php:40
+msgid "Enable credit for referrals."
+msgstr "اعتبار را برای ارجاعات (رفرال ها) فعال کنید."
+
+#: includes/class-woo-wallet-frontend.php:232
+msgid "Showing 0 to 0 of 0 entries"
+msgstr "نمایش 0 تا 0 از 0 ورودی"
+
+#: includes/class-woo-wallet-ajax.php:387
+msgid "Invalid nonce"
+msgstr "غیر معتبر"
+
+#: includes/class-woo-wallet-ajax.php:383
+msgid "You have no permission to do that"
+msgstr "شما اجازه انجام این کار را ندارید"
+
+#. translators: user_email
+#: includes/class-woo-wallet-frontend.php:462
+msgid "Wallet funds transfer to %s"
+msgstr "وجوه نقد کیف پول انتقال یافته به %s"
+
+#. translators: user_email
+#: includes/class-woo-wallet-frontend.php:460
+msgid "Wallet funds received from %s"
+msgstr "وجوه نقد کیف پول دریافت شده از %s"
+
+#: includes/class-woo-wallet-admin.php:1216
+msgid "Learn More"
+msgstr "یادگیری بیشتر"
+
+#: includes/class-woo-wallet-admin.php:1215
+msgid "Use superpowers to stand above the crowd. our high-octane add-ons are designed to boost your store wallet features."
+msgstr "از ابرقدرت ها برای ایستادن بالاتر از جمعیت استفاده کنید. افزودنی های ما با اکتان بالا برای تقویت ویژگی های کیف پول فروشگاه شما طراحی شده اند."
+
+#: includes/class-woo-wallet-admin.php:1214
+msgid "Obtain Superpowers to get the best out of TeraWallet"
+msgstr "با دریافت قدرت‌های فوق‌العاده بهترین استفاده را از TeraWallet ببرید"
+
+#: includes/class-woo-wallet-widgets.php:75
+msgid "Title:"
+msgstr "عنوان:"
+
+#: includes/class-woo-wallet-widgets.php:21
+msgctxt "Wallet Top-up widget"
+msgid "Wallet Top-up"
+msgstr "افزایش موجودی کیف پول"
+
+#: includes/class-woo-wallet-widgets.php:18
+msgid "TeraWallet top-up form for your site."
+msgstr "فرم TeraWallet برای سایت شما اضافه شده است."
+
+#: includes/class-woo-wallet-admin.php:1178
+msgid "Recalculate order cashback"
+msgstr "محاسبه دوباره بازپرداخت نقدی سفارش"
+
+#: includes/marketplace/wcfmmp/class-woo-wallet-wcfmmp-gateway.php:42
+msgid "Commission received for commission id #"
+msgstr "کمیسیون دریافت‌شده برای شناسه کمیسیون #"
+
+#: includes/marketplace/wcfmmp/class-woo-wallet-wcfmmp.php:94
+msgid "Tax for withdrawal charge, calculate in percent."
+msgstr "مالیات وجه برداشت شده، بصورت درصد محاسبه می شود."
+
+#: includes/marketplace/wcfmmp/class-woo-wallet-wcfmmp.php:86
+msgid "Charge Tax"
+msgstr "مالیات شارژ"
+
+#: includes/marketplace/wcfmmp/class-woo-wallet-wcfmmp.php:76
+msgid "Fixed Charge"
+msgstr "شارژ ثابت"
+
+#: includes/marketplace/wcfmmp/class-woo-wallet-wcfmmp.php:66
+msgid "Percent Charge(%)"
+msgstr "شارژ درصدی (%)"
+
+#: includes/marketplace/wcfmmp/class-woo-wallet-wcfmmp.php:57
+msgid "Wallet Charge"
+msgstr "شاژ کیف پول"
+
+#: includes/marketplace/dokan/class-woo-wallet-dokan.php:154
+msgid "Withdrawal request #"
+msgstr "درخواست برداشت #"
+
+#: includes/marketplace/wc-merketplace/class-woo-wallet-wcmp-gateway.php:68
+msgid "Minimum threshold amount to withdrawal commission is "
+msgstr "کمترین میزان مبلغ برای برداشت کمیسیون هست "
+
+#: includes/class-woo-wallet-settings.php:135
+msgid "Product image"
+msgstr "تصویر محصول"
+
+#: includes/class-woo-wallet-settings.php:134
+#: includes/class-woo-wallet-settings.php:136
+msgid "Set product image"
+msgstr "تنظیم تصویر محصول"
+
+#: includes/class-woo-wallet-settings.php:129
+msgid "Rechargeable Product Image"
+msgstr "تصویر محصول قابل شارژ"
+
+#: includes/class-woo-wallet-settings-api.php:426
+#: includes/class-woo-wallet-settings-api.php:427
+msgid "Select"
+msgstr "انتخاب"
+
+#. translators: wallet amount
+#: includes/class-woo-wallet-ajax.php:218
+msgid "%s refunded to customer wallet"
+msgstr "%s به کیف پول مشتری بازپرداخت شده"
+
+#: includes/class-woo-wallet-admin.php:1157
+msgid "Refunded"
+msgstr "بازپرداخت شده"
+
+#: includes/actions/class-woo-wallet-action-daily-visits.php:43
+msgid "This option lets you limit which user role you want to exclude."
+msgstr "این گزینه به شما امکان می دهد نقش کاربری مورد نظرتان را حذف و محدود کنید."
+
+#: includes/actions/class-woo-wallet-action-daily-visits.php:42
+#: includes/class-woo-wallet-settings.php:268
+msgid "Exclude user role"
+msgstr "نقش کاربری را مستثنی کن"
+
+#: includes/api/class-wc-rest-woo-wallet-controller.php:184
+#: includes/api/Controllers/Version3/class-wc-rest-wallet-controller.php:168
+msgid "Sorry, you are not allowed to create resources."
+msgstr "با عرض پوزش، شما مجاز به ایجاد منابع نیستید."
+
+#: includes/api/class-wc-rest-woo-wallet-controller.php:171
+#: includes/api/Controllers/Version3/class-wc-rest-wallet-controller.php:154
+msgid "Sorry, you cannot list resources."
+msgstr "متأسفیم، شما نمی توانید منابع را لیست کنید."
+
+#: includes/api/class-wc-rest-woo-wallet-controller.php:79
+#: includes/api/Controllers/Version3/class-wc-rest-wallet-controller.php:77
+msgid "Wallet transaction details."
+msgstr "جزئیات تراکنش کیف پول."
+
+#: includes/api/class-wc-rest-woo-wallet-controller.php:74
+#: includes/api/Controllers/Version3/class-wc-rest-wallet-controller.php:72
+msgid "Wallet transaction amount."
+msgstr "مبلغ تراکنش کیف پول."
+
+#: includes/api/class-wc-rest-woo-wallet-controller.php:70
+#: includes/api/Controllers/Version3/class-wc-rest-wallet-controller.php:68
+msgid "Wallet transaction type."
+msgstr "نوع تراکنش کیف پول."
+
+#: includes/class-woo-wallet-admin.php:410
+msgid "Setup"
+msgstr "نصب و اجرا"
+
+#: includes/class-woo-wallet-admin.php:408
+msgid "Manage"
+msgstr "مدیریت"
+
+#: includes/class-woo-wallet-admin.php:398
+msgid "Disabled"
+msgstr "غیرفعال‌ شده"
+
+#: includes/class-woo-wallet-admin.php:396
+msgid "Yes"
+msgstr "بله"
+
+#: includes/class-woo-wallet-admin.php:396
+msgid "Enabled"
+msgstr "فعال شده"
+
+#: includes/class-woo-wallet-admin.php:385
+msgid "Action"
+msgstr "عمل"
+
+#: includes/class-woo-wallet-admin.php:380
+msgid "Integrated wallet actions are listed below. If active those actions will be triggered with respective WordPress hook."
+msgstr "اقدامات کیف پول یکپارچه در زیر فهرست شده است. اگر فعال باشد، این اقدامات با قلاب وردپرس مربوطه فعال خواهند شد."
+
+#: includes/class-woo-wallet-admin.php:377
+msgid "Wallet actions"
+msgstr "اقدامات کیف پول"
+
+#: includes/actions/class-woo-wallet-action-referrals.php:80
+msgid "Referring Signups"
+msgstr "ثبت‌نام‌های ارجاعی"
+
+#: includes/actions/class-woo-wallet-action-referrals.php:44
+msgid "Referring Visitors"
+msgstr "بازدیدکنندگان ارجاعی"
+
+#: includes/actions/class-woo-wallet-action-referrals.php:21
+msgid "Set credit ruls for referrals"
+msgstr "قوانین اختصاص اعتبار برای ارجاعات"
+
+#: includes/actions/class-woo-wallet-action-referrals.php:20
+#: includes/actions/class-woo-wallet-action-referrals.php:164
+msgid "Referrals"
+msgstr "ارجاعات"
+
+#: includes/actions/class-woo-wallet-action-product-review.php:51
+msgid "Balance credited for reviewing a WooCommerce product."
+msgstr "اختصاص اعتبار برای بررسی (review) یک محصول ووکامرس."
+
+#: includes/actions/class-woo-wallet-action-product-review.php:43
+msgid "Enter amount which will be credited to the user wallet for reviewing a WooCommerce product."
+msgstr "مبلغی را که برای بررسی (review) محصول ووکامرس به کیف پول کاربر وارد می شود را وارد کنید."
+
+#: includes/actions/class-woo-wallet-action-product-review.php:37
+msgid "Enable credit for WooCommerce product review"
+msgstr "فعال کردن اعتبار برای بررسی (review) هر محصول ووکامرس"
+
+#: includes/actions/class-woo-wallet-action-product-review.php:20
+msgid "Set credit for WooCommerce product review"
+msgstr "اختصاص اعتبار برای بررسی (review) هر محصول ووکامرس"
+
+#: includes/actions/class-woo-wallet-action-product-review.php:19
+msgid "WooCommerce product review"
+msgstr "بررسی (review) محصول ووکامرس"
+
+#: includes/actions/class-woo-wallet-action-new-registration.php:46
+msgid "Balance credited for becoming a member."
+msgstr "اختصاص اعتبار برای عضویت."
+
+#: includes/actions/class-woo-wallet-action-new-registration.php:38
+msgid "Enter amount which will be credited to the user wallet after registration."
+msgstr "مقدار اعتباری که قصد دارید پس از ثبت نام به کاربر اختصاص داده شود را وارد کنید."
+
+#: includes/actions/class-woo-wallet-action-new-registration.php:32
+msgid "Enable auto credit upon user registration"
+msgstr "فعال کردن اعتبار خودکار برای ثبت نام کاربر"
+
+#: includes/actions/class-woo-wallet-action-new-registration.php:14
+msgid "Set credit upon new user registration"
+msgstr "اختصاص اعتبار برای ثبت نام کاربر جدید"
+
+#: includes/actions/class-woo-wallet-action-new-registration.php:13
+msgid "New user registration"
+msgstr "ثبت نام کاربر جدید"
+
+#: includes/actions/class-woo-wallet-action-daily-visits.php:54
+msgid "Balance credited visiting site."
+msgstr "مقدار موجودی بازدید سایت."
+
+#: includes/actions/class-woo-wallet-action-daily-visits.php:53
+#: includes/actions/class-woo-wallet-action-new-registration.php:45
+#: includes/actions/class-woo-wallet-action-product-review.php:50
+#: includes/actions/class-woo-wallet-action-referrals.php:75
+#: includes/actions/class-woo-wallet-action-referrals.php:119
+msgid "Wallet transaction description that will display as transaction note."
+msgstr "توضیحات تراکنش کیف پول که به عنوان یادداشت تراکنش نمایش داده می شود."
+
+#: includes/actions/class-woo-wallet-action-daily-visits.php:37
+#: includes/actions/class-woo-wallet-action-referrals.php:52
+msgid "Enter amount which will be credited to the user wallet for daily visits."
+msgstr "مبلغی را وارد کنید که برای بازدید روزانه به کیف پول کاربر واریز می شود."
+
+#: includes/actions/class-woo-wallet-action-daily-visits.php:31
+msgid "Enable credit for daily visits."
+msgstr "اعتبار را برای بازدیدهای روزانه فعال کنید."
+
+#: includes/actions/class-woo-wallet-action-daily-visits.php:14
+msgid "Set credit for daily visits"
+msgstr "برای بازدیدهای روزانه اعتبار تعیین کنید"
+
+#: includes/actions/class-woo-wallet-action-daily-visits.php:13
+msgid "Daily visits"
+msgstr "بازدیدهای روزانه"
+
+#: includes/abstracts/abstract-woo-wallet-actions.php:86
+msgid "Return to actions"
+msgstr "بازگشت به اقدام ها"
+
+#: includes/abstracts/abstract-woo-wallet-actions.php:80
+msgid "Your settings have been saved."
+msgstr "تنظیمات شما ذخیره شد ."
+
+#: includes/class-woo-wallet-admin.php:1129
+msgid "View details"
+msgstr "مشاهده جزئیات"
+
+#: includes/class-woo-wallet-extensions.php:37
+#: includes/class-woo-wallet-extensions.php:89
+msgid "Extensions"
+msgstr "افزودنی ها"
+
+#: includes/class-woo-wallet-settings.php:230
+msgid "Enter transfer charge amount"
+msgstr "میزان کمیسیون انتقال را وارد نمایید"
+
+#: includes/class-woo-wallet-settings.php:229
+msgid "Transfer charge Amount"
+msgstr "مبلغ شارژ انتقالی"
+
+#: includes/class-woo-wallet-settings.php:218
+msgid "Transfer charge type"
+msgstr "نوع انتقال شارژ"
+
+#. translators: 1:cashback amount
+#: includes/class-woo-wallet-frontend.php:598
+msgid "Upon placing this order a cashback of %s will be credited to your wallet."
+msgstr "بعد از نهایی کردن این سفارش، مبلغ %s به عنوان هدیه خرید به کیف پول شما در سایت واریز خواهد شد."
+
+#: includes/marketplace/dokan/class-woo-wallet-dokan.php:242
+msgid "0.00"
+msgstr "0.00"
+
+#: includes/marketplace/dokan/class-woo-wallet-dokan.php:206
+msgid "Set product cashback options"
+msgstr "تنظیمات بازپرداخت نقدی محصول"
+
+#: includes/marketplace/dokan/class-woo-wallet-dokan.php:205
+msgid "Cashback Options"
+msgstr "تنظیمات بازپرداخت نقدی"
+
+#: includes/class-woo-wallet-settings.php:256
+msgid "Completed"
+msgstr "کامل شد"
+
+#: includes/class-woo-wallet-settings.php:255
+msgid "Processing"
+msgstr "در حال پردازش"
+
+#: includes/class-woo-wallet-settings.php:254
+msgid "On hold"
+msgstr "در انتظار"
+
+#: includes/class-woo-wallet-settings.php:253
+msgid "Pending payment"
+msgstr "در انتظار پرداخت"
+
+#: includes/class-woo-wallet-settings.php:248
+msgid "Select order status to process cashback"
+msgstr "وضعیت سفارش را برای پردازش بازپرداخت نقدی انتخاب کنید"
+
+#: includes/class-woo-wallet-settings.php:247
+msgid "Process cashback"
+msgstr "پردازش بازپرداخت"
+
+#: includes/class-woo-wallet-admin.php:492
+#: includes/class-woo-wallet-frontend.php:243
+msgid "Searching…"
+msgstr "در حال جستجو …"
+
+#. Description of the plugin
+#: woo-wallet.php
+msgid "The leading wallet plugin for WooCommerce with partial payment, refunds, cashbacks and what not!"
+msgstr "افزونه کیف پول پیشنهادی برای ووکامرس با پرداخت جزئی، بازپرداخت، هزینه های بازپرداخت و غیره!"
+
+#: includes/class-woo-wallet-admin.php:1114
+msgid "Wallet Balance"
+msgstr "موجودی کیف پول"
+
+#: includes/class-woo-wallet-admin.php:490
+#: includes/class-woo-wallet-frontend.php:242
+msgid "Please enter 3 or more characters"
+msgstr "لطفا 3 یا بیشتر از 3 کاراکتر وارد نمایید"
+
+#: includes/class-woo-wallet-admin.php:491
+#: includes/class-woo-wallet-frontend.php:240
+msgid "No results found"
+msgstr "هیچ نتیجه‌ای یافت نشد"
+
+#: includes/class-woo-wallet-frontend.php:239
+msgid "Please enter a valid email address"
+msgstr "لطفا یک آدرس ایمیل معتبر وارد نمائید"
+
+#: includes/class-woo-wallet-frontend.php:237
+msgid "Previous"
+msgstr "قبلی"
+
+#: includes/class-woo-wallet-frontend.php:236
+msgid "Next"
+msgstr "بعدی"
+
+#: includes/class-woo-wallet-frontend.php:235
+msgid "Last"
+msgstr "آخرین"
+
+#: includes/class-woo-wallet-frontend.php:234
+msgid "First"
+msgstr "اولین"
+
+#. translators: 1.start 2.end 3.total
+#: includes/class-woo-wallet-frontend.php:229
+msgid "Showing %1$1s to %2$2s of %3$3s entries"
+msgstr "نمایش %1$1s تا %2$2s از %3$3s ورودی"
+
+#. translators: menu length
+#: includes/class-woo-wallet-frontend.php:227
+msgid "Show %s entries"
+msgstr "نمایش %s ورودی"
+
+#: includes/class-woo-wallet-frontend.php:225
+msgid "No transactions available"
+msgstr "هیچ تراکنشی پیدا نشد"
+
+#: includes/class-woo-wallet-ajax.php:214
+#: includes/class-woo-wallet-ajax.php:280
+#: includes/class-woo-wallet-payment-method.php:181
+msgid "Wallet refund #"
+msgstr "بازپرداخت کیف پول #"
+
+#: includes/api/class-wc-rest-woo-wallet-controller.php:48
+#: includes/api/class-wc-rest-woo-wallet-controller.php:95
+#: includes/api/class-woo-wallet-rest-controller.php:49
+#: includes/api/class-woo-wallet-rest-controller.php:77
+msgid "Unique identifier for the resource."
+msgstr "شناسه منحصر به فرد برای منبع."
+
+#: templates/transfer.php:30
+msgid "(Email)"
+msgstr "(ایمیل)"
+
+#. translators: Order number
+#: includes/class-woo-wallet-wallet.php:235
+msgid "Cashback for #%s has been debited upon cancellation"
+msgstr "بازپرداخت نقدی برای #%s پس از لغو اعمال شد"
+
+#. translators: wallet amount
+#: includes/class-woo-wallet-wallet.php:225
+msgid "Wallet amount %s has been credited to customer upon cancellation"
+msgstr "مبلغ %s پس از لغو به کیف پول مشتری منتقل شد"
+
+#. translators: Order number
+#: includes/class-woo-wallet-wallet.php:223
+msgid "Your order with ID #%s has been cancelled and hence your wallet amount has been refunded!"
+msgstr "سفارش شما با شناسه #%s لغو شده است و از این رو مقدار کیف پول شما بازپرداخت شده است!"
+
+#. translators: wallet amount
+#: includes/class-woo-wallet-wallet.php:197
+msgid "%s paid through wallet"
+msgstr "%s پرداخت از طریق کیف پول"
+
+#: includes/class-woo-wallet-payment-method.php:68
+msgid "This controls the title which the user sees during checkout."
+msgstr "متن نمایشی هنگام پرداخت صورتحساب."
+
+#: includes/marketplace/wc-merketplace/class-woo-wallet-wcmp-gateway.php:80
+msgid "Commission received for commission id "
+msgstr "کمیسیون دریافت شد برای شناسه کمیسیون "
+
+#: includes/class-woo-wallet-wallet.php:150
+msgid "Wallet credit through cashback #"
+msgstr "اعتبار کیف پول از طریق بازپرداخت نقدی #"
+
+#: includes/class-woo-wallet-wallet.php:124
+msgid "Wallet credit through purchase #"
+msgstr "اعتبار کیف پول از طریق خرید #"
+
+#: includes/class-woo-wallet-settings.php:96
+msgid "Credit Options"
+msgstr "گزینه های اعتباری"
+
+#: includes/class-woo-wallet-payment-method.php:159
+#: includes/class-woo-wallet-wallet.php:194
+msgid "For order payment #"
+msgstr "برای پرداخت سفارش #"
+
+#. translators: 1: Login URL, 2:wallet amount
+#: includes/class-woo-wallet-frontend.php:601
+msgid "Please <a href=\"%1$s\">log in</a> to avail %2$s cashback from this order."
+msgstr "لطفاً <a href=\"%1$s\">وارد حساب کاربری شوید</a> تا از %2$s بازگشت نقدی حاصل از این سفارش بهره مند گردید."
+
+#. translators: 1: user_login, 2: user_email
+#: includes/class-woo-wallet-ajax.php:179
+#: includes/class-woo-wallet-ajax.php:337
+#: includes/class-woo-wallet-ajax.php:356
+msgctxt "user autocomplete result"
+msgid "%1$s (%2$s)"
+msgstr "%1$s (%2$s)"
+
+#: includes/class-woo-wallet-admin.php:471
+msgid "to customer wallet"
+msgstr "به کیف پول مشتری"
+
+#: includes/class-woo-wallet-admin.php:323
+msgid "Woo Wallet"
+msgstr "کیف پول ووکامرس"
+
+#: templates/transfer.php:46
+msgid "Proceed to Transfer"
+msgstr "ادامه برای انتقال"
+
+#: templates/transfer.php:41
+msgid "What's this for?"
+msgstr "این برای چیه؟"
+
+#: includes/class-woo-wallet-settings.php:205
+msgid "If checked user will be able to transfer fund to another user."
+msgstr "با این گزینه کاربر می‌تواند موجودی کیف پول خود را به کاربر دیگری منتقل کند."
+
+#: includes/class-woo-wallet-frontend.php:506
+msgid "Amount transferred successfully!"
+msgstr "مبلغ مورد نظر با موفقیت منتقل شد!"
+
+#: includes/class-woo-wallet-frontend.php:495
+msgid "Entered amount is greater than current wallet amount."
+msgstr "مبلغ وارد شده بیشتر از موجودی فعلی کیف پول است."
+
+#: includes/class-woo-wallet-admin.php:683
+#: includes/class-woo-wallet-frontend.php:456
+#: includes/class-woo-wallet-frontend.php:489
+msgid "Invalid user"
+msgstr "کاربر غیر معتبر"
+
+#: includes/class-woo-wallet-settings.php:204
+#: templates/wc-endpoint-wallet.php:34
+msgid "Wallet transfer"
+msgstr "انتقال موجودی کیف پول"
+
+#: templates/admin/edit-balance.php:66
+msgid "Current balance: "
+msgstr "موجودی فعلی: "
+
+#: templates/emails/plain/user-new-transaction.php:27
+#: templates/emails/plain/user-new-transaction.php:30
+#: templates/emails/user-new-transaction.php:30
+#: templates/emails/user-new-transaction.php:33
+msgid "Current wallet balance is"
+msgstr "موجودی فعلی کیف پول"
+
+#: templates/emails/plain/user-new-transaction.php:27
+#: templates/emails/user-new-transaction.php:30
+msgid "has been credited to your wallet."
+msgstr "به کیف پول شما واریز شده است."
+
+#: templates/emails/plain/user-new-transaction.php:27
+#: templates/emails/plain/user-new-transaction.php:30
+#: templates/emails/user-new-transaction.php:30
+#: templates/emails/user-new-transaction.php:33
+msgid "Thank you for using your wallet."
+msgstr "از اینکه از کیف پول خود استفاده می کنید متشکریم."
+
+#: includes/class-woo-wallet-settings.php:152
+msgid "The maximum amount needed for wallet top up"
+msgstr "حداکثر مبلغ مورد نیاز برای افزایش کیف پول را وارد کنید"
+
+#: includes/class-woo-wallet-settings.php:151
+msgid "Maximum Topup Amount"
+msgstr "حداکثر مبلغ شارژ"
+
+#: includes/class-woo-wallet-settings.php:145
+msgid "The minimum amount needed for wallet top up"
+msgstr "حداقل مبلغ مورد نیاز برای افزایش کیف پول را وارد کنید"
+
+#: includes/class-woo-wallet-settings.php:144
+msgid "Minimum Topup Amount"
+msgstr "حداقل مبلغ شارژ"
+
+#: includes/abstracts/abstract-woo-wallet-actions.php:82
+#: includes/actions/class-woo-wallet-action-sell-content.php:467
+#: includes/class-woo-wallet-frontend.php:431
+#: includes/class-woo-wallet-frontend.php:512
+msgid "Cheatin&#8217; huh?"
+msgstr "تقلب&#8217; آره؟"
+
+#. translators: 1. Minimum topup amount 2.Minimum topup amount
+#: includes/class-woo-wallet-frontend.php:425
+msgid "Wallet top up amount should be between %1$s and %2$s"
+msgstr "مقدار شارژ کیف پول باید بین %1$s و %2$s باشد"
+
+#. translators: Maximum topup amount
+#: includes/class-woo-wallet-frontend.php:418
+msgid "Wallet top up amount should be less than %s"
+msgstr "مبلغ افزایش کیف پول باید کمتر از %s باشد"
+
+#. translators: Minimum topup amount
+#: includes/class-woo-wallet-frontend.php:411
+msgid "The minimum amount needed for wallet top up is %s"
+msgstr "حداقل مبلغ مورد نیاز برای افزایش موجودی کیف پول %s است"
+
+#: includes/class-woo-wallet-admin.php:470
+#: includes/class-woo-wallet-admin.php:1159
+msgid "Refund"
+msgstr "بازپرداخت"
+
+#. translators: wallet amount
+#: templates/woo-wallet-partial-payment.php:45
+msgid "If checked %1$s will be debited from your wallet and %2$s will be paid through other payment method"
+msgstr "با انتخاب این گزینه مبلغ %1$s از کیف پول شما و مبلغ %2$s از روش های دیگر پرداخت خواهد شد"
+
+#. translators: wallet amount
+#: templates/woo-wallet-partial-payment.php:33
+msgid "%1$s will be debited from your wallet and %2$s will be paid through other payment method"
+msgstr "%1$s از کیف پول شما کسر می شود و %2$s از طریق روش های دیگر پرداخت می شود"
+
+#. translators: 1: wallet amount
+#: includes/class-woo-wallet-payment-method.php:131
+msgid "Your wallet balance is low. Please add %s to proceed with this transaction."
+msgstr "میزان موجودی کیف پول شما کم است. برای انجام این تراکنش لطفا میزان %s را به کیف پول خود اضافه کنید."
+
+#. translators: 1: wallet amount
+#: includes/class-woo-wallet-payment-method.php:131
+msgid "Payment error: "
+msgstr "خطای پرداخت: "
+
+#: includes/class-woo-wallet-settings.php:329
+msgid "If checked minimum cashback amount will be applied on product category cashback calculation."
+msgstr "اگر این گزینه فعال باشد، حداقل مقدار بازپرداخت نقدی برای محاسبه بازپرداخت نقدی دسته بندی محصول اعمال خواهد شد."
+
+#: includes/class-woo-wallet-settings.php:328
+msgid "Allow Minimum cashback"
+msgstr "حداقل بازپرداخت نقدی مجاز"
+
+#: includes/class-woo-wallet-settings.php:315
+msgid "Enter applicable minimum cart amount for cashback"
+msgstr "حداقل مبلغ سبد خرید را برای بازپرداخت نقدی وارد کنید"
+
+#: includes/class-woo-wallet-settings.php:314
+msgid "Minimum Cart Amount"
+msgstr "حداقل مبلغ سبد خرید"
+
+#: includes/class-woo-wallet-settings.php:286
+msgid "Product category wise"
+msgstr "دسته بندی محصول"
+
+#. translators: coupon code
+#: includes/class-woo-wallet-frontend.php:781
+msgid "Cashback: %s"
+msgstr "بازپرداخت نقدی: %s"
+
+#: includes/class-woo-wallet-frontend.php:764
+msgid "Coupon code applied successfully as cashback."
+msgstr "کوپن با موفقیت به صورت بازپرداخت نقدی اعمال شد."
+
+#: includes/class-woo-wallet-admin.php:1003
+msgid "Endpoint for the \"My account &rarr; My Wallet\" page."
+msgstr "نقطه پایانی برای صفحه \"حساب من &rarr; کیف پول من\"."
+
+#: includes/class-woo-wallet-admin.php:1016
+msgid "Endpoints are appended to your page URLs to handle specific actions on the accounts pages. They should be unique and can be left blank to disable the endpoint."
+msgstr "نقاط پایانی به ادرس های صفحه شما اضافه می شوند تا اقدامات خاصی را در صفحات حساب ها انجام دهند. آنها باید منحصر به فرد باشند و می توان آنها را برای غیرفعال کردن نقطه پایانی خالی گذاشت."
+
+#: includes/class-woo-wallet-admin.php:1014
+msgid "Wallet endpoints"
+msgstr "نقطه پایان کیف پول"
+
+#: includes/class-woo-wallet-settings.php:472
+msgid "Mini wallet display location"
+msgstr "مکان نمایش کیف پول کوچک"
+
+#: includes/class-woo-wallet-settings.php:322
+msgid "Enter maximum cashback amount"
+msgstr "حداکثر مبلغ بازپرداخت نقدی را وارد کنید"
+
+#: includes/class-woo-wallet-settings.php:321
+msgid "Maximum Cashback Amount"
+msgstr "حداکثر مبلغ بازپرداخت نقدی"
+
+#: includes/class-woo-wallet-admin.php:602
+msgid "Select payment type"
+msgstr "نوع پرداخت را انتخاب کنید"
+
+#: includes/class-woo-wallet-admin.php:579
+msgid "Enter Amount"
+msgstr "مبلغ مورد نظر را وارد کنید"
+
+#: includes/class-woo-wallet-wallet.php:168
+msgid "Wallet credit through cashback by applying coupon"
+msgstr "با استفاده از کوپن، اعتبار کیف پول را از طریق نقدی دریافت می کنید"
+
+#: includes/class-woo-wallet-frontend.php:711
+#: includes/class-woo-wallet-frontend.php:745
+msgid " Cashback"
+msgstr " بازپرداخت نقدی"
+
+#: includes/class-woo-wallet-admin.php:974
+msgid "Thanks :)"
+msgstr "سپاس :)"
+
+#. translators: Plugin name
+#: includes/class-woo-wallet-admin.php:972
+msgid "If you like %1$s please leave us a %2$s rating. A huge thanks in advance!"
+msgstr "اگر %1$s را دوست دارید، لطفاً یک رتبه %2$s برای ما بگذارید. پیشاپیش یک تشکر فراوان!"
+
+#: includes/class-woo-wallet-admin.php:939
+msgid "Check this box if the coupon should apply as cashback."
+msgstr "اگر کوپن باید به عنوان بازپرداخت نقدی اعمال شود، این کادر را علامت بزنید."
+
+#: includes/class-woo-wallet-admin.php:938
+msgid "Apply as cashback"
+msgstr "اعمال به عنوان بازپرداخت نقدی"
+
+#: includes/class-woo-wallet-settings.php:448
+msgid "Choose a tax class for rechargeable product. Tax classes are used to apply different tax rates specific to certain types of product."
+msgstr "یک کلاس مالیاتی برای محصول قابل شارژ را انتخاب کنید کلاس های مالیاتی برای اعمال نرخ های مختلف مالیاتی خاص برای نوع خاصی از محصول استفاده می شود."
+
+#: includes/class-woo-wallet-settings.php:444
+msgid "Rechargeable Product Tax class"
+msgstr "کلاس مالیات محصول قابل شارژ"
+
+#: includes/class-woo-wallet-settings.php:438
+msgctxt "Tax status"
+msgid "None"
+msgstr "هیچ‌کدام"
+
+#: includes/class-woo-wallet-settings.php:437
+msgid "Taxable"
+msgstr "مشمول مالیات"
+
+#: includes/class-woo-wallet-settings.php:434
+#: includes/class-woo-wallet-settings.php:445
+msgid "Define whether or not the rechargeable Product is taxable."
+msgstr "تعریف کنید که آیا محصول قابل شارژ مشمول مالیات است یا خیر."
+
+#: includes/class-woo-wallet-settings.php:433
+msgid "Rechargeable Product Tax status"
+msgstr "وضعیت مالیات محصول قابل شارژ"
+
+#: includes/class-woo-wallet-settings.php:199
+msgid "If a purchase requires more balance than you have in your wallet, then if checked the wallet balance will be deduct first and the rest of the amount will need to be paid."
+msgstr "اگر یک خرید نیاز به موجودی بیشتری نسبت به کیف پول شما دارد، در صورت بررسی، ابتدا موجودی کیف پول کسر می شود و مابقی مبلغ باید پرداخت شود."
+
+#: includes/class-woo-wallet-settings.php:198
+msgid "Auto deduct wallet balance for partial payment"
+msgstr "کسر خودکار موجودی کیف پول برای پرداخت جزئی"
+
+#: includes/class-woo-wallet-admin.php:535
+msgid "Search Users"
+msgstr "جست‌وجوی کاربران"
+
+#: includes/class-woo-wallet.php:265
+msgid "View Wallet settings"
+msgstr "نمایش تنظیمات کیف پول"
+
+#: includes/marketplace/wc-merketplace/class-woo-wallet-wcmp-gateway.php:47
+msgid "Invalid payment method"
+msgstr "روش پرداخت نامعتبر است"
+
+#: includes/marketplace/wc-merketplace/class-woo-wallet-wcmp-gateway.php:30
+#: includes/marketplace/wcfmmp/class-woo-wallet-wcfmmp-gateway.php:50
+msgid "New transaction has been initiated"
+msgstr "تراکنش جدید آغاز شده است"
+
+#. translators: 1: wallet amount
+#: includes/class-woo-wallet-payment-method.php:108
+msgid " | Current Balance: <strong>%s</strong>"
+msgstr " | موجودی فعلی: <strong>%s</strong>"
+
+#: templates/transactions.php:24 templates/wc-endpoint-wallet.php:39
+msgid "Transactions"
+msgstr "تراکنش ها"
+
+#: includes/class-woo-wallet-settings.php:114
+#: templates/wc-endpoint-wallet.php:29
+msgid "Wallet topup"
+msgstr "شارژ کیف پول"
+
+#: templates/wc-endpoint-wallet.php:164
+msgid "No transactions found"
+msgstr "هیچ تراکنشی پیدا نشد"
+
+#: includes/class-woo-wallet-widgets.php:55
+msgid "Add"
+msgstr "افزودن"
+
+#: includes/class-woo-wallet-widgets.php:54 templates/admin/edit-balance.php:29
+#: templates/topup.php:27 build/partial-payment/index.js:1
+msgid "Enter amount"
+msgstr "مقدار مورد نظر را وارد کنید"
+
+#: includes/class-woo-wallet-admin.php:174
+#: includes/class-woo-wallet-frontend.php:869 templates/mini-wallet.php:23
+msgid "Current wallet balance"
+msgstr "موجودی فعلی کیف پول"
+
+#: includes/admin/class-woo-wallet-balance-details.php:520
+#: includes/admin/class-woo-wallet-transaction-details.php:130
+#: includes/class-woo-wallet-admin.php:590 templates/admin/edit-balance.php:40
+msgid "Debit"
+msgstr "کسر مبلغ"
+
+#: templates/emails/plain/user-new-transaction.php:30
+#: templates/emails/user-new-transaction.php:33
+msgid "has been debited from your wallet."
+msgstr "از کیف پول شما برداشت شده است."
+
+#: includes/class-woo-wallet-admin.php:985
+msgid "Thank you for using TeraWallet."
+msgstr "از شما برای استفاده از TeraWallet سپاسگزاریم"
+
+#: includes/emails/class-woo-wallet-email-low-wallet-balance.php:157
+#: includes/emails/class-woo-wallet-email-new-transaction.php:166
+msgid "Choose which format of email to send."
+msgstr "انتخاب کنید چه نوع ساختاری برای ایمیل فرستاده شده استفاده شود."
+
+#: includes/emails/class-woo-wallet-email-low-wallet-balance.php:155
+#: includes/emails/class-woo-wallet-email-new-transaction.php:164
+msgid "Email type"
+msgstr "نوع ایمیل"
+
+#: includes/emails/class-woo-wallet-email-low-wallet-balance.php:146
+#: includes/emails/class-woo-wallet-email-new-transaction.php:155
+msgid "Email heading"
+msgstr "عنوان ایمیل"
+
+#. translators: %s: list of placeholders
+#: includes/emails/class-woo-wallet-email-low-wallet-balance.php:141
+#: includes/emails/class-woo-wallet-email-low-wallet-balance.php:150
+#: includes/emails/class-woo-wallet-email-new-transaction.php:150
+#: includes/emails/class-woo-wallet-email-new-transaction.php:159
+msgid "Available placeholders: %s"
+msgstr "متغیر‌های موجود: %s"
+
+#: includes/emails/class-woo-wallet-email-low-wallet-balance.php:137
+#: includes/emails/class-woo-wallet-email-new-transaction.php:146
+msgid "Subject"
+msgstr "موضوع"
+
+#: includes/emails/class-woo-wallet-email-low-wallet-balance.php:126
+#: includes/emails/class-woo-wallet-email-new-transaction.php:142
+msgid "Enable this email notification"
+msgstr "فعال سازی آگاه سازی از طریق ایمیل"
+
+#: includes/emails/class-woo-wallet-email-new-transaction.php:50
+msgid "Thank you for using wallet"
+msgstr "از شما برای استفاده از کیف پول سپاسگزاریم"
+
+#: includes/emails/class-woo-wallet-email-new-transaction.php:40
+msgid "Your {site_title} wallet transaction from {transaction_date}"
+msgstr "تراکنش کیف پول سایت {site_title} شما از {transaction_date}"
+
+#: includes/emails/class-woo-wallet-email-new-transaction.php:20
+msgid "New wallet transaction emails are sent to user when a wallet transaction received."
+msgstr "ایمیل های تراکنش کیف پول جدید با دریافت تراکنش کیف پول برای کاربر ارسال می شود."
+
+#: includes/emails/class-woo-wallet-email-new-transaction.php:19
+msgid "New wallet transaction"
+msgstr "تراکنش کیف پول جدید"
+
+#: includes/class-woo-wallet-settings.php:410
+msgid "Allow this gateway for recharge wallet"
+msgstr "این درگاه را برای شارژ کیف پول مجاز کنید"
+
+#: includes/class-woo-wallet-settings.php:382
+msgid "Enter gateway charge amount for "
+msgstr "ورود مبلغ شارژ درگاه برای "
+
+#: includes/class-woo-wallet-settings.php:377
+#: includes/class-woo-wallet-settings.php:404
+msgid "(no title)"
+msgstr "(بدون عنوان)"
+
+#: includes/class-woo-wallet-settings.php:219
+msgid "Select transfer charge type percentage or fixed"
+msgstr "نوع شارژ ثابت یا درصدی را جهت انتقال انتخاب نمایید"
+
+#: includes/class-woo-wallet-settings.php:177
+msgid "Select gateway charge type percentage or fixed"
+msgstr "نوع هزینه درگاه را به‌صورت درصد یا ثابت انتخاب نمایید."
+
+#: includes/class-woo-wallet-settings.php:176
+msgid "Charge type"
+msgstr "نوع شارژ"
+
+#: includes/class-woo-wallet-settings.php:171
+msgid "Charge customer when they add balance to their wallet?"
+msgstr "آیا هنگام افزودن موجودی به کیف پول، هزینه‌ای از مشتری گرفته می‌شود؟"
+
+#: includes/class-woo-wallet-settings.php:170
+msgid "Payment gateway charge"
+msgstr "شارژ درگاه پرداخت"
+
+#: includes/class-woo-wallet-settings.php:285
+msgid "Product wise"
+msgstr "محصول"
+
+#: includes/class-woo-wallet-settings.php:284
+msgid "Cart wise"
+msgstr "سبد خرید"
+
+#: includes/class-woo-wallet-settings.php:279
+msgid "Select Cashback Rule cart or product wise"
+msgstr "قانون بازپرداخت را بر اساس سبد خرید یا محصول انتخاب کنید"
+
+#: includes/class-woo-wallet-settings.php:278
+msgid "Cashback Rule"
+msgstr "قوانین بازپرداخت"
+
+#: includes/class-woo-wallet-settings.php:242
+msgid "Run cashback reward program on your store"
+msgstr "برنامه پاداش بازپرداخت را در فروشگاه خود اجرا کنید"
+
+#: includes/class-woo-wallet-settings.php:241
+msgid "Cashback Reward Program"
+msgstr "برنامه پاداش بازپرداخت"
+
+#: includes/class-woo-wallet-settings.php:121
+msgid "Rechargeable Product Title"
+msgstr "عنوان محصول قابل شارژ"
+
+#: includes/admin/class-woo-wallet-balance-details.php:519
+#: includes/admin/class-woo-wallet-transaction-details.php:130
+#: includes/class-woo-wallet-admin.php:589 templates/admin/edit-balance.php:39
+msgid "Credit"
+msgstr "افرایش مبلغ"
+
+#: includes/class-woo-wallet-settings.php:38
+#: includes/class-woo-wallet-settings.php:358 includes/class-woo-wallet.php:265
+msgid "Settings"
+msgstr "پیکربندی"
+
+#: includes/class-woo-wallet-settings-api.php:407
+#: includes/class-woo-wallet-settings-api.php:425
+msgid "Choose File"
+msgstr "انتخاب فایل"
+
+#: includes/class-woo-wallet-payment-method.php:82
+msgid "Instructions that will be added to the thank you page."
+msgstr "توضیحات در برگه تشکر، بعد از پرداخت."
+
+#: includes/class-woo-wallet-payment-method.php:80
+msgid "Instructions"
+msgstr "دستورالعمل‌ها"
+
+#: includes/class-woo-wallet-payment-method.php:76
+#: includes/class-woo-wallet-payment-method.php:83
+msgid "Pay with wallet."
+msgstr "پرداخت با کیف پول."
+
+#: includes/class-woo-wallet-payment-method.php:69
+msgid "Wallet payment"
+msgstr "پرداخت کیف پول"
+
+#: includes/class-woo-wallet-payment-method.php:75
+msgid "Payment method description that the customer will see on your checkout."
+msgstr "توضیحات پرداخت برای خریدار در هنگام انتخاب درگاه نمایش داده می‌شود."
+
+#: includes/class-woo-wallet-payment-method.php:66
+msgid "Title"
+msgstr "عنوان"
+
+#: includes/class-woo-wallet-payment-method.php:60
+msgid "Enable wallet payments"
+msgstr "فعال کردن پرداخت با کیف پول"
+
+#: includes/actions/class-woo-wallet-action-daily-visits.php:29
+#: includes/actions/class-woo-wallet-action-new-registration.php:30
+#: includes/actions/class-woo-wallet-action-product-review.php:35
+#: includes/actions/class-woo-wallet-action-referrals.php:38
+#: includes/actions/class-woo-wallet-action-sell-content.php:42
+#: includes/actions/class-woo-wallet-action-sell-content.php:334
+#: includes/class-woo-wallet-payment-method.php:59
+#: includes/emails/class-woo-wallet-email-low-wallet-balance.php:124
+#: includes/emails/class-woo-wallet-email-new-transaction.php:140
+msgid "Enable/Disable"
+msgstr "فعال/غیرفعال"
+
+#: includes/class-woo-wallet-payment-method.php:49
+msgid "Have your customers pay with wallet."
+msgstr "به مشتریان خود اجازه دهید تا با کیف پولشان پرداخت کنند."
+
+#: includes/class-woo-wallet-payment-method.php:48
+#: includes/marketplace/dokan/class-woo-wallet-dokan.php:99
+#: includes/marketplace/wc-merketplace/class-woo-wallet-wcmp.php:37
+#: includes/marketplace/wc-merketplace/class-woo-wallet-wcmp.php:42
+#: includes/marketplace/wcfmmp/class-woo-wallet-wcfmmp-gateway.php:24
+msgid "Wallet"
+msgstr "کیف پول"
+
+#: templates/woo-wallet-partial-payment.php:43
+#: templates/woo-wallet-partial-payment.php:47
+msgid "Pay by wallet"
+msgstr "پرداخت با کیف پول"
+
+#: includes/class-woo-wallet-frontend.php:319
+msgid "Logout"
+msgstr "خروج از سیستم"
+
+#: includes/class-woo-wallet-frontend.php:318
+msgid "Account details"
+msgstr "اطلاعات حساب كاربری"
+
+#: includes/class-woo-wallet-admin.php:1002
+#: includes/class-woo-wallet-admin.php:1102
+#: includes/class-woo-wallet-frontend.php:165
+#: includes/class-woo-wallet-frontend.php:317
+#: templates/wc-endpoint-wallet.php:83
+msgid "My Wallet"
+msgstr "کیف پول من"
+
+#: includes/class-woo-wallet-ajax.php:295
+#: includes/class-woo-wallet-payment-method.php:184
+msgid "Refund not credited to customer"
+msgstr "بازپرداخت به حساب مشتری واریز نمی شود"
+
+#: includes/class-woo-wallet-ajax.php:253
+msgid "Invalid refund amount"
+msgstr "مبلغ بازپرداخت نامعتبر است"
+
+#: includes/class-woo-wallet-frontend.php:648
+msgid "Via wallet"
+msgstr "با کیف پول"
+
+#: includes/class-woo-wallet-admin.php:831
+#: includes/class-woo-wallet-settings.php:308
+msgid "Enter cashback amount"
+msgstr "مبلغ بازپرداخت نقدی را وارد کنید"
+
+#: includes/class-woo-wallet-admin.php:830
+#: includes/class-woo-wallet-admin.php:887
+#: includes/class-woo-wallet-admin.php:1044
+#: includes/class-woo-wallet-admin.php:1069
+#: includes/class-woo-wallet-settings.php:307
+#: includes/marketplace/dokan/class-woo-wallet-dokan.php:233
+msgid "Cashback Amount"
+msgstr "مبلغ بازپرداخت نقدی"
+
+#: includes/class-woo-wallet-admin.php:819
+#: includes/class-woo-wallet-admin.php:871
+#: includes/class-woo-wallet-admin.php:1040
+#: includes/class-woo-wallet-admin.php:1064
+#: includes/class-woo-wallet-settings.php:181
+#: includes/class-woo-wallet-settings.php:223
+#: includes/class-woo-wallet-settings.php:301
+#: includes/marketplace/dokan/class-woo-wallet-dokan.php:224
+msgid "Fixed"
+msgstr "ثابت"
+
+#: includes/class-woo-wallet-admin.php:818
+#: includes/class-woo-wallet-admin.php:870
+#: includes/class-woo-wallet-admin.php:1039
+#: includes/class-woo-wallet-admin.php:1063
+#: includes/class-woo-wallet-settings.php:180
+#: includes/class-woo-wallet-settings.php:222
+#: includes/class-woo-wallet-settings.php:300
+#: includes/marketplace/dokan/class-woo-wallet-dokan.php:223
+msgid "Percentage"
+msgstr "درصدی"
+
+#: includes/class-woo-wallet-admin.php:816
+#: includes/class-woo-wallet-settings.php:297
+msgid "Select cashback type percentage or fixed"
+msgstr "نوع بازپرداخت نقدی درصدی یا ثابت را انتخاب کنید"
+
+#: includes/class-woo-wallet-admin.php:815
+#: includes/class-woo-wallet-admin.php:868
+#: includes/class-woo-wallet-admin.php:1037
+#: includes/class-woo-wallet-admin.php:1060
+#: includes/class-woo-wallet-settings.php:296
+#: includes/marketplace/dokan/class-woo-wallet-dokan.php:216
+msgid "Cashback type"
+msgstr "نوع بازپرداخت نقدی"
+
+#: includes/class-woo-wallet-admin.php:794
+#: includes/class-woo-wallet-admin.php:919
+msgid "Cashback"
+msgstr "بازپرداخت نقدی"
+
+#: includes/class-woo-wallet-admin.php:688
+msgid "Please enter amount"
+msgstr "لطفا مبلغ مورد نظر را وارد کنید"
+
+#: includes/class-woo-wallet-admin.php:632
+msgid "Transaction details"
+msgstr "جزئیات تراکنش ها"
+
+#: includes/class-woo-wallet-admin.php:610
+msgid "Enter Description"
+msgstr "توضیحات خود را وارد کنید"
+
+#: includes/actions/class-woo-wallet-action-daily-visits.php:51
+#: includes/actions/class-woo-wallet-action-new-registration.php:43
+#: includes/actions/class-woo-wallet-action-product-review.php:48
+#: includes/actions/class-woo-wallet-action-referrals.php:73
+#: includes/actions/class-woo-wallet-action-referrals.php:117
+#: includes/admin/class-woo-wallet-balance-details.php:236
+#: includes/class-woo-wallet-admin.php:386
+#: includes/class-woo-wallet-admin.php:607
+#: includes/class-woo-wallet-payment-method.php:73
+#: templates/admin/edit-balance.php:53 templates/wc-endpoint-wallet.php:143
+msgid "Description"
+msgstr "توضیحات"
+
+#: includes/class-woo-wallet-admin.php:568
+#: includes/class-woo-wallet-admin.php:635
+msgid "Current wallet balance: "
+msgstr "موجودی فعلی کیف پول: "
+
+#: includes/class-woo-wallet-admin.php:530
+msgid "Users wallet details"
+msgstr "جزییات کیف پول کاربر"
+
+#: includes/admin/class-woo-wallet-transaction-details.php:48
+#: includes/class-woo-wallet-frontend.php:190
+#: includes/export/class-terawallet-csv-exporter.php:100
+#: templates/wc-endpoint-wallet.php:142
+msgid "Date"
+msgstr "تاریخ"
+
+#: includes/admin/class-woo-wallet-transaction-details.php:46
+#: includes/class-woo-wallet-frontend.php:195
+#: includes/export/class-terawallet-csv-exporter.php:98
+msgid "Details"
+msgstr "جزئيات"
+
+#. translators: WooCommerce currency
+#: includes/actions/class-woo-wallet-action-daily-visits.php:35
+#: includes/actions/class-woo-wallet-action-new-registration.php:36
+#: includes/actions/class-woo-wallet-action-product-review.php:41
+#: includes/actions/class-woo-wallet-action-referrals.php:50
+#: includes/actions/class-woo-wallet-action-referrals.php:86
+#: includes/admin/class-woo-wallet-balance-details.php:235
+#: includes/admin/class-woo-wallet-transaction-details.php:45
+#: includes/class-woo-wallet-admin.php:576
+#: includes/class-woo-wallet-frontend.php:200
+#: includes/export/class-terawallet-csv-exporter.php:97
+#: includes/export/class-terawallet-csv-exporter.php:106
+#: templates/transfer.php:37 templates/wc-endpoint-wallet.php:144
+msgid "Amount"
+msgstr "مبلغ"
+
+#: includes/admin/class-woo-wallet-transaction-details.php:44
+#: includes/class-woo-wallet-admin.php:583
+#: includes/export/class-terawallet-csv-exporter.php:95
+#: templates/admin/edit-balance.php:33
+msgid "Type"
+msgstr "نوع"
+
+#: includes/class-woo-wallet-admin.php:325
+msgid "Actions"
+msgstr "فعالیت‌ها"
+
+#: includes/admin/class-woo-wallet-balance-details.php:43
+msgid "Remaining balance"
+msgstr "موجودی باقی مانده"
+
+#: includes/admin/class-woo-wallet-balance-details.php:39
+#: includes/export/class-terawallet-csv-exporter.php:94
+#: includes/export/class-terawallet-csv-exporter.php:105
+msgid "Email"
+msgstr "ایمیل"
+
+#: includes/admin/class-woo-wallet-transaction-details.php:43
+msgid "Name"
+msgstr "اسم"
+
+#: includes/admin/class-woo-wallet-balance-details.php:38
+msgid "Username"
+msgstr "نام کاربری"
+
+#: includes/admin/class-woo-wallet-balance-details.php:45
+#: includes/admin/class-woo-wallet-transaction-details.php:49
+#: includes/export/class-terawallet-csv-exporter.php:92
+msgid "ID"
+msgstr "شناسه"

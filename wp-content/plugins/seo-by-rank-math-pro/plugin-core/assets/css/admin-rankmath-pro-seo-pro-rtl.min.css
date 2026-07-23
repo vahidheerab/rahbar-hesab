@@ -1,0 +1,20 @@
+.rank-math-editor>.components-tab-panel__tabs{-webkit-box-pack:right;-ms-flex-pack:right;justify-content:right}.rank-math-sidebar-panel .notice,.rank-math-sidebar-panel div.error,.rank-math-sidebar-panel div.updated,.rank-math-modal-overlay .notice,.rank-math-modal-overlay div.error,.rank-math-modal-overlay div.updated{border-right-width:4px;border-left-width:0}.rank-math-sidebar-panel .notice-info,.rank-math-modal-overlay .notice-info{border-right-color:#00a0d2;border-left-color:unset}.rank-math-result-tables.rank-math-box .status-icon{left:0;right:auto}.rank-math-seo-analysis-wrap header h2 .rank-math-view-issues{float:left;margin-top:-1.3rem}.rank-math-seo-analysis-wrap header h2 .rank-math-print-results{float:left;margin-left:10px;margin-right:0}.cmb2-id-redirection-category .manage-redirection-categories-link{margin-right:20px;margin-left:0}.rank-math-list-icon li i{float:right;margin-left:15px;margin-right:0}.rank-math-box header .button i{margin-right:0;margin-left:5px}.rank-math-box-tabs>a{float:right;border-left:1px solid #b5bfc9;border-right:0 solid #b5bfc9}.rank-math-box-tabs>a:first-child{border-radius:0 6px 0 0}#rank-math-schema-item .rank-math-schema-name i{margin-right:0;margin-left:8px}.rank-math-schema-info{left:20px;right:auto}.rank-math-pretty-json form .structured-data-copy{margin-left:5px;margin-right:10px}.schema-builder-save-as button.is-secondary{margin-left:10px;margin-right:0}.rank-math-pretty-json form button.is-small:first-of-type i{margin-left:3px;margin-right:0}[id^='cmb2-metabox-rank'] input[type=checkbox]{margin:0 0 0 0}.css-qy3gpb,.rank-math-editor-social .components-tab-panel__tabs button:not(.is-secondary):not(.is-primary):not(.is-tertiary):not(.is-link):not(.is-secondary):not(.is-primary):not(.is-tertiary):not(.is-link).is-active,.rank-math-editor-social .components-tab-panel__tabs button:not(.is-secondary):not(.is-primary):not(.is-tertiary):not(.is-link):not(.is-secondary):not(.is-primary):not(.is-tertiary):not(.is-link):focus{font-family:inherit}.rank-math-analytics .rank-math-keywords-overview .rank-math-tooltip{left:10px;right:auto}.module-listing .rank-math-box.rank-math-unlock-pro-box ul li:before{margin-left:10px;margin-right:0!important}.module-listing .rank-math-box.rank-math-unlock-pro-box ul{text-align:right!important}.module-listing .rank-math-box header{padding-left:20px;padding-right:0!important}
+.rank-math-variables-dropdown li:after {
+    left: 10px;
+right:auto;
+}
+a.rank-math-variables-button.button-secondary {
+    right: 5px;
+}
+.cmb2-wrap input:not([type=hidden])+.button-secondary, .cmb2-wrap input:not([type=hidden])+input, .cmb2-wrap input:not([type=hidden])+select {
+    margin-left: 20px;
+margin-right: 0px;
+}
+.rank-math-tabs .rank-math-tab .rm-icon {
+margin-left: 0px;
+margin-right: 7px;
+}
+.rank-math-analyzer-header .analytics-search:after {
+right:atuo;
+left: 10px;
+}

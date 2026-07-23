@@ -1,0 +1,2058 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: لاگین ایکس\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-09-19 13:24+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: \n"
+"Language: \n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Loco https://localise.biz/\n"
+"X-Loco-Version: 2.6.11; wp-6.6.2\n"
+"X-Domain: loginx"
+
+#: templates/forms/register.php:186
+#, php-format
+msgid "%1$sقوانین و شرایط استفاده از سایت%2$s را خوانده و می‌پذیرم."
+msgstr ""
+
+#: api/search-pages.php:38 plugin/admin/settings.php:509
+#: plugin/admin/settings.php:557 plugin/admin/settings.php:605
+#: plugin/admin/settings.php:653
+#, php-format
+msgid "( شناسه: %s )"
+msgstr ""
+
+#: api/auth.php:1317
+#, php-format
+msgid "[%s] بازیابی رمز عبور"
+msgstr ""
+
+#: api/auth.php:1351
+#, php-format
+msgid "[%s] تائید آدرس ایمیل"
+msgstr ""
+
+#: api/auth.php:63 api/phone.php:59
+msgid "API_KEY ارسال شده معتبر نیست."
+msgstr ""
+
+#. URI of the plugin
+msgid "https://loginx.ir"
+msgstr ""
+
+#. Author URI of the plugin
+msgid "https://www.zarinmaster.com/product/loginx-wordpress-plugin/"
+msgstr ""
+
+#. Description of the plugin
+msgid ""
+"LoginX قدرتمند ترین افزونه ورود و عضویت شماره موبایل در وردپرس که بصورت "
+"رایگان و با عشق فراوان تقدیم جامعه وب فارسی میشود."
+msgstr ""
+
+#: plugin/config.php:25 plugin/config.php:44
+msgid "آدرس IP کاربر"
+msgstr ""
+
+#: plugin/config.php:27 plugin/config.php:46
+msgid "آدرس سایت"
+msgstr ""
+
+#: templates/forms/otp.php:42 templates/forms/password-set.php:42
+#: templates/forms/password.php:41
+#, php-format
+msgid ""
+"آیا شماره موبایل %s اشتباه وارد شده است؟ ویرایش شماره موبایل دارای محدودیت "
+"است، با اینحال اگر مطمئن هستید میتوانید ادامه دهید."
+msgstr ""
+
+#: plugin/admin/settings.php:240
+msgid "اجبار کاربر برای ثبت رمز عبور جدید بعد از ورود با رمز عبور یکبار مصرف"
+msgstr ""
+
+#: plugin/admin/settings.php:951
+msgid "اجبار کاربران برای ورود به حساب کاربری در صفحه تسویه حساب ووکامرس"
+msgstr ""
+
+#: plugin/admin/settings.php:768
+msgid "اجبار کاربران قدیمی برای ثبت شماره موبایل"
+msgstr ""
+
+#: templates/forms/register.php:112 templates/forms/register.php:140
+msgid "اختیاری"
+msgstr ""
+
+#: api/auth.php:926 api/phone.php:451 elementor/preview/login-form.php:12
+#: elementor/preview/login-form.php:21 elementor/preview/login-form.php:30
+#: templates/forms/password.php:74 templates/forms/userpass.php:53
+msgid "ادامه"
+msgstr ""
+
+#: plugin/admin/settings.php:215
+msgid "ارسال ایمیل تاییدیه برای کاربر"
+msgstr ""
+
+#: templates/forms/otp.php:76
+msgid "ارسال دوباره کد فعالسازی"
+msgstr ""
+
+#: platform/admin/settings.php:205 platform/admin/settings.php:375
+msgid "ارسال عادی"
+msgstr ""
+
+#: platform/admin/settings.php:212 platform/admin/settings.php:382
+msgid "ارسال پترن"
+msgstr ""
+
+#: platform/admin/settings.php:323 platform/admin/settings.php:493
+msgid "ارسال پیامک تست"
+msgstr ""
+
+#: plugin/admin/settings.php:796
+msgid "ارسال کدفعالسازی به شماره موبایل بجای ایمیل درصورت موجود بودن"
+msgstr ""
+
+#: plugin/admin/settings.php:1062
+msgid ""
+"از تنظیمات لاگین‌ایکس فایل پشتیبان تهیه کنید و آن را در این سایت یا سایت‌های "
+"دیگر درون ریزی کنید."
+msgstr ""
+
+#: elementor/widgets/login-form.php:749
+msgid "استایل جدا ساده"
+msgstr ""
+
+#: elementor/widgets/login-form.php:683
+msgid "استایل جدا کننده متنی"
+msgstr ""
+
+#: elementor/widgets/login-form.php:421
+msgid "استایل دکمه ارسال"
+msgstr ""
+
+#: elementor/widgets/login-form.php:1069 elementor/widgets/login-form.php:1204
+msgid "استایل دکمه ویرایش"
+msgstr ""
+
+#: elementor/widgets/login-form.php:552
+msgid "استایل دکمه پیشفرض"
+msgstr ""
+
+#: elementor/widgets/login-form.php:332
+msgid "استایل دکمه‌های جانبی"
+msgstr ""
+
+#: elementor/widgets/login-form.php:1134 elementor/widgets/login-form.php:1242
+msgid "استایل شماره موبایل"
+msgstr ""
+
+#: elementor/widgets/login-form.php:159
+msgid "استایل عنوان فیلد (Label)"
+msgstr ""
+
+#: elementor/widgets/login-form.php:212
+msgid "استایل فیلد متنی"
+msgstr ""
+
+#: plugin/admin/settings.php:690
+msgid "استفاده از فونت قالب"
+msgstr ""
+
+#: plugin/admin/settings.php:693
+msgid "استفاده از فونت لاگین‌ایکس"
+msgstr ""
+
+#: plugin/config.php:41
+msgid "اسم کاربر"
+msgstr ""
+
+#: plugin/admin/settings.php:465 plugin/admin/settings.php:480
+msgid "اعداد تصادفی"
+msgstr ""
+
+#: plugin/admin/settings.php:441
+msgid "اعمال محدودیت در تعداد مجاز تغییر شماره موبایل"
+msgstr ""
+
+#: plugin/admin/settings.php:1030
+msgid "افزودن کلید متا جدید"
+msgstr ""
+
+#: plugin/admin/settings.php:972
+msgid "افزونه دیحیتس (digits)"
+msgstr ""
+
+#: plugin/admin/settings.php:937
+msgid "افزونه ووکامرس"
+msgstr ""
+
+#: plugin/admin/settings.php:724
+msgid "افکت پس زمینه"
+msgstr ""
+
+#: templates/forms/register.php:71 templates/forms/register.php:83
+#: templates/forms/register.php:111 templates/forms/register.php:139
+msgid "الزامی"
+msgstr ""
+
+#: api/auth.php:662
+msgid "امکان ارسال رمز عبور یکبار مصرف وجود ندارد."
+msgstr ""
+
+#: api/auth.php:311
+msgid "امکان بازیابی رمز عبور وجود ندارد."
+msgstr ""
+
+#: plugin/admin/settings.php:432
+msgid "امکان تغییر شماره موبایل توسط کاربران"
+msgstr ""
+
+#: api/phone.php:430
+msgid "امکان تغییر شماره موبایل وجود ندارد ..."
+msgstr ""
+
+#: api/phone.php:139 api/phone.php:147
+msgid "امکان تغییر شماره موبایل وجود ندارد."
+msgstr ""
+
+#: api/phone.php:201
+msgid ""
+"امکان ثبت شماره موبایل وارد شده وجود ندارد، لطفا شماره موبایل دیگری وارد "
+"کنید."
+msgstr ""
+
+#: api/auth.php:305
+msgid "امکان ورود با اطلاعات وارد شده وجود ندارد."
+msgstr ""
+
+#: plugin/admin/settings.php:231
+msgid "امکان ورود با رمز عبور یکبار مصرف"
+msgstr ""
+
+#: api/auth.php:256 api/auth.php:941
+msgid "امکان ورود با نام کاربری و رمز عبور وجود ندارد."
+msgstr ""
+
+#: plugin/admin/settings.php:777
+msgid "امکان ورود با نام کاربری/ایمیل و رمز عبور"
+msgstr ""
+
+#: plugin/admin/settings.php:673
+msgid "انتخاب از گالری"
+msgstr ""
+
+#: platform/admin/settings.php:48 platform/admin/settings.php:89
+msgid "انتخاب سامانه"
+msgstr ""
+
+#: platform/admin/settings.php:85
+msgid ""
+"انتخاب سامانه پیامک پشتیبان الزامی نیست، اما اگر انتخاب کنید فقط زمانی کار "
+"میکند که پیامک از طریق سامانه اصلی ارسال نشود."
+msgstr ""
+
+#: plugin/admin/settings.php:904
+msgid "انتخاب نقش‌های دلخواه"
+msgstr ""
+
+#: plugin/admin/settings.php:520 plugin/admin/settings.php:538
+#: plugin/admin/settings.php:568 plugin/admin/settings.php:586
+#: plugin/admin/settings.php:616 plugin/admin/settings.php:634
+msgid "انتخاب و درون ریزی طرح آماده"
+msgstr ""
+
+#: platform/admin/settings.php:51
+msgid "انتخاب کنید ..."
+msgstr ""
+
+#: plugin/admin/settings.php:923
+msgid "انتقال به"
+msgstr ""
+
+#: plugin/admin/settings.php:323
+msgid "انتقال پس از خروج"
+msgstr ""
+
+#: plugin/admin/settings.php:314
+msgid "انتقال پیشفرض پس از ورود"
+msgstr ""
+
+#: plugin/admin/settings.php:308
+msgid "انتقال کاربر"
+msgstr ""
+
+#: elementor/widgets/login-form.php:197 elementor/widgets/login-form.php:406
+#: elementor/widgets/login-form.php:806 elementor/widgets/login-form.php:864
+#: plugin/admin/settings.php:735
+msgid "انحنای کادر"
+msgstr ""
+
+#: elementor/widgets/login-form.php:1336
+msgid "انحنای کادر شمارنده"
+msgstr ""
+
+#: elementor/widgets/login-form.php:356 elementor/widgets/login-form.php:1114
+msgid "اندازه آیکون"
+msgstr ""
+
+#: elementor/widgets/login-form.php:1298
+msgid "اندازه شمارنده"
+msgstr ""
+
+#: elementor/widgets/login-form.php:1180
+msgid "اندازه پرچم کشور"
+msgstr ""
+
+#: plugin/admin/settings.php:1097 templates/forms/otp.php:42
+#: templates/forms/password-set.php:42 templates/forms/password.php:41
+#: templates/forms/password.php:74
+msgid "انصراف"
+msgstr ""
+
+#: templates/forms/userpass.php:53
+msgid "انصرف"
+msgstr ""
+
+#: plugin/admin/settings.php:85
+msgid ""
+"اگر بروزرسانی جدیدی برای افزونه موجود باشد به شما اطلاع رسانی میشود و امکان "
+"آپدیت مستقیم از هسته وردپرس را برای شما فراهم میکند."
+msgstr ""
+
+#: templates/forms/register.php:110
+msgid "ایمیل"
+msgstr ""
+
+#: api/auth.php:775
+msgid "ایمیل وارد شده صحیح نمی‌باشد."
+msgstr ""
+
+#: api/auth.php:795
+msgid "ایمیل وارد شده قبلا به ثبت رسیده است لطفا ایمیل دیگری وارد کنید."
+msgstr ""
+
+#: activation.php:60
+msgid ""
+"این برگه قوانین و شرایط استفاده از سایت شماست که بصورت خودکار توسط افزونه "
+"لاگین‌ایکس ایجاد شده است. لطفا قوانین و شرایط استفاده سایت خود را از قسمت "
+"ویرایش برگه قوانین وارد کنید."
+msgstr ""
+
+#: plugin/admin/settings.php:310
+msgid ""
+"این تنظیمات برای زمانی کاربرد دارد که آدرسی برای انتقال وجود نداشته باشد."
+msgstr ""
+
+#: elementor/widgets/login-form.php:61
+msgid ""
+"این فقط یک پیش‌نمایش از طرح نهایی در محیط طراحی المنتور است لذا در خروجی "
+"بصورت هوشمدانه فرم مناسب نمایش داده میشود."
+msgstr ""
+
+#: plugin/admin/settings.php:832
+msgid ""
+"این محدودیت روی تعداد تلاش‌های ناموفق: رمز عبور اشتباه، کد فعالسازی اشتباه، "
+"تلاش برای ورود به شماره موبایل‌های مختلف و ... اعمال میشود."
+msgstr ""
+
+#: plugin/config.php:36
+msgid "این پیامک پس از ثبت‌نام کاربر بصورت خودکار ارسال میگردد."
+msgstr ""
+
+#: plugin/admin/settings.php:243
+msgid ""
+"این گزینه کاربر را مجبور میکند تا اگر رمز عبور خود را فراموش کرده بود و با "
+"احراز هویت پیامکی وارد شد، بلافاصله پس از ورود رمز عبور جدید ثبت کند تا در "
+"ورودهای آینده از آن استفاده کند."
+msgstr ""
+
+#: plugin/admin/settings.php:750
+#, php-format
+msgid ""
+"با تعریف کلاس %s روی عنصر دلخواه خود، میتوانید عمل بستن پاپ آپ را انجام دهید."
+msgstr ""
+
+#: plugin/admin/settings.php:790
+msgid ""
+"با درخواست کاربر، جهت احراز هویت یک رمز عبور یکبار مصرف (OTP) به ایمیل کاربر "
+"ارسال میگردد که با وارد کردن آن میتواند رمز عبور جدیدی ثبت نماید."
+msgstr ""
+
+#: plugin/admin/settings.php:890
+msgid ""
+"با فعالسازی این گزینه، تمامی لینک‌های استاندارد ورود، فراموشی رمز عبور و "
+"ثبت‌نام، تغییر خواهند کرد، دقت داشته باشید لینک‌های جدید برای شماره موبایل "
+"مناسب هستند."
+msgstr ""
+
+#: plugin/admin/settings.php:954
+msgid ""
+"با فعالسازی این گزینه، دیگر کاربران میهمان امکان ثبت سفارش نخواهند داشت، قبل "
+"از ثبت نهایی سفارش، فرم ورود نمایش داده میشود."
+msgstr ""
+
+#: templates/forms/userpass.php:56
+msgid "بازیابی رمز عبور"
+msgstr ""
+
+#: templates/forms/otp.php:74
+msgid "برای ارسال مجدد کدفعالسازی مطمئن هستید؟"
+msgstr ""
+
+#: plugin/admin/settings.php:541 plugin/admin/settings.php:589
+#: plugin/admin/settings.php:637
+msgid ""
+"برای استفاده از طرح های آماده لازم است افزونه المنتور را نصب و فعال کنید."
+msgstr ""
+
+#: api/phone.php:441 elementor/preview/login-form.php:20
+msgid "برای استفاده از وبسایت لازم است شماره موبایل خود را ثبت نمائید"
+msgstr ""
+
+#: plugin/admin/settings.php:499
+msgid "برای ایجاد صفحات مورد نیاز، برگه‌های دلخواه را تنظیم کنید."
+msgstr ""
+
+#: api/phone.php:437 elementor/preview/login-form.php:29
+msgid ""
+"برای تغییر شماره موبایل فعلی خود، ابتدا شماره موبایل جدید خود را وارد کنید "
+"سپس در مرحله بعد با وارد کردن کدفعالسازی، شماره موبایل جدید شما جایگزین "
+"شماره موبایل فعلی خواهد شد."
+msgstr ""
+
+#: api/auth.php:739
+msgid "برای ثبت‌نام لازم است قوانین را بپذیرید."
+msgstr ""
+
+#: plugin/admin/settings.php:856
+msgid "برای حذف لیست سیاه مطمئن هستید؟"
+msgstr ""
+
+#: plugin/admin/settings.php:1078
+msgid "برای درون ریزی تنظیمات مطمئن هستید؟"
+msgstr ""
+
+#: api/designs.php:58
+msgid "برای درون ریزی لازم است افزونه المنتور را نصب و فعال نمائید."
+msgstr ""
+
+#: api.php:85
+msgid "برای دسترسی به این قسمت نیازمند دسترسی مدیرکل هستید."
+msgstr ""
+
+#: api/auth.php:946 elementor/preview/login-form.php:38
+msgid "برای ورود لطفا نام‌کاربری یا ایمیل و رمز عبور خود را وارد کنید"
+msgstr ""
+
+#: api/auth.php:925 elementor/preview/login-form.php:11
+msgid "برای ورود یا عضویت در سایت لطفا شماره موبایل خود را وارد کنید"
+msgstr ""
+
+#: plugin/admin/settings.php:759
+msgid ""
+"برای کاربرانی که هنوز شماره موبایل خود را ثبت نکرده‌اند تصمیم گیری کنید."
+msgstr ""
+
+#: plugin/admin/settings.php:358
+msgid "برخی کشورهای خاص"
+msgstr ""
+
+#: plugin/admin/settings.php:81
+msgid "بررسی بروزرسانی‌ها و اطلاع رسانی از پیشخوان"
+msgstr ""
+
+#: api/auth.php:211 api/auth.php:377 api/auth.php:675
+#: elementor/preview/login-form.php:47
+msgid "بررسی و ادامه"
+msgstr ""
+
+#: api/phone.php:219
+msgid "بررسی و ثبت شماره موبایل"
+msgstr ""
+
+#: plugin/admin/settings.php:76
+msgid "بروزرسانی افزونه"
+msgstr ""
+
+#: plugin/admin/settings.php:598
+msgid "برگه ثبت یا تغییر شماره موبایل"
+msgstr ""
+
+#: plugin/admin/settings.php:646
+msgid "برگه قوانین و شرایط استفاده"
+msgstr ""
+
+#: plugin/admin/settings.php:502
+msgid "برگه ورود و عضویت"
+msgstr ""
+
+#: plugin/admin/settings.php:550
+msgid "برگه پاپ‌آپ ورود و عضویت"
+msgstr ""
+
+#: plugin/admin/settings.php:35 plugin/admin/settings.php:498
+msgid "برگه‌ها"
+msgstr ""
+
+#: templates/popup.php:31 platform/admin/settings.php:330
+#: platform/admin/settings.php:500 plugin/admin/settings.php:1091
+msgid "بستن"
+msgstr ""
+
+#: plugin/admin/user-fields.php:34
+msgid ""
+"بصورت پیشفرض امکان تغییر نام کاربری وجود ندارد اما لاگین ایکس به شما این "
+"امکان را میدهد نام کاربری را تغییر دهید. درصورتی که نام کاربری تکراری باشد، "
+"تغییر نخواهد کرد."
+msgstr ""
+
+#: templates/forms/otp.php:74
+msgid "بله"
+msgstr ""
+
+#: plugin/frontend.php:39
+msgid "تائید آدرس ایمیل"
+msgstr ""
+
+#: elementor/widgets/login-form.php:1283
+msgid "تایمر"
+msgstr ""
+
+#: elementor/widgets/login-form.php:1318
+msgid "تایپوگرافی شمارنده"
+msgstr ""
+
+#: elementor/widgets/login-form.php:1327
+msgid "تایپوگرافی متن"
+msgstr ""
+
+#: platform/admin/settings.php:317 platform/admin/settings.php:487
+#, php-format
+msgid "تست ارسال %s"
+msgstr ""
+
+#: plugin/admin/settings.php:254
+msgid "تعداد ارقام کد فعالسازی"
+msgstr ""
+
+#: api/auth.php:587 api/phone.php:388
+msgid "تعداد درخواست شما بیش از حد مجاز است"
+msgstr ""
+
+#: api/auth.php:1148 api/phone.php:652
+msgid ""
+"تعداد درخواست‌های شما بیش از حد مجاز است، لطفا کمی صبر کنید و بعد اقدام "
+"نمائید."
+msgstr ""
+
+#: api/sms-config.php:27
+msgid "تعداد متغیرهای ارسالی نا معتبر است."
+msgstr ""
+
+#: plugin/admin/settings.php:451
+msgid "تعداد مجاز تغییر شماره موبایل"
+msgstr ""
+
+#: templates/forms/register.php:138
+msgid "تعریف رمز عبور"
+msgstr ""
+
+#: plugin/admin/settings.php:412
+msgid ""
+"تعریف رمز عبور به کاربران این امکان را میدهد که بجای انتظار برای دریافت کد "
+"فعالسازی مستقیما با وارد کردن آن وارد حساب کاربری خود شوند."
+msgstr ""
+
+#: plugin/admin/settings.php:170
+msgid ""
+"تعیین میکند وقتی کاربر وارد برگه ورود شد، کدام فرم را بصورت پیشفرض مشاهده "
+"کند."
+msgstr ""
+
+#: api/phone.php:436 elementor/preview/login-form.php:28
+#: elementor/widgets/login-form.php:51 plugin/admin/settings.php:427
+msgid "تغییر شماره موبایل"
+msgstr ""
+
+#: plugin/admin/settings.php:887
+msgid "تغییر لینک ورود، فراموشی رمز عبور و ثبت‌نام پیشفرض وردپرس به لاگین‌ایکس"
+msgstr ""
+
+#: plugin/admin/user-fields.php:28
+msgid "تغییر نام کاربری"
+msgstr ""
+
+#: api/gateway-config.php:70 api/save-settings.php:219 api/sms-config.php:82
+msgid "تغییرات با موفقیت ذخیره شد."
+msgstr ""
+
+#: plugin/admin/settings.php:356
+msgid "تمام کشورها"
+msgstr ""
+
+#: plugin/admin/settings.php:357
+msgid "تمام کشورها، غیر از ..."
+msgstr ""
+
+#: plugin/admin/settings.php:1009
+msgid ""
+"تمامی سیستم‌های لاگین وردپرس، از کلید متا برای ذخیره شماره موبایل کاربران "
+"استفاده میکنند، شما با معرفی این کلیدها به افزونه لاگین ایکس میتوانید "
+"سازگاری ایجاد کنید."
+msgstr ""
+
+#: plugin/admin/dashboard-widget.php:16 plugin/admin/settings.php:763
+msgid "تنظیمات"
+msgstr ""
+
+#: platform/admin.php:28 platform/admin.php:29 platform/admin/settings.php:28
+#: platform/admin/settings.php:185
+msgid "تنظیمات سامانه"
+msgstr ""
+
+#: plugin/admin/settings.php:25
+msgid "تنظیمات لاگین ایکس"
+msgstr ""
+
+#: plugin/admin/settings.php:702
+msgid "تنظیمات پاپ آپ ورود"
+msgstr ""
+
+#: platform/admin.php:17 platform/admin.php:18 platform/admin/settings.php:23
+#: plugin/admin/settings.php:47
+msgid "تنظیمات پیامک"
+msgstr ""
+
+#: platform/admin.php:43
+#, php-format
+msgid "تنظیمات پیامک: %s"
+msgstr ""
+
+#: plugin/admin/settings.php:332
+msgid "تنظیمات کشور"
+msgstr ""
+
+#: plugin/admin/settings.php:1095
+msgid ""
+"توجه داشته باشید که طرح فعلی شما از بین خواهد رفت و طرح جدید جایگزین آن "
+"خواهد شد، با اینحال برای درون ریزی این طرح مطمئن هستید؟"
+msgstr ""
+
+#: elementor/widgets/login-form.php:111
+msgid "توضیحات"
+msgstr ""
+
+#: plugin/admin/settings.php:718
+msgid "تیره"
+msgstr ""
+
+#: plugin/admin/settings.php:269
+msgid "ثانیه"
+msgstr ""
+
+#: templates/forms/otp.php:69
+msgid "ثانیه دیگر برای ارسال دوباره کدفعالسازی"
+msgstr ""
+
+#: api/auth.php:512 api/auth.php:542 elementor/preview/login-form.php:72
+msgid "ثبت رمز تازه و ورود به حساب کاربری"
+msgstr ""
+
+#: api/auth.php:510 api/auth.php:540 elementor/preview/login-form.php:70
+#: elementor/widgets/login-form.php:48
+msgid "ثبت رمز عبور تازه"
+msgstr ""
+
+#: api/phone.php:439 elementor/preview/login-form.php:19
+#: elementor/widgets/login-form.php:50 templates/forms/phone.php:47
+msgid "ثبت شماره موبایل"
+msgstr ""
+
+#: api/auth.php:476 elementor/preview/login-form.php:82
+#: elementor/widgets/login-form.php:49
+msgid "ثبت نام"
+msgstr ""
+
+#: plugin/admin.php:38
+msgid "ثبت نشده"
+msgstr ""
+
+#: activation.php:81
+msgid "ثبت یا تغییر شماره موبایل"
+msgstr ""
+
+#: api/auth.php:907
+msgid "ثبت‌نام شما با موفقیت انجام شد."
+msgstr ""
+
+#: plugin/admin/settings.php:390
+msgid "ثبت‌نام کاربر جدید"
+msgstr ""
+
+#: elementor/widgets/login-form.php:679
+msgid "جدا کننده"
+msgstr ""
+
+#: templates/forms/first.php:54 templates/forms/phone.php:61
+msgid "جستجو"
+msgstr ""
+
+#: platform/admin/settings.php:154
+msgid "جستجو ..."
+msgstr ""
+
+#: plugin/admin/settings.php:896
+msgid "جلوگیری از ورود کاربران به پیشخوان وردپرس"
+msgstr ""
+
+#: api/auth.php:477 elementor/preview/login-form.php:83
+msgid "جهت تکمیل عضویت خود لطفا اطلاعات فرم را وارد کنید"
+msgstr ""
+
+#: plugin/admin/settings.php:279
+msgid "حالت افزایشی"
+msgstr ""
+
+#: plugin/admin/settings.php:293
+msgid "حالت تست"
+msgstr ""
+
+#: elementor/widgets/login-form.php:249
+msgid "حالت عادی"
+msgstr ""
+
+#: elementor/widgets/login-form.php:288
+msgid "حالت فعال"
+msgstr ""
+
+#: plugin/admin/settings.php:333
+msgid "حتما از ارسال بین المللی سامانه پیامکی خود مطمئن شوید."
+msgstr ""
+
+#: plugin/admin/settings.php:273
+msgid "حداکثر تعداد درخواست مجاز"
+msgstr ""
+
+#: plugin/admin/settings.php:828
+msgid "حداکثر تعداد مجاز تلاش نا موفق"
+msgstr ""
+
+#: plugin/admin/settings.php:708
+msgid "حداکثر عرض"
+msgstr ""
+
+#: plugin/admin/settings.php:837
+msgid "حذف خودکار لیست سیاه"
+msgstr ""
+
+#: plugin/admin/settings.php:853
+msgid "حذف دستی لیست سیاه"
+msgstr ""
+
+#: plugin/admin/settings.php:856
+msgid "حذف لیست سیاه"
+msgstr ""
+
+#: plugin/admin/settings.php:1039
+msgid "حذف متاهای قدیمی"
+msgstr ""
+
+#: plugin/admin/settings.php:464 plugin/admin/settings.php:479
+msgid "حروف و اعداد تصادفی"
+msgstr ""
+
+#: plugin/admin/settings.php:32 plugin/admin/settings.php:386
+msgid "حساب کاربری"
+msgstr ""
+
+#: plugin/admin/settings.php:758
+msgid "حساب کاربری قدیمی"
+msgstr ""
+
+#: plugin/admin/settings.php:387
+msgid "حساب کاربری، هویت و حریم خصوصی یک فرد در وبسایت شماست."
+msgstr ""
+
+#: api/auth.php:900
+msgid ""
+"خوش‌آمدید، ثبت‌نام شما با موفقیت انجام شد و هم‌اکنون بصورت خودکار وارد حساب "
+"خود میشوید، درحال انتقال ..."
+msgstr ""
+
+#: templates/forms/otp.php:74
+msgid "خیر"
+msgstr ""
+
+#: templates/forms/password.php:74
+msgid ""
+"در ادامه برای احراز هویت شما، یک رمز عبور یکبار مصرف به شماره موبایل شما "
+"پیامک میکنیم، برای ادامه مطمئن هستید؟"
+msgstr ""
+
+#: templates/forms/userpass.php:53
+msgid ""
+"در ادامه کدفعالسازی به جهت احراز هویت برای شما ارسال میگردد که باید آن را "
+"وارد کنید، بعد از وارد کردن کد فعالسازی میتوانید رمز عبور خود را بازنشانی "
+"کنید."
+msgstr ""
+
+#: plugin/admin/settings.php:301
+#, php-format
+msgid "در این حالت پیامک ارسال نمیشود و کد فعالسازی %s خواهد بود."
+msgstr ""
+
+#: plugin/admin/settings.php:610
+msgid ""
+"در این صفحه فرم ثبت یا تغییر شماره موبایل قرار دارد، دسترسی به این صفحه فقط "
+"برای کاربران وارد شده امکان پذیر است."
+msgstr ""
+
+#: plugin/config.php:8
+msgid ""
+"در این قسمت تنظیمات مربوط به ارسال پیامک افزونه لاگین‌ایکس قرار گرفته است."
+msgstr ""
+
+#: plugin/admin/settings.php:15
+msgid "در حال بررسی بروزرسانی ..."
+msgstr ""
+
+#: plugin/admin/settings.php:287
+msgid ""
+"در هر بار که کاربر درخواست مجدد را ارسال کند، زمان ارسال بعدی دوبرابر خواهد "
+"شد."
+msgstr ""
+
+#: plugin/admin/settings.php:1093
+msgid "درحال بارگذاری ..."
+msgstr ""
+
+#: api/auth.php:200
+msgid "درحال حاضر ثبت‌نام کاربر جدید غیرفعال است."
+msgstr ""
+
+#: plugin/admin/settings.php:1098
+msgid "درحال درون ریزی"
+msgstr ""
+
+#: api/designs.php:20
+msgid "درخواست شما معتبر نمی‌باشد."
+msgstr ""
+
+#: api/sms-test-send.php:26 api/sms-test-send.php:35
+msgid "درخواست شما معتبر نیست"
+msgstr ""
+
+#: api/auth.php:560 api/auth.php:1032 api/phone.php:373 api/phone.php:536
+msgid "درخواست شما معتبر نیست."
+msgstr ""
+
+#: plugin/admin/settings.php:318
+msgid ""
+"درصورتی که آدرسی برای انتقال وجود نداشته باشد، بصورت پیشفرض به این آدرس "
+"منتقل خواهد شد. درصورتیکه خالی رها کنید کاربر به صفحه اصلی هدایت خواهد شد."
+msgstr ""
+
+#: plugin/admin/settings.php:997
+msgid ""
+"درصورتی که از سیستم ورود پیامکی قالب آموزشیار استفاده میکنید، میتوانید لاگین "
+"ایکس را جایگزین آن کنید."
+msgstr ""
+
+#: plugin/admin/settings.php:562
+msgid "درصورتی که خالی رها شود، از طرح پیشفرض استفاده میشود."
+msgstr ""
+
+#: plugin/admin/user-fields.php:23
+msgid "درصورتی که شماره موبایل تکراری باشد، تغییر نخواهد کرد."
+msgstr ""
+
+#: plugin/admin/settings.php:771
+msgid ""
+"درصورتی که شماره موبایل کاربر ثبت نشده باشد، قبل از هرکاری به فرم ثبت شماره "
+"موبایل منتقل خواهد شد."
+msgstr ""
+
+#: plugin/admin/settings.php:1047
+msgid ""
+"درصورتی که شماره موبایل کاربر شناسایی شود، متای موجود حذف و متای لاگین‌ایکس "
+"جایگزین آن میشود، با فعالسازی این گزینه به مرور زمان، متاهای قدیمی حذف "
+"خواهند شد. اما درصورتی که این گزینه غیرفعال باشد، لاگین‌ایکس همواره سعی "
+"میکند متاهای فعلی شما را حتی درصورتی‌که کاربر جدید عضو شود، حفظ کند."
+msgstr ""
+
+#: plugin/admin/settings.php:69
+msgid ""
+"درصورتی که غیرفعال باشد به جز سیستم پلتفرم، تمامی قابلیت‌های لاگین ایکس "
+"غیرفعال خواهد شد."
+msgstr ""
+
+#: plugin/admin/settings.php:398
+msgid ""
+"درصورتی که غیرفعال باشد، امکان ثبت‌نام جدید بسته خواهد شد و تنها امکان ورود "
+"کاربران سابق فراهم خواهد بود."
+msgstr ""
+
+#: plugin/admin/settings.php:697
+msgid ""
+"درصورتی که قالب شما فونت مناسبی را بصورت استاندارد در صفحات مختلف فراخوانی "
+"میکند، نیازی به فونت لاگین ایکس ندارید."
+msgstr ""
+
+#: plugin/admin/settings.php:980
+msgid ""
+"درصورتی که قبلا از افزونه دیجیتس استفاده میکردید، میتوانید این گزینه را فعال "
+"کرده و افزونه دیجیتس را غیرفعال کنید. لاگین‌ایکس به خوبی جایگزین این پلاگین "
+"خواهد شد."
+msgstr ""
+
+#: plugin/admin/settings.php:799
+msgid ""
+"درصورتی که قبلا شماره موبایل کاربر ثبت شده باشد، بجای ارسال کدفعالسازی به "
+"ایمیل، از طریق شماره موبایل، احراز هویت نام کاربری/ایمیل کاربر انجام میشود."
+msgstr ""
+
+#: plugin/admin/settings.php:860
+msgid ""
+"درصورتی که لیست سیاه را حذف کنید، تمامی اطلاعات ذخیره شده تا به این لحطه حذف "
+"خواهد شد."
+msgstr ""
+
+#: plugin/admin/settings.php:209
+msgid ""
+"درصورتی که کاربر ایمیل خود را وارد نکند، با خطا روبه رو خواهد شد، برای "
+"ثبت‌نام در سایت حتما باید ایمیل خود را وارد کند."
+msgstr ""
+
+#: plugin/admin/settings.php:234
+msgid ""
+"درصورتی که کاربر رمز عبور خود را فراموش کرده باشد، میتواند با انتخاب گزینه "
+"رمز عبور یکبار مصرف وارد حساب کاربری خود شود. رمز عبور یکبار مصرف برای کاربر "
+"پیامک میگردد."
+msgstr ""
+
+#: plugin/admin/settings.php:1010
+msgid ""
+"درصورتی‌که قبلا از افزونه دیجیتس استفاده میکردید، نیازی به وارد کردن کلید آن "
+"نیست، با فعالسازی گزینه هماهنگ سازی با دیجیتس، این سازگاری بصورت خودکار "
+"انجام خواهد شد."
+msgstr ""
+
+#: plugin/admin/settings.php:1080 plugin/admin/settings.php:1092
+#: plugin/admin/settings.php:1096
+msgid "درون ریزی"
+msgstr ""
+
+#: api/designs.php:98
+msgid "درون ریزی با موفقیت انجام شد."
+msgstr ""
+
+#: plugin/admin/settings.php:1090
+msgid "درون ریزی طرح آماده"
+msgstr ""
+
+#: plugin/admin/settings.php:1073
+msgid "درون‌ریزی تنظیمات"
+msgstr ""
+
+#: plugin/admin/settings.php:1065 plugin/admin/settings.php:1068
+msgid "دریافت فایل پشتیبان"
+msgstr ""
+
+#: plugin/admin/settings.php:842
+msgid "دقیقه"
+msgstr ""
+
+#: elementor/widgets/login-form.php:846
+msgid "دکمه انتخابگر کشور"
+msgstr ""
+
+#: elementor/widgets/login-form.php:1061
+msgid "دکمه ویرایش شماره موبایل"
+msgstr ""
+
+#: elementor/widgets/login-form.php:352
+msgid "دکمه‌ها"
+msgstr ""
+
+#: platform/admin/settings.php:105 platform/admin/settings.php:311
+#: platform/admin/settings.php:481
+msgid "ذخیره تغییرات"
+msgstr ""
+
+#: plugin/admin/settings.php:960
+msgid "ذخیره خودکار نام و شماره موبایل کاربران جدید در فیلد تسویه حساب ووکامرس"
+msgstr ""
+
+#: plugin/admin/settings.php:1056
+msgid "ذخیرهٔ تغییرات"
+msgstr ""
+
+#: api/auth.php:173 elementor/preview/login-form.php:58
+#: elementor/widgets/login-form.php:47 plugin/admin/settings.php:404
+#: templates/forms/password.php:54 templates/forms/userpass.php:45
+msgid "رمز عبور"
+msgstr ""
+
+#: templates/forms/password-set.php:56
+msgid "رمز عبور تازه"
+msgstr ""
+
+#: api/auth.php:1371
+#, php-format
+msgid "رمز عبور شما حداقل باید %s کاراکتر باشد"
+msgstr ""
+
+#: api/auth.php:647
+msgid "رمز عبور وارد شده اشتباه است."
+msgstr ""
+
+#: api/auth.php:1378
+msgid "رمز عبور وارد شده بسیار ساده‌است لطفا رمز عبور قوی‌تری وارد کنید."
+msgstr ""
+
+#: api/auth.php:673 plugin/admin/settings.php:226
+msgid "رمز عبور یکبار مصرف"
+msgstr ""
+
+#: api/auth.php:696
+msgid "رمزعبور یکبار مصرف برای شما ارسال گردید"
+msgstr ""
+
+#: elementor/widgets/login-form.php:167
+msgid "رنگ"
+msgstr ""
+
+#: elementor/widgets/login-form.php:341
+msgid "رنگ آیکون"
+msgstr ""
+
+#: elementor/widgets/login-form.php:798
+msgid "رنگ حالت انتخاب شده"
+msgstr ""
+
+#: elementor/widgets/login-form.php:691 elementor/widgets/login-form.php:757
+msgid "رنگ خط جدا کننده"
+msgstr ""
+
+#: elementor/widgets/login-form.php:1287
+msgid "رنگ شمارنده"
+msgstr ""
+
+#: elementor/widgets/login-form.php:71 elementor/widgets/login-form.php:115
+#: elementor/widgets/login-form.php:253 elementor/widgets/login-form.php:292
+#: elementor/widgets/login-form.php:433 elementor/widgets/login-form.php:472
+#: elementor/widgets/login-form.php:511 elementor/widgets/login-form.php:564
+#: elementor/widgets/login-form.php:603 elementor/widgets/login-form.php:642
+#: elementor/widgets/login-form.php:699 elementor/widgets/login-form.php:946
+#: elementor/widgets/login-form.php:985 elementor/widgets/login-form.php:1024
+#: elementor/widgets/login-form.php:1077 elementor/widgets/login-form.php:1143
+#: elementor/widgets/login-form.php:1212 elementor/widgets/login-form.php:1251
+msgid "رنگ متن"
+msgstr ""
+
+#: elementor/widgets/login-form.php:837
+msgid "رنگ متن پیشفرض"
+msgstr ""
+
+#: elementor/widgets/login-form.php:790
+msgid "رنگ هاور چک باکس"
+msgstr ""
+
+#: plugin/admin/settings.php:715
+msgid "رنگ پس زمینه"
+msgstr ""
+
+#: elementor/widgets/login-form.php:782
+msgid "رنگ چک باکس"
+msgstr ""
+
+#: plugin/admin/settings.php:844
+msgid "روز"
+msgstr ""
+
+#: plugin/admin/settings.php:719
+msgid "روشن"
+msgstr ""
+
+#: plugin/admin/settings.php:878
+msgid "ریدایرکت صفحه ورود وردپرس به لاگین ایکس"
+msgstr ""
+
+#: plugin/admin/settings.php:942
+msgid "ریدایرکت صفحه ورود ووکامرس به لاگین ایکس"
+msgstr ""
+
+#. Author of the plugin
+msgid "زرین مستر"
+msgstr ""
+
+#: plugin/admin/settings.php:266
+msgid "زمان انتظار برای درخواست دوباره"
+msgstr ""
+
+#: plugin/admin/settings.php:848
+msgid "زمانی که مایلید از فعالیت کاربر جلوگیری شود را وارد کنید."
+msgstr ""
+
+#: plugin/admin/settings.php:945
+msgid ""
+"زمانی که کاربر به صفحه ورود ووکامرس وارد شود، بصورت خودکار به فرم ورود لاگین "
+"ایکس هدایت خواهد شد."
+msgstr ""
+
+#: plugin/admin/settings.php:327
+msgid ""
+"زمانیکه کاربر از حساب کاربری خود خارج شود به این آدرس منتقل خواهد شد. "
+"درصورتیکه خالی رها کنید، غیرفعال خواهد شد."
+msgstr ""
+
+#: plugin/admin/settings.php:843
+msgid "ساعت"
+msgstr ""
+
+#: api/gateway-config.php:41
+msgid "سامانه اصلی و سامانه پشتیبان نمی‌تواند یک میزبان باشد"
+msgstr ""
+
+#: api/gateway-config.php:25
+msgid "سامانه انتخاب شده وجود ندارد"
+msgstr ""
+
+#: platform/admin/settings.php:351
+msgid "سامانه پشتیبان"
+msgstr ""
+
+#: api/gateway-config.php:45
+msgid "سامانه پشتیبان انتخاب شده وجود ندارد"
+msgstr ""
+
+#: platform/admin/settings.php:79
+msgid "سامانه پیامک پشتیبان"
+msgstr ""
+
+#: api/auth.php:1298
+msgid ""
+"سلام ###DISPLAY_NAME### عزیز,\n"
+"        \n"
+"کد فعالسازی زیر برای بازیابی رمز عبور شماست:\n"
+"###OTP###\n"
+"\n"
+"با وارد کردن کد فعالسازی بالا میتوانید در ادامه که رمز عبور جدیدی ثبت نمائید."
+"\n"
+"\n"
+"این ایمیل از طرف ###SITENAME### برای ###EMAIL### ارسال شده است.\n"
+"\n"
+"موفق باشید.\n"
+"###SITEURL###"
+msgstr ""
+
+#: api/auth.php:1332
+msgid ""
+"سلام ###DISPLAY_NAME###,\n"
+"        \n"
+"سپاس از ثبت‌نام شما، لینک فعالسازی ایمیل در ادامه برای شما قرار داده شده است."
+"\n"
+"###CONFIRM_URL###\n"
+"\n"
+"با کلیک روی لینک بالا، بصورت خودکار ایمیل شما تائید میگردد.\n"
+"\n"
+"این ایمیل از طرف ###SITENAME### برای ###EMAIL### ارسال شده است.\n"
+"\n"
+"موفق باشید.\n"
+"###SITEURL###"
+msgstr ""
+
+#: plugin/frontend.php:37
+msgid "سپاس از شما، ایمیل شما با موفقیت تائید گردید."
+msgstr ""
+
+#: plugin/admin/settings.php:810
+msgid "سیستم امنیتی لاگین ایکس افرادی را که رفتار غیرعادی دارند، مسدود میکند."
+msgstr ""
+
+#: api.php:91
+msgid "شما اجازه دسترسی به این قسمت را ندارید."
+msgstr ""
+
+#: api/auth.php:45
+msgid "شما پیش از این وارد حساب کاربری خود شده‌اید، درحال انتقال ..."
+msgstr ""
+
+#: plugin/admin.php:54 platform/admin/settings.php:320
+#: platform/admin/settings.php:490 plugin/admin/user-fields.php:15
+#: templates/forms/first.php:42
+msgid "شماره موبایل"
+msgstr ""
+
+#: plugin/admin/settings.php:462 plugin/admin/settings.php:477
+msgid "شماره موبایل بدون کد کشور"
+msgstr ""
+
+#: plugin/admin/settings.php:463 plugin/admin/settings.php:478
+msgid "شماره موبایل به همراه صفر اول"
+msgstr ""
+
+#: plugin/admin/settings.php:461 plugin/admin/settings.php:476
+msgid "شماره موبایل به همراه کد کشور"
+msgstr ""
+
+#: templates/forms/phone.php:45
+msgid "شماره موبایل جدید"
+msgstr ""
+
+#: api/phone.php:355
+msgid "شماره موبایل شما تغییر یافت."
+msgstr ""
+
+#: api/phone.php:336
+msgid "شماره موبایل شما تغییر یافت، درحال انتقال ..."
+msgstr ""
+
+#: api/phone.php:361
+msgid "شماره موبایل شما ثبت گردید."
+msgstr ""
+
+#: api/phone.php:344
+msgid "شماره موبایل شما ثبت گردید، درحال انتقال ..."
+msgstr ""
+
+#: api/auth.php:93
+msgid "شماره موبایل وارد شده صحیح نیست"
+msgstr ""
+
+#: api/designs.php:69
+msgid "شناسه قالب معتبر نمی‌باشد."
+msgstr ""
+
+#: platform/admin/settings.php:276 platform/admin/settings.php:446
+#, php-format
+msgid "شناسه پترن %s"
+msgstr ""
+
+#: api/designs.php:65
+msgid "شناسه پست معتبر نمی‌باشد."
+msgstr ""
+
+#: api/phone.php:271
+msgid "شناسه کاربر اشتباه وارد شده است."
+msgstr ""
+
+#: plugin/admin/settings.php:514
+msgid ""
+"صفحه‌ای که کاربران شما در آن میتوانند حساب کاربری جدید بسازند یا وارد حساب "
+"کاربری خود شوند."
+msgstr ""
+
+#: elementor/widgets/login-form.php:429 elementor/widgets/login-form.php:560
+#: elementor/widgets/login-form.php:941 elementor/widgets/login-form.php:1064
+msgid "عادی"
+msgstr ""
+
+#: plugin/admin/settings.php:118
+msgid "عالیه! شما از آخرین نسخه لاگین ایکس استفاده میکنید."
+msgstr ""
+
+#: plugin/admin/settings.php:747
+msgid "عدم نمایش"
+msgstr ""
+
+#: plugin/admin/settings.php:29
+msgid "عمومی"
+msgstr ""
+
+#: elementor/widgets/login-form.php:67
+msgid "عنوان اصلی"
+msgstr ""
+
+#: platform/admin/settings.php:173 platform/admin/settings.php:355
+msgid "غیرفعال"
+msgstr ""
+
+#: elementor/widgets/login-form.php:221 elementor/widgets/login-form.php:376
+#: elementor/widgets/login-form.php:721 elementor/widgets/login-form.php:765
+msgid "فاصله خارجی"
+msgstr ""
+
+#: elementor/widgets/login-form.php:182 elementor/widgets/login-form.php:235
+#: elementor/widgets/login-form.php:391 elementor/widgets/login-form.php:735
+#: elementor/widgets/login-form.php:823 elementor/widgets/login-form.php:850
+msgid "فاصله داخلی"
+msgstr ""
+
+#: api/backup-restore.php:49
+msgid "فایل پشتیبان با موفقیت درون ریزی شد"
+msgstr ""
+
+#: plugin/admin/settings.php:176
+msgid "فرم ثبت نام"
+msgstr ""
+
+#: elementor/widgets/login-form.php:15
+msgid "فرم لاگین‌ایکس"
+msgstr ""
+
+#: plugin/admin/settings.php:162
+msgid "فرم ورود پیشفرض"
+msgstr ""
+
+#: plugin/admin/settings.php:458
+msgid "فرمت ایجاد نام کاربری خصوصی"
+msgstr ""
+
+#: plugin/admin/settings.php:473
+msgid "فرمت ایجاد نام کاربری عمومی"
+msgstr ""
+
+#: api/backup-restore.php:24
+msgid "فرمت فایل پشتیبان معتبر نمی‌باشد."
+msgstr ""
+
+#: platform/admin/settings.php:170
+msgid "فعال"
+msgstr ""
+
+#: plugin/admin/settings.php:61
+msgid "فعالسازی"
+msgstr ""
+
+#: plugin/admin/settings.php:66
+msgid "فعالسازی افزونه لاگین ایکس"
+msgstr ""
+
+#: plugin/admin/settings.php:729
+msgid "فعالسازی افکت تار شدن پس زمینه پاپ آپ"
+msgstr ""
+
+#: plugin/admin/settings.php:395
+msgid "فعالسازی امکان ثبت نام کاربر جدید در سایت"
+msgstr ""
+
+#: plugin/admin/settings.php:284
+msgid "فعالسازی حالت افزایشی زمان ارسال دوباره"
+msgstr ""
+
+#: plugin/admin/settings.php:1044
+msgid "فعالسازی حذف خودکار متاهای قدیمی"
+msgstr ""
+
+#: plugin/admin/settings.php:298
+msgid "فعالسازی کد فعالسازی آزمایشی"
+msgstr ""
+
+#: plugin/admin/settings.php:787
+msgid "فعالسای امکان بازیابی رمز عبور برای نام کاربری/ایمیل"
+msgstr ""
+
+#: plugin/admin/settings.php:881
+msgid ""
+"فقط درصورتی که شماره موبایل خود را ثبت کرده‌اید این گزینه را فعال کنید، اگر "
+"شماره موبایل شما ثبت نشده باشد و امکان ورود با نام کاربری نیز غیرفعال باشد، "
+"دیگر امکان ورود به پیشخوان وردپرس را نخواهید داشت."
+msgstr ""
+
+#: plugin/admin/settings.php:686
+msgid "فونت"
+msgstr ""
+
+#: plugin/admin/settings.php:680
+msgid "فونت پیشفرض"
+msgstr ""
+
+#: plugin/admin/settings.php:682
+msgid "فونت پیشفرض در برگه‌ها و پاپ آپ مورد استفاده قرار میگیرد."
+msgstr ""
+
+#: plugin/admin/settings.php:199
+msgid "فیلد دریافت آدرس ایمیل را در فرم ثبت نام لاگین ایکس اضافه میکند."
+msgstr ""
+
+#: plugin/admin/settings.php:184
+msgid ""
+"فیلد دریافت نام و نام خانودگی را در فرم ثبت نام لاگین ایکس اضافه میکند. نام "
+"نمایشی کاربر از ترکیب این دو ایجاد میشود."
+msgstr ""
+
+#: elementor/widgets/login-form.php:155
+msgid "فیلدهای متنی"
+msgstr ""
+
+#: plugin/admin/settings.php:704
+msgid ""
+"قابلیت پاپ آپ ورود به کاربران شما این امکان را میدهد که بدون مراجعه به برگه "
+"ورود، در همان صفحه‌ای که حضور دارند وارد حساب کاربری خود شوند."
+msgstr ""
+
+#: plugin/admin/settings.php:989
+msgid "قالب آموزشیار"
+msgstr ""
+
+#: api/designs.php:75
+msgid "قالب مورد نظر وجود ندارد."
+msgstr ""
+
+#: plugin/admin/settings.php:1076
+msgid ""
+"قبل از درون ریزی، حتما از تنظیمات فعلی خود، فایل پشتیبان تهیه کنید چراکه این "
+"عملیات غیر قابل بازگشت است."
+msgstr ""
+
+#: activation.php:57
+msgid "قوانین و شرایط استفاده"
+msgstr ""
+
+#. Name of the plugin
+#: elementor/init.php:8 plugin/admin.php:122 plugin/admin.php:123
+#: plugin/admin.php:221 plugin/config.php:7
+#: plugin/admin/dashboard-widget.php:13 plugin/admin/settings.php:57
+#: plugin/admin/user-fields.php:12
+msgid "لاگین ایکس"
+msgstr ""
+
+#: loginx.php:71
+msgid ""
+"لاگین ایکس اجرا نشد؛ برای اجرای افزونه لازم است ماژول ioncube loader روی "
+"سرور شما فعال باشد."
+msgstr ""
+
+#: loginx.php:63
+msgid ""
+"لاگین ایکس اجرا نشد؛ برای اجرای افزونه لازم است نسخه PHP سرور شما حداقل 7.4 "
+"باشد. لطفا نسخه PHP سرور خود را ارتقا دهید."
+msgstr ""
+
+#: loginx.php:67
+msgid ""
+"لاگین ایکس اجرا نشد؛ برای اجرای افزونه لازم است نسخه وردپرس شما حداقل 6.0 "
+"باشد. لطفا وردپرس را بروزرسانی کنید.."
+msgstr ""
+
+#: plugin/admin/settings.php:158
+msgid "لاگین ایکس به شما امکان شخصی سازی در روند ورود و عضویت را میدهد."
+msgstr ""
+
+#: plugin/admin.php:162 plugin/admin.php:165 plugin/admin.php:168
+msgid "لاگین‌ایکس"
+msgstr ""
+
+#: api/auth.php:770
+msgid "لطفا ایمیل خود را وارد کنید."
+msgstr ""
+
+#: api/auth.php:511 api/auth.php:541 elementor/preview/login-form.php:71
+msgid ""
+"لطفا برای حساب کاربری خود یک رمز عبور تازه تعریف کنید، توجه داشته باشید که "
+"در ورودهای بعدی نیاز به آن خواهید داشت"
+msgstr ""
+
+#: api/auth.php:174 elementor/preview/login-form.php:59
+msgid "لطفا برای ورود رمز عبور خود را وارد کنید"
+msgstr ""
+
+#: platform/admin/settings.php:184
+#, php-format
+msgid ""
+"لطفا به %s برگردید و یکی از سامانه‌های پیامکی موجود را انتخاب و پیکربندی "
+"کنید."
+msgstr ""
+
+#: api/auth.php:640
+msgid "لطفا رمز عبور خود را وارد کنید"
+msgstr ""
+
+#: api/auth.php:269 api/auth.php:787
+msgid "لطفا رمز عبور خود را وارد کنید."
+msgstr ""
+
+#: api/auth.php:715
+msgid "لطفا رمز عبور دلخواه خود را وارد کنید."
+msgstr ""
+
+#: api/auth.php:89 api/phone.php:85
+msgid "لطفا شماره موبایل خود را وارد کنید"
+msgstr ""
+
+#: api/sms-test-send.php:22
+msgid "لطفا شماره موبایل را وارد کنید"
+msgstr ""
+
+#: api/backup-restore.php:17
+msgid "لطفا فایل بک آپ را ارسال کنید."
+msgstr ""
+
+#: api/auth.php:751
+msgid "لطفا نام خانوادگی خود را وارد کنید"
+msgstr ""
+
+#: api/auth.php:747
+msgid "لطفا نام خود را وارد کنید"
+msgstr ""
+
+#: api/auth.php:264 api/auth.php:320
+msgid "لطفا نام کاربری یا ایمیل خود را وارد کنید."
+msgstr ""
+
+#: api/phone.php:39
+msgid "لطفا وارد حساب کاربری خود شوید ..."
+msgstr ""
+
+#: api.php:79
+msgid "لطفا وارد حساب کاربری خود شوید."
+msgstr ""
+
+#: api/auth.php:458 api/phone.php:277
+msgid "لطفا کدفعالسازی را وارد کنید."
+msgstr ""
+
+#: api/gateway-config.php:19 platform/admin/settings.php:110
+msgid "لطفا یکی از سامانه‌های پیامکی موجود را انتخاب کنید"
+msgstr ""
+
+#: plugin/admin/settings.php:666
+msgid "لوگوی برند خود را وارد کنید تا در طرح پیشفرض فرم لاگین نمایش داده شود."
+msgstr ""
+
+#: plugin/admin/settings.php:664
+msgid "لوگوی پیشفرض"
+msgstr ""
+
+#: plugin/admin/settings.php:41 plugin/admin/settings.php:809
+msgid "لیست سیاه"
+msgstr ""
+
+#: plugin/admin/settings.php:658
+msgid ""
+"لینک صفحه قوانین و شرایط استفاده وبسایت شما در فرم ثبت‌نام به کاربران نمایش "
+"داده میشود."
+msgstr ""
+
+#: plugin/admin/settings.php:218
+msgid ""
+"لینک فعالسازی به ایمیل کاربر ارسال میگردد و تا زمانیکه آن را تائید نکند، "
+"ایمیل کاربر ثبت نخواهد شد."
+msgstr ""
+
+#: plugin/admin/settings.php:670
+msgid "لینک مستقیم لوگو"
+msgstr ""
+
+#: plugin/admin/settings.php:675
+msgid ""
+"لینک مستقیم لوگوی برند خود را وارد کنید، این لوگو در طرح پیشفرض ورود و عضویت "
+"لاگین‌ایکس نمایش داده میشود."
+msgstr ""
+
+#: plugin/admin/settings.php:870
+msgid "ما به دنبال راهکارهای جدید برای سازگاری با سایر افزونه‌ها هستیم."
+msgstr ""
+
+#: api/auth.php:432 api/auth.php:623
+msgid "متاسفانه ایمیل کدفعالسازی ارسال نشد، لطفا دوباره تلاش کنید."
+msgstr ""
+
+#: api/auth.php:910 plugin/admin/settings.php:1094
+msgid "متاسفانه خطایی رخ داده است لطفا دوباره تلاش کنید."
+msgstr ""
+
+#: api/auth.php:1386
+msgid "متاسفانه خطایی رخ داده است."
+msgstr ""
+
+#: api/auth.php:702
+msgid "متاسفانه پیامک رمز عبور یکبار مصرف ارسال نشد، لطفا دوباره تلاش کنید."
+msgstr ""
+
+#: api/auth.php:244 api/auth.php:410 api/auth.php:612 api/phone.php:253
+#: api/phone.php:412
+msgid "متاسفانه پیامک کدفعالسازی ارسال نشد، لطفا دوباره تلاش کنید."
+msgstr ""
+
+#: api/auth.php:100 api/auth.php:105 api/phone.php:92 api/phone.php:97
+msgid "متاسفیم امکان ارسال پیامک به کشور انتخابی شما، برای ما وجود ندارد."
+msgstr ""
+
+#: api/auth.php:359
+msgid "متاسفیم، امکان احراز هویت این حساب کاربری وجود ندارد."
+msgstr ""
+
+#: api/auth.php:328
+msgid "متاسفیم، ایمیل وارد شده وجود ندارد."
+msgstr ""
+
+#: api/backup-restore.php:55
+msgid "متاسفیم، در بازگردانی تنظیمات خطایی رخ داده است، لطفا دوباره تلاش کنید"
+msgstr ""
+
+#: api/auth.php:335
+msgid "متاسفیم، نام کاربری وارد شده وجود ندارد."
+msgstr ""
+
+#: platform/admin/settings.php:287 platform/admin/settings.php:457
+#, php-format
+msgid "متغیرهایی که در پترن سامانه %s ثبت کردید را به سیستم معرفی کنید:"
+msgstr ""
+
+#: platform/admin/settings.php:220 platform/admin/settings.php:390
+msgid "متن پیامک"
+msgstr ""
+
+#: plugin/admin/settings.php:814
+msgid "مسدود سازی"
+msgstr ""
+
+#: plugin/admin/settings.php:819
+msgid "مسدود سازی IP کاربر پس از تلاش‌های ناموفق متوالی"
+msgstr ""
+
+#: plugin/admin/settings.php:468
+msgid ""
+"مقدار user_login در وردپرس برای ورود کاربران مورد استفاده قرار میگیرد و "
+"بصورت محرمانه نگهداری میشود."
+msgstr ""
+
+#: plugin/admin/settings.php:483
+msgid ""
+"مقدار user_nicename برای نام منحصربفرد کاربران که بصورت عمومی در صفحاتی مثل "
+"پروفایل یا دیدگاه استفاده میشود و این نام بصورت عمومی قابل رویت است."
+msgstr ""
+
+#: plugin/admin/dashboard-widget.php:29
+msgid "مهم"
+msgstr ""
+
+#: api/designs.php:49 platform/admin/settings.php:519
+msgid "موردی برای نمایش وجود ندارد."
+msgstr ""
+
+#: platform/admin/settings.php:230 platform/admin/settings.php:400
+msgid "میتوانید از متغیرهای زیر در متن پیامک استفاده کنید:"
+msgstr ""
+
+#: api/phone.php:443
+msgid ""
+"میتوانید شماره موبایل خود را ثبت نمائید تا در ورودهای بعدی بجای استفاده از "
+"نام کاربری از طریق احراز هویت پیامکی وارد شوید."
+msgstr ""
+
+#: plugin/admin/settings.php:899
+msgid ""
+"میتوانید نقش‌هایی که دوست ندارید به پیشخوان وردپرس دسترسی داشته باشند را "
+"انتخاب کنید."
+msgstr ""
+
+#: templates/forms/register.php:70
+msgid "نام"
+msgstr ""
+
+#: templates/forms/register.php:82
+msgid "نام خانوادگی"
+msgstr ""
+
+#: plugin/config.php:42
+msgid "نام خانوادگی کاربر"
+msgstr ""
+
+#: plugin/config.php:26 plugin/config.php:45
+msgid "نام سایت"
+msgstr ""
+
+#: plugin/config.php:43
+msgid "نام نمایشی کاربر"
+msgstr ""
+
+#: plugin/admin/settings.php:963
+msgid ""
+"نام و شماره موبایل کاربرانی که به تازگی در وبسایت شما ثبت نام میکنند را بطور "
+"خودکار در فرم تسویه حساب ووکامرس ثبت میکند."
+msgstr ""
+
+#: plugin/admin/settings.php:188
+msgid "نام پیشفرض"
+msgstr ""
+
+#: plugin/admin/settings.php:190
+msgid "نام پیشفرض بصورت خودکار در مشخصات کاربر ذخیره خواهد شد."
+msgstr ""
+
+#: api/auth.php:807
+msgid "نام کاربری قبلا به ثبت رسیده است."
+msgstr ""
+
+#: templates/forms/userpass.php:41
+msgid "نام کاربری یا ایمیل"
+msgstr ""
+
+#: platform/admin/settings.php:328 platform/admin/settings.php:498
+msgid "نتیجه درخواست"
+msgstr ""
+
+#: plugin/admin/settings.php:918
+msgid ""
+"نقش‌هایی که انتخاب میکنید به پیشخوان وردپرس دسترسی نخواهند داشت و منتقل "
+"خواهند شد."
+msgstr ""
+
+#: plugin/admin/settings.php:373
+msgid "نمایش برخی کشورهای خاص"
+msgstr ""
+
+#: plugin/admin/settings.php:363
+msgid "نمایش تمام کشورها، غیر از ..."
+msgstr ""
+
+#: plugin/admin/settings.php:746
+msgid "نمایش در سمت راست"
+msgstr ""
+
+#: plugin/admin/settings.php:745
+msgid "نمایش در سمت چپ"
+msgstr ""
+
+#: plugin/admin/settings.php:742
+msgid "نمایش دکمه بستن"
+msgstr ""
+
+#: plugin/admin/settings.php:418
+msgid "نمایش فیلد اختیاری رمز عبور در فرم ثبت نام"
+msgstr ""
+
+#: plugin/admin/settings.php:196
+msgid "نمایش فیلد ایمیل در فرم ثبت نام"
+msgstr ""
+
+#: plugin/admin/settings.php:181
+msgid "نمایش فیلد نام و نام خانوادگی در فرم ثبت نام"
+msgstr ""
+
+#: api/sms-config.php:23
+msgid "نوع پیامک مشخص نشده است."
+msgstr ""
+
+#: plugin/admin.php:103 plugin/admin/settings.php:108
+msgid "نگارش تازه‌ای از لاگین ایکس در دسترس است."
+msgstr ""
+
+#: elementor/widgets/login-form.php:819
+msgid "نگهدارنده"
+msgstr ""
+
+#: elementor/widgets/login-form.php:468 elementor/widgets/login-form.php:599
+#: elementor/widgets/login-form.php:981
+msgid "هاور"
+msgstr ""
+
+#: plugin/admin/settings.php:88
+msgid ""
+"همچنین درصورتی که از افزونه زرین گارد استفاده کنید، این گزینه مخفی شده و "
+"بروزرسانی‌ها از طریق این افزونه انجام خواهد شد."
+msgstr ""
+
+#: plugin/admin/settings.php:44 plugin/admin/settings.php:869
+msgid "همگام سازی"
+msgstr ""
+
+#: plugin/admin/settings.php:977
+msgid "همگام سازی با افزونه دیجیتس"
+msgstr ""
+
+#: plugin/admin/settings.php:994
+msgid "همگام سازی با سیستم ورود قالب آموزشیار"
+msgstr ""
+
+#: api/auth.php:1403
+msgid "هم‌اکنون با موفقیت وارد شدید."
+msgstr ""
+
+#: api/auth.php:1395
+msgid "هم‌اکنون با موفقیت وارد شدید، درحال انتقال ..."
+msgstr ""
+
+#: plugin/admin.php:107 plugin/admin/settings.php:113
+#, php-format
+msgid "هم‌اکنون به نسخه %s بروزرسانی نمایید"
+msgstr ""
+
+#: platform/admin/settings.php:92
+msgid "هیچ کدام"
+msgstr ""
+
+#: plugin/admin/settings.php:206
+msgid "وارد کردن ایمیل برای کاربران اجباری باشد"
+msgstr ""
+
+#: plugin/admin/settings.php:421
+msgid ""
+"وارد کردن رمز عبور برای کاربران اجباری نیست، اما اگر مایل باشند میتوانند رمز "
+"عبور داشته باشند."
+msgstr ""
+
+#: templates/forms/password.php:75
+msgid "ورود با رمز عبور یکبار مصرف"
+msgstr ""
+
+#: api/auth.php:924 elementor/preview/login-form.php:10
+#: elementor/widgets/login-form.php:44 plugin/admin/settings.php:166
+#: templates/forms/userpass.php:73
+msgid "ورود با شماره موبایل"
+msgstr ""
+
+#: elementor/widgets/login-form.php:45 plugin/admin/settings.php:167
+msgid "ورود با نام کاربری/ایمیل"
+msgstr ""
+
+#: templates/forms/first.php:78
+msgid "ورود با نام‌کاربری و رمزعبور"
+msgstr ""
+
+#: plugin/frontend.php:42
+#, php-format
+msgid "ورود به %s"
+msgstr ""
+
+#: api/auth.php:175 api/auth.php:945 api/auth.php:947
+#: elementor/preview/login-form.php:37 elementor/preview/login-form.php:39
+#: elementor/preview/login-form.php:60
+msgid "ورود به حساب کاربری"
+msgstr ""
+
+#: activation.php:69
+msgid "ورود یا عضویت"
+msgstr ""
+
+#: api/designs.php:137 api/save-settings.php:234 plugin/admin/settings.php:526
+#: plugin/admin/settings.php:574 plugin/admin/settings.php:622
+msgid "ویرایش با المنتور"
+msgstr ""
+
+#: api/designs.php:141 api/save-settings.php:238 plugin/admin/settings.php:530
+#: plugin/admin/settings.php:578 plugin/admin/settings.php:626
+msgid "ویرایش برگه"
+msgstr ""
+
+#: templates/forms/otp.php:42 templates/forms/otp.php:44
+#: templates/forms/password-set.php:42 templates/forms/password-set.php:44
+#: templates/forms/password.php:41 templates/forms/password.php:43
+msgid "ویرایش شماره موبایل"
+msgstr ""
+
+#: api/auth.php:478 elementor/preview/login-form.php:84
+msgid "پایان ثبت‌نام"
+msgstr ""
+
+#: plugin/admin/settings.php:1061
+msgid "پشتیبان گیری"
+msgstr ""
+
+#: plugin/admin/settings.php:50
+msgid "پشتیبان‌گیری"
+msgstr ""
+
+#: api/sms-test-send.php:59
+msgid "پیامک ارسال شد"
+msgstr ""
+
+#: api/sms-test-send.php:59
+msgid "پیامک ارسال نشد"
+msgstr ""
+
+#: plugin/config.php:35
+msgid "پیامک خوشامدگویی"
+msgstr ""
+
+#: templates/forms/otp.php:73
+msgid "پیامک دریافت نکردید؟"
+msgstr ""
+
+#: elementor/widgets/login-form.php:36 elementor/widgets/login-form.php:40
+msgid "پیش‌نمایش"
+msgstr ""
+
+#: platform/admin/settings.php:40
+msgid "پیکربندی سامانه پیامک"
+msgstr ""
+
+#: api/sms-test-send.php:45
+msgid "پیکربندی سامانه پیامکی انجام نشده است"
+msgstr ""
+
+#: plugin/admin/settings.php:711 plugin/admin/settings.php:738
+msgid "پیکسل"
+msgstr ""
+
+#: elementor/widgets/login-form.php:778
+msgid "چک باکس"
+msgstr ""
+
+#: plugin/admin/settings.php:927
+msgid "کاربر درصورتی که وارد پیشخوان وردپرس شود، به این آدرس منتقل خواهد شد."
+msgstr ""
+
+#: plugin/settings.php:18
+msgid "کاربر سایت"
+msgstr ""
+
+#: plugin/admin/settings.php:409
+msgid "کاربران باید برای حساب کاربری خود رمز عبور ثبت کنند"
+msgstr ""
+
+#: plugin/admin/settings.php:444
+msgid ""
+"کاربران دیگر مجاز نخواهند بود همیشه شماره موبایل خود را تغییر دهند، فقط به "
+"تعدادی که شما تعیین میکنید."
+msgstr ""
+
+#: plugin/admin/settings.php:435
+msgid ""
+"کاربران شما پس از ثبت‌نام یا ثبت شماره موبایل میتوانند شماره موبایل خود را "
+"تغییر دهند."
+msgstr ""
+
+#: plugin/admin/settings.php:38
+msgid "کاربران قدیمی"
+msgstr ""
+
+#: plugin/admin/settings.php:822
+msgid ""
+"کاربرانی که تلاش‌های نا موفق متوالی داشته باشند، بصورت خودکار محدود میشوند."
+msgstr ""
+
+#: plugin/admin/settings.php:780
+msgid ""
+"کاربرانی که پیش از این از طریق ایمیل یا نام کاربری وارد میشدن، کماکان "
+"میتوانند وارد شوند و پس از ورود شماره موبایل خود را ثبت کنند."
+msgstr ""
+
+#: plugin/config.php:22
+msgid "کد OTP"
+msgstr ""
+
+#: api/auth.php:209 api/auth.php:375 api/phone.php:217 plugin/config.php:15
+#: elementor/preview/login-form.php:45 plugin/admin/settings.php:250
+msgid "کد فعالسازی"
+msgstr ""
+
+#: plugin/config.php:16
+msgid ""
+"کد فعالسازی (OTP) یک عدد تصادفی است که به جهت احراز هویت، برای کاربر پیامک "
+"میگردد."
+msgstr ""
+
+#: api/auth.php:237 api/phone.php:247
+msgid "کد فعالسازی برای شما ارسال گردید"
+msgstr ""
+
+#: api/auth.php:426
+msgid "کد فعالسازی به ایمیل شما ارسال گردید"
+msgstr ""
+
+#: api/auth.php:210 api/auth.php:376 api/phone.php:218
+#: elementor/preview/login-form.php:46
+msgid "کد فعالسازی به شماره موبایل شما ارسال گردید"
+msgstr ""
+
+#: api/auth.php:404
+msgid "کد فعالسازی به موبایل شما ارسال گردید"
+msgstr ""
+
+#: plugin/config.php:23
+msgid "کد فعالسازی که بصورت تصادفی ساخته میشود."
+msgstr ""
+
+#: plugin/admin/settings.php:251
+msgid ""
+"کد فعالسازی یک عدد تصادفی است که جهت احراز هویت، به شماره موبایل کاربر ارسال "
+"میگردد."
+msgstr ""
+
+#: api/auth.php:674
+msgid "کد فعالسازی یکبار مصرف به شماره موبایل شما ارسال گردید"
+msgstr ""
+
+#: elementor/widgets/login-form.php:46
+msgid "کدفعالسازی"
+msgstr ""
+
+#: api/auth.php:591 api/phone.php:392
+msgid ""
+"کدفعالسازی به تازگی برای شما ارسال شده است لطفا کمی صبر کنید و دوباره تلاش "
+"کنید."
+msgstr ""
+
+#: api/auth.php:1122 api/phone.php:626
+#, php-format
+msgid "کدفعالسازی تست باید یک عدد %s رقمی باشد."
+msgstr ""
+
+#: templates/forms/otp.php:57
+msgid "کدفعالسازی دریافتی را وارد کنید"
+msgstr ""
+
+#: api/phone.php:406
+msgid "کدفعالسازی مجددا برای شما ارسال گردید"
+msgstr ""
+
+#: api/auth.php:617
+msgid "کدفعالسازی مجددا به ایمیل شما ارسال گردید."
+msgstr ""
+
+#: api/auth.php:606
+msgid "کدفعالسازی مجددا به موبایل شما ارسال گردید."
+msgstr ""
+
+#: api/auth.php:463 api/phone.php:282
+msgid "کدفعالسازی وارد شده معتبر نمی‌باشد."
+msgstr ""
+
+#: plugin/admin/settings.php:346
+msgid ""
+"کشور انتخابی باید در لیست کشورهای فعال شما وجود داشته باشد. در غیراینصورت "
+"اولین کشور فعال در نظر گرفته میشود."
+msgstr ""
+
+#: plugin/admin/settings.php:337
+msgid "کشور پیشفرض"
+msgstr ""
+
+#: plugin/admin/settings.php:352
+msgid "کشورهای فعال"
+msgstr ""
+
+#: plugin/admin/settings.php:1017
+msgid "کلید متا سفارشی"
+msgstr ""
+
+#: plugin/admin/settings.php:1006
+msgid "کلیدهای شماره موبایل سفارشی"
+msgstr ""
+
+#: elementor/widgets/login-form.php:507 elementor/widgets/login-form.php:638
+#: elementor/widgets/login-form.php:1020 elementor/widgets/login-form.php:1199
+msgid "کلیک"
+msgstr ""
+
+#: plugin/admin/settings.php:156
+msgid "گزینه های کلی"
+msgstr ""
+
+#: plugin/admin/settings.php:58
+msgid "گزینه‌های مرتبط با هسته افزونه لاگین ایکس را کنترل کنید."
+msgstr ""
+
+#: templates/forms/first.php:74 templates/forms/password.php:71
+#: templates/forms/userpass.php:69
+msgid "یا"
+msgstr ""
+
+#: plugin/admin/settings.php:505 plugin/admin/settings.php:601
+#: plugin/admin/settings.php:649
+msgid "یک برگه را انتخاب کنید"
+msgstr ""
+
+#: plugin/admin/settings.php:553
+msgid "یک برگه را انتخاب کنید (اختیاری)"
+msgstr ""

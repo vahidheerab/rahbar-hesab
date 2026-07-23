@@ -1,0 +1,21 @@
+.rtl .perfmatters-option-data {
+    margin-right: 5px;
+margin-left: 0px;
+}
+.rtl #perfmatters-admin .perfmatters-settings-header .dashicons {
+    margin-left: 8px;
+    margin-right: 0px;
+}
+
+.rtl #perfmatters-admin-container .pm-subnav a .dashicons {
+    margin-left: 3px;
+	margin-right: 0px;
+}
+
+.rtl .pmcs-condition-header {
+    border-right: 4px solid #ccc;
+	border-left: unset;
+}
+.rtl #pmcs-conditions .perfmatters-add-input-row {
+    margin: 13px 0px 13px 30px;
+}
