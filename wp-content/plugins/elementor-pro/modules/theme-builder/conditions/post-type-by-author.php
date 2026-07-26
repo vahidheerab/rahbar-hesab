@@ -26,15 +26,27 @@ class Post_Type_By_Author extends Condition_Base {
 	}
 
 	public function get_name() {
+		if ( ! $this->post_type ) {
+			return '';
+		}
+
 		return $this->post_type->name . '_by_author';
 	}
 
 	public function get_label() {
+		if ( ! $this->post_type ) {
+			return '';
+		}
+
 		/* translators: %s: Post type label. */
 		return sprintf( esc_html__( '%s by author', 'elementor-pro' ), $this->post_type->label );
 	}
 
 	public function check( $args = null ) {
+		if ( ! $this->post_type ) {
+			return false;
+		}
+
 		return is_singular( $this->post_type->name ) && get_post_field( 'post_author' ) === $args['id'];
 	}
 

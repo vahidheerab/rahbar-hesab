@@ -160,7 +160,13 @@ class Loop extends Theme_Document {
 		$post_types_options = [];
 
 		foreach ( $post_types as $post_type => $label ) {
-			$post_types_options[ self::SINGLE_PREFIX . $post_type ] = get_post_type_object( $post_type )->labels->singular_name;
+			$post_type_object = get_post_type_object( $post_type );
+
+			if ( ! $post_type_object ) {
+				continue;
+			}
+
+			$post_types_options[ self::SINGLE_PREFIX . $post_type ] = $post_type_object->labels->singular_name;
 		}
 
 		return [

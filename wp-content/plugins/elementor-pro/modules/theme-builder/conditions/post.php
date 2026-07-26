@@ -32,18 +32,34 @@ class Post extends Condition_Base {
 	}
 
 	public function get_name() {
+		if ( ! $this->post_type ) {
+			return '';
+		}
+
 		return $this->post_type->name;
 	}
 
 	public function get_label() {
+		if ( ! $this->post_type ) {
+			return '';
+		}
+
 		return $this->post_type->labels->singular_name;
 	}
 
 	public function get_all_label() {
+		if ( ! $this->post_type ) {
+			return '';
+		}
+
 		return $this->post_type->label;
 	}
 
 	public function check( $args ) {
+		if ( ! $this->post_type ) {
+			return false;
+		}
+
 		if ( isset( $args['id'] ) ) {
 			$id = (int) $args['id'];
 			if ( $id ) {
@@ -55,6 +71,10 @@ class Post extends Condition_Base {
 	}
 
 	public function register_sub_conditions() {
+		if ( ! $this->post_type ) {
+			return;
+		}
+
 		foreach ( $this->post_taxonomies as $slug => $object ) {
 			$in_taxonomy = new In_Taxonomy( [
 				'object' => $object,
