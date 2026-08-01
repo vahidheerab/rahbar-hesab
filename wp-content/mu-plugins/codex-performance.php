@@ -267,6 +267,61 @@ add_shortcode( 'codex_header_promo', function () {
 	);
 } );
 
+// ─────────────────────────────────────────────────────────
+// Rank Math 404 Log Auto-Cleanup (7-day retention)
+// ─────────────────────────────────────────────────────────
+// Prevents unbounded growth of the rank_math_404_logs table.
+// Cleans up logs older than 7 days once daily.
+add_action( 'codex_rankmath_cleanup_404', function () {
+	global $wpdb;
+
+	$log_table = $wpdb->prefix . 'rank_math_404_logs';
+	$exists    = $wpdb->get_var( $wpdb->prepare( 'SHOW TABLES LIKE %s', $log_table ) );
+
+	if ( ! $exists ) {
+		return;
+	}
+
+	$retention_days = 7;
+	$deleted        = $wpdb->query(
+		$wpdb->prepare(
+			"DELETE FROM {$log_table} WHERE accessed < DATE_SUB( NOW(), INTERVAL %d DAY )",
+			$retention_days
+		)
+	);
+
+	if ( $deleted && $deleted > 0 ) {
+		// Also clean up trashed redirections older than 30 days
+		$redir_table = $wpdb->prefix . 'rank_math_redirections';
+		$redir_exists = $wpdb->get_var( $wpdb->prepare( 'SHOW TABLES LIKE %s', $redir_table ) );
+		if ( $redir_exists ) {
+		$wpdb->query(
+			"DELETE FROM {$redir_table} WHERE status = 'trashed' AND updated < DATE_SUB( NOW(), INTERVAL 30 DAY )"
+		);
+		}
+
+		// phpcs:ignore WordPress.Security.NonceVerification
+		if ( defined( 'WP_DEBUG' ) && WP_DEBUG ) {
+			// phpcs:ignore WordPress.PHP.DevelopmentFunctions.error_log_error_log
+			error_log( sprintf(
+				'[codex-performance] Rank Math 404 cleanup: deleted %d log(s)',
+				$deleted
+			) );
+		}
+	}
+} );
+
+// Schedule the cleanup if not already scheduled.
+add_action( 'init', function () {
+	if ( ! wp_next_scheduled( 'codex_rankmath_cleanup_404' ) ) {
+		wp_schedule_event( time(), 'daily', 'codex_rankmath_cleanup_404' );
+	}
+} );
+
+// ─────────────────────────────────────────────────────────
+// Header Promo Shortcode
+// ─────────────────────────────────────────────────────────
+
 add_action( 'wp_head', function () {
 	?>
 	<style id="codex-header-promo-css">

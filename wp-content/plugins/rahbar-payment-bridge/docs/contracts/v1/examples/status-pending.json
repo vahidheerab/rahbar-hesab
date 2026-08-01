@@ -1,0 +1,13 @@
+{
+  "api_version": "1",
+  "payment_id": "pay_test_01J00000000000000000000000",
+  "payment_request_id": "550e8400-e29b-41d4-a716-446655440000",
+  "merchant_order_id": "12345",
+  "amount": 1250000,
+  "currency": "IRR",
+  "status": "pending",
+  "transaction_id": null,
+  "paid_at": null,
+  "failure_code": null,
+  "updated_at": "2026-08-01T08:30:00Z"
+}

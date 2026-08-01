@@ -1,0 +1,9 @@
+{
+  "api_version": "1",
+  "merchant_order_id": "12345",
+  "payment_request_id": "550e8400-e29b-41d4-a716-446655440000",
+  "amount": 1250000,
+  "currency": "IRR",
+  "return_url": "https://store.example/?wc-api=rahbar_payment_bridge_return",
+  "notify_url": "https://store.example/wp-json/rpb/v1/payment-notifications"
+}

@@ -1,0 +1,61 @@
+{
+  "fixture_version": "1.0.0",
+  "warning": "PUBLIC TEST FIXTURE ONLY. NEVER USE THESE KEYS OUTSIDE CONTRACT TESTS.",
+  "algorithm": "HMAC-SHA256",
+  "signature_encoding": "lowercase_hex",
+  "line_separator": "LF",
+  "trailing_line_separator": false,
+  "merchant_id": "rahbar-store-test",
+  "keys": {
+    "store_to_partner": {
+      "key_id": "test-client-key-01",
+      "secret_base64": "MDEyMzQ1Njc4OWFiY2RlZjAxMjM0NTY3ODlhYmNkZWY="
+    },
+    "partner_to_store": {
+      "key_id": "test-partner-key-01",
+      "secret_base64": "YWJjZGVmMDEyMzQ1Njc4OWFiY2RlZjAxMjM0NTY3ODk="
+    }
+  },
+  "vectors": [
+    {
+      "name": "create-payment-request",
+      "message_type": "request",
+      "method": "POST",
+      "canonical_path": "/api/v1/payment-requests",
+      "timestamp": "1785573000",
+      "nonce": "11111111-1111-4111-8111-111111111111",
+      "idempotency_key": "22222222-2222-4222-8222-222222222222",
+      "raw_body": "{\"api_version\":\"1\",\"merchant_order_id\":\"12345\",\"payment_request_id\":\"550e8400-e29b-41d4-a716-446655440000\",\"amount\":1250000,\"currency\":\"IRR\",\"return_url\":\"https://store.example/?wc-api=rahbar_payment_bridge_return\",\"notify_url\":\"https://store.example/wp-json/rpb/v1/payment-notifications\"}",
+      "body_sha256": "1d58fc99ed9a091d21bbc0ce82c09bc2e8c262fc85bfb7393bc9cd53de06e662",
+      "canonical": "RPB-HMAC-V1\nrequest\nrahbar-store-test\ntest-client-key-01\nPOST\n/api/v1/payment-requests\n1785573000\n11111111-1111-4111-8111-111111111111\n22222222-2222-4222-8222-222222222222\n1d58fc99ed9a091d21bbc0ce82c09bc2e8c262fc85bfb7393bc9cd53de06e662",
+      "signature": "54781060ecd3b11f1594fbde1fea26642f6892a705c0beef49d7a34af9e1e9b9"
+    },
+    {
+      "name": "create-payment-response",
+      "message_type": "response",
+      "original_request_method": "POST",
+      "canonical_path": "/api/v1/payment-requests",
+      "http_status": 201,
+      "timestamp": "1785573001",
+      "nonce": "33333333-3333-4333-8333-333333333333",
+      "request_nonce": "11111111-1111-4111-8111-111111111111",
+      "raw_body": "{\"api_version\":\"1\",\"payment_id\":\"pay_test_01J00000000000000000000000\",\"payment_request_id\":\"550e8400-e29b-41d4-a716-446655440000\",\"merchant_order_id\":\"12345\",\"status\":\"pending\",\"redirect_url\":\"https://partner-test.example.com/pay/pay_test_01J00000000000000000000000\",\"created_at\":\"2026-08-01T08:30:00Z\",\"expires_at\":\"2026-08-01T08:45:00Z\"}",
+      "body_sha256": "87f960e20584b3a1acf3f0b6cb80094572bacc3f31e912cdc2f8c0d72ce0f60c",
+      "canonical": "RPB-HMAC-V1\nresponse\nrahbar-store-test\ntest-partner-key-01\nPOST\n/api/v1/payment-requests\n201\n1785573001\n33333333-3333-4333-8333-333333333333\n11111111-1111-4111-8111-111111111111\n87f960e20584b3a1acf3f0b6cb80094572bacc3f31e912cdc2f8c0d72ce0f60c",
+      "signature": "a4bacc1e64d19496c0b3d3782a2d3861dca957077f5b6c35cff974cffa15f5f7"
+    },
+    {
+      "name": "paid-notification",
+      "message_type": "request",
+      "method": "POST",
+      "canonical_path": "/wp-json/rpb/v1/payment-notifications",
+      "timestamp": "1785573131",
+      "nonce": "44444444-4444-4444-8444-444444444444",
+      "idempotency_key": "",
+      "raw_body": "{\"api_version\":\"1\",\"event_id\":\"2f1c5f42-a5b7-4cc4-88a8-7cf8c46a1e21\",\"event_type\":\"payment.status_changed\",\"payment_id\":\"pay_test_01J00000000000000000000000\",\"payment_request_id\":\"550e8400-e29b-41d4-a716-446655440000\",\"merchant_order_id\":\"12345\",\"amount\":1250000,\"currency\":\"IRR\",\"status\":\"paid\",\"transaction_id\":\"trx_test_987654321\",\"paid_at\":\"2026-08-01T08:32:10Z\",\"occurred_at\":\"2026-08-01T08:32:11Z\"}",
+      "body_sha256": "4b2ebf6a12f76e834410abe7e879ab543e3a79b5468cc8a3af2533c5f43a51c7",
+      "canonical": "RPB-HMAC-V1\nrequest\nrahbar-store-test\ntest-partner-key-01\nPOST\n/wp-json/rpb/v1/payment-notifications\n1785573131\n44444444-4444-4444-8444-444444444444\n\n4b2ebf6a12f76e834410abe7e879ab543e3a79b5468cc8a3af2533c5f43a51c7",
+      "signature": "72283c072be5310058ed93b848d6dba455a998970c6eba21d7c43224fb491edf"
+    }
+  ]
+}
