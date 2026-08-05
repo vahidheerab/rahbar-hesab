@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(php -l \"wp-content/plugins/rahbar-ipg-gateway/rahbar-ipg-gateway.php\")",
+      "Bash(php -l \"wp-content/plugins/rahbar-ipg-gateway/includes/class-wc-gateway-rahbar-ipg.php\")",
+      "Bash(wp plugin *)",
+      "Bash(wp eval *)"
+    ]
+  }
+}

@@ -64,11 +64,10 @@ add_filter('plugin_action_links', 'spot_plugin_action_links', 10, 2);
 //////////////////////////////////////////////
 function add_capabilities_to_shop_manager() {
     $shop_manager = get_role('shop_manager');
-    if ($shop_manager instanceof WP_Role) {
+    if ($shop_manager instanceof WP_Role && !$shop_manager->has_cap('manage_options')) {
         $shop_manager->add_cap('manage_options');
     }
 }
-add_action('init', 'add_capabilities_to_shop_manager');
 //////////////////////////////////////////////
 function spot_admin_menu() {
     register_setting('spotplayer', 'spotplayer');
@@ -599,9 +598,15 @@ add_filter('woocommerce_account_menu_items', 'spot_woo_shop_my_menu', 50);
 
 function spot_woo_shop_my_licenses_init() {
     add_rewrite_endpoint('licenses', EP_PAGES);
-    flush_rewrite_rules();
 }
 add_action('init', 'spot_woo_shop_my_licenses_init');
+
+function spotplayer_activate() {
+    add_capabilities_to_shop_manager();
+    spot_woo_shop_my_licenses_init();
+    flush_rewrite_rules();
+}
+register_activation_hook(__FILE__, 'spotplayer_activate');
 
 function spot_woo_shop_my_licenses_content() {
     echo spot_shortcode();
